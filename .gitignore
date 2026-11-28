@@ -15,3 +15,6 @@ build/
 # Run outputs (keep the folder itself)
 outputs/*
 !outputs/.gitkeep
+
+# taste step runs
+taste/runs/
