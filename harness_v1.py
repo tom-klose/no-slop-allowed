@@ -19,7 +19,7 @@ Stages (each writes one file into the run folder, then pauses for your approval)
     4. plan()      Claude writes shots with image refs      -> plan.json
     5. generate()  Seedance via fal, shots in parallel,     -> requests.json, shot_N.mp4, music.wav
                    music alongside (paid: shows estimate)
-    6. assemble()  local ffmpeg + end card                  -> final.mp4
+    6. assemble()  local ffmpeg                             -> final.mp4
 
 At a checkpoint you can edit the JSON file before pressing Enter; the edited file is what the
 next stage uses. Claude runs through the `claude` CLI on your subscription; fal uses FAL_KEY.
@@ -70,7 +70,6 @@ MAX_REFS = 16                  # reference images kept after research
 MAX_REFS_PER_SHOT = 4
 MIN_REF_SIDE = 400             # px; smaller images are icons/thumbnails
 
-END_CARD_SECONDS = 2
 FPS = 24
 W, H = 1280, 720
 FONT = "/System/Library/Fonts/Helvetica.ttc"
@@ -461,7 +460,7 @@ SCORES_SCHEMA = {"type": "object", "required": ["scores"], "properties": {"score
 
 
 def total_seconds_hint():
-    return f"{NUM_SHOTS} shots of {SHOT_SECONDS[0]}-{SHOT_SECONDS[1]} seconds plus a 2 second end card"
+    return f"{NUM_SHOTS} shots of {SHOT_SECONDS[0]}-{SHOT_SECONDS[1]} seconds"
 
 
 async def concepts(tracer: Tracer, r: dict, d: dict, out: Path) -> dict:
@@ -509,8 +508,8 @@ PLAN_SCHEMA = {
     "required": ["concept", "tagline", "brand_color", "music_prompt", "shots"],
     "properties": {
         "concept": {"type": "string"},
-        "tagline": {"type": "string", "description": "end card line, max 6 words"},
-        "brand_color": {"type": "string", "description": "#RRGGBB end card background"},
+        "tagline": {"type": "string", "description": "closing line, max 6 words"},
+        "brand_color": {"type": "string", "description": "#RRGGBB main brand colour"},
         "music_prompt": {"type": "string"},
         "shots": {"type": "array", "minItems": NUM_SHOTS, "maxItems": NUM_SHOTS, "items": {
             "type": "object", "required": ["prompt", "image_ids", "duration"],
@@ -600,7 +599,7 @@ async def generate(tracer: Tracer, reqs: list[dict], p: dict, out: Path) -> dict
                              {**q["args"], "image_urls": urls})
         return str(download(res["video"]["url"], out / f"shot_{q['shot']}.mp4"))
 
-    total = sum(int(q["args"]["duration"]) for q in reqs) + END_CARD_SECONDS
+    total = sum(int(q["args"]["duration"]) for q in reqs)
 
     async def music():
         res = await call_fal(tracer, "music", MUSIC_MODEL,
@@ -614,26 +613,10 @@ async def generate(tracer: Tracer, reqs: list[dict], p: dict, out: Path) -> dict
 # ---------------------------------------------------------------------------
 # Stage 6: assemble locally
 # ---------------------------------------------------------------------------
-def end_card(p: dict, brand: str, out: Path) -> Path:
-    color = p.get("brand_color", "#111111")
-    if not re.fullmatch(r"#[0-9a-fA-F]{6}", color):
-        color = "#111111"
-    img = Image.new("RGB", (W, H), color)
-    d = ImageDraw.Draw(img)
-    for text, size, y in [(brand, 72, H // 2 - 60), (p["tagline"], 40, H // 2 + 40)]:
-        font = ImageFont.truetype(FONT, size)
-        d.text(((W - d.textlength(text, font=font)) / 2, y), text, font=font, fill="white")
-    png = out / "end_card.png"
-    img.save(png)
-    mp4 = out / "end_card.mp4"
-    ffmpeg("-loop", "1", "-i", png, "-t", END_CARD_SECONDS, "-r", FPS, "-pix_fmt", "yuv420p", mp4)
-    return mp4
-
-
 def assemble(tracer: Tracer, p: dict, brand: str, g: dict, out: Path) -> Path:
     t0 = time.time()
     parts = []
-    for c in [*map(Path, g["clips"]), end_card(p, brand, out)]:
+    for c in map(Path, g["clips"]):
         n = c.with_name(c.stem + "_norm.mp4")
         ffmpeg("-i", c, "-an", "-vf",
                f"scale={W}:{H}:force_original_aspect_ratio=decrease,"
