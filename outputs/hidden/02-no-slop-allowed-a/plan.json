@@ -1,0 +1,24 @@
+{
+  "concept": "A packed wall of overlapping flat AI-shape clutter sits in total silence until one hard rectangle locks into frame with a single mechanical thud, then silence returns.",
+  "tagline": "No Slop Allowed",
+  "brand_color": "#0A0A0A",
+  "music_prompt": "",
+  "native_audio": true,
+  "aspect_ratio": "16:9",
+  "shots": [
+    {
+      "prompt": "Flat 2D graphic animation, matte black ground, the signature halftone dot-gradient running black through orange, red, magenta into purple as the only colour event, locked static camera throughout, hard flat edges with pixel-dissolve dithering as the sole texture. [0 to 6 seconds] Camera static, wide. Subject: a packed wall of overlapping flat AI-shape clutter — tracking-box outlines and dissolving fragment tiles in the style of [img_03] — crowding every inch of frame. Action: the shapes tremble and jostle against each other, overlapping without ever resolving into anything legible. Setting: flat black ground, no depth, no horizon. Sound: true silence for the full 6 seconds, no hiss, no hum, no room tone. [6 to 7 seconds] Hard cut to camera static. Subject: the 36 numeral logotype from [img_06], unchanged. Action: it locks dead-center in one motion as a pixel-dissolve wipe sweeps the clutter wall away in the same beat. Setting: flat black ground, now empty around the shape. Sound: one mechanical thud, sharp attack, decay cut off within 0.4 seconds, then immediate silence. [7 to 11 seconds] Hard cut to camera static, held. Subject: the same 36 numeral from [img_06], alone. Action: it holds perfectly still, no motion, no drift. Setting: flat black ground, nothing else in frame. Sound: silence held for the full 4 seconds, no ambience, no hum. [11 to 13 seconds] Hard cut to camera static. Subject: the fal hex-O icon from [img_02], unchanged. Action: it drops into frame beside the 36 numeral and locks into the combined lockup in one motion. Setting: flat black ground, the halftone gradient creeping in from the frame edges. Sound: one dry click, decay under 0.2 seconds, then silence. [13 to 15 seconds] Hard cut to camera static, held to the end. Subject: the full 36×fal lockup with the \"No Slop Allowed\" headline from [img_14], unchanged. Action: it holds without movement on the full-bleed halftone gradient. Setting: the signature gradient key art, edge to edge. Sound: silence held to the final frame, no music, no closing sting.",
+      "image_ids": [
+        "img_02",
+        "img_03",
+        "img_06",
+        "img_14"
+      ],
+      "duration": 15
+    }
+  ],
+  "on_screen_text": [
+    "No Slop Allowed"
+  ],
+  "rule_problems": []
+}

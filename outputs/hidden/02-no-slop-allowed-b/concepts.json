@@ -1,0 +1,456 @@
+{
+  "chosen": "C3",
+  "concepts": [
+    {
+      "id": "C1",
+      "title": "The Press",
+      "one_line_idea": "A massive black press clamps down on a churning mass of chaotic colour and squeezes out one perfect ribbon of the brand's liquid-halftone gradient.",
+      "how_it_proves_the_truth": "The crude, formless mass getting crushed into a single exact gradient line makes visible what the harness does to raw AI output: it forces noise into something disciplined and watchable.",
+      "brand_codes_used": [
+        "Liquid halftone gradient ribbon",
+        "Black top/bottom bands used as the press itself",
+        "'36 x fal' lockup forming from the extruded ribbon"
+      ],
+      "tension": "Mass (the black press, held static and heavy) against delicacy (the thin, exact gradient ribbon it extrudes), held until the ribbon resolves into the lockup in the final frame.",
+      "provocation": "The press holds full compression for several beats longer than feels comfortable before any ribbon is allowed to emerge — a held shot that overstays its welcome on purpose.",
+      "second_read": "Paused mid-crush, the chaotic mass is built from faint grey outlines of the '36' numerals already struggling to form, before the press forces them into the clean final shape — the potential was in the mess all along.",
+      "assets_needed": [
+        "img_01",
+        "img_05"
+      ],
+      "risks": [
+        "The press/mass metaphor could read as literal machinery rather than conceptual if the animation isn't abstract enough",
+        "The extended held compression could be mistaken for a timing error rather than a deliberate pause"
+      ],
+      "axes": {
+        "concept_type": "Demo",
+        "visual_style": "Flat graphic animation",
+        "tension_axis": "Weight: mass against delicacy"
+      },
+      "hook": "A massive black press clamps down on a churning mass of chaotic colour and squeezes out one perfect ribbon of the brand's liquid-halftone gradient.",
+      "story": "The crude, formless mass getting crushed into a single exact gradient line makes visible what the harness does to raw AI output: it forces noise into something disciplined and watchable.",
+      "ending": "The press holds full compression for several beats longer than feels comfortable before any ribbon is allowed to emerge — a held shot that overstays its welcome on purpose."
+    },
+    {
+      "id": "C2",
+      "title": "The Click",
+      "one_line_idea": "A single screen flickers grey static in total silence until one hard impact snaps it into the full-saturation brand gradient, then silence returns.",
+      "how_it_proves_the_truth": "The instant, decisive flip from noise to a finished, saturated piece visualises the self-critique loop resolving: not a gradual polish, but one harnessed decision.",
+      "brand_codes_used": [
+        "Liquid halftone gradient (cream→orange→red-magenta→violet)",
+        "Black bounding bands as the screen's frame",
+        "Bottom-locked caption line appearing only after impact"
+      ],
+      "tension": "Silence, held long and still, against one sudden impact — then silence resumes, so sound never settles into music or wallpaper.",
+      "provocation": "After the impact, the final frame holds in total silence far longer than the viewer expects anything more to happen — an uncomfortable, deliberate dead stop before the logo.",
+      "second_read": "During the 'silent' flicker, single frames of the final gradient colours are already flashing too fast to consciously register — the resolution was always embedded in the noise.",
+      "assets_needed": [
+        "img_01",
+        "img_04",
+        "img_05"
+      ],
+      "risks": [
+        "The impact could land as a cheap jump-scare if the sound design isn't restrained",
+        "The long silent hold at the end could feel like a technical delay rather than an intentional beat"
+      ],
+      "axes": {
+        "concept_type": "Visual metaphor",
+        "visual_style": "Clean studio",
+        "tension_axis": "Sound: silence against impact"
+      },
+      "hook": "A single screen flickers grey static in total silence until one hard impact snaps it into the full-saturation brand gradient, then silence returns.",
+      "story": "The instant, decisive flip from noise to a finished, saturated piece visualises the self-critique loop resolving: not a gradual polish, but one harnessed decision.",
+      "ending": "After the impact, the final frame holds in total silence far longer than the viewer expects anything more to happen — an uncomfortable, deliberate dead stop before the logo."
+    },
+    {
+      "id": "C3",
+      "title": "One Inch Rectangle",
+      "one_line_idea": "A wall-sized screen of grey, featureless generic AI drift fills the frame; a hard cut reveals the entire finished piece lives on a single business-card-sized print on a bare table.",
+      "how_it_proves_the_truth": "Putting a vast, empty output against one small but complete, exact piece of work makes literal that quality is not measured in scale or volume of generation — it's measured in whether it's worth looking at.",
+      "brand_codes_used": [
+        "Liquid halftone gradient key art",
+        "Black bounding bands visible at the card's edges",
+        "Bottom-locked event caption line"
+      ],
+      "tension": "Very large (the wall) against very small (the card), held with no mid-sized shot anywhere in the film.",
+      "provocation": "The large shot is deliberately inert — a genuinely boring, featureless grey-brown drift held for an uncomfortably long stretch before the cut, longer than a short film 'should' allow.",
+      "second_read": "On rewatch, the grey wall footage is revealed to be a two-second loop repeating without variation — unlike the one small card, which is singular and never repeats.",
+      "assets_needed": [
+        "img_01",
+        "img_04",
+        "img_11"
+      ],
+      "risks": [
+        "The deliberately boring large shot risks being read as a production or budget failure rather than a critique",
+        "Viewers scrubbing quickly may miss that the big shot loops"
+      ],
+      "axes": {
+        "concept_type": "Before / after",
+        "visual_style": "Clean studio",
+        "tension_axis": "Scale: very large against very small"
+      },
+      "hook": "A wall-sized screen of grey, featureless generic AI drift fills the frame; a hard cut reveals the entire finished piece lives on a single business-card-sized print on a bare table.",
+      "story": "Putting a vast, empty output against one small but complete, exact piece of work makes literal that quality is not measured in scale or volume of generation — it's measured in whether it's worth looking at.",
+      "ending": "The large shot is deliberately inert — a genuinely boring, featureless grey-brown drift held for an uncomfortably long stretch before the cut, longer than a short film 'should' allow."
+    },
+    {
+      "id": "C4",
+      "title": "Museum Label",
+      "one_line_idea": "A severe gallery wall-label frame keeps trying to contain a bouncing pop-coloured squiggle until the squiggle is finally disciplined into the exact shape of the '36' logotype.",
+      "how_it_proves_the_truth": "Showing playful, undisciplined generative energy getting forcibly framed into something precise and official is a direct image of the harness's self-critique loop at work.",
+      "brand_codes_used": [
+        "'36' custom chunky slanted logotype",
+        "Small-caps caption type feel used as the museum label",
+        "Brand colours (lime, magenta) as the 'raw' playful material"
+      ],
+      "tension": "Severe, high-culture framing against pop, playful colour and motion, held until the final frame where the logo itself carries both: a severe shape filled with pop colour.",
+      "provocation": "Each time the squiggle escapes the frame it gets snapped back with increasing, almost punishing severity on a hard cut — funny to some, uncomfortable to others.",
+      "second_read": "The museum label text, illegible at speed, actually reads the real line 'No Slop Allowed' in tiny caption type — only legible on a freeze-frame.",
+      "assets_needed": [
+        "img_05",
+        "img_02"
+      ],
+      "risks": [
+        "The snap-back motion could tip into cute gag territory if played for charm instead of severity",
+        "The pop squiggle could dominate the frame and break the single-subject rule if not kept subordinate to the label system"
+      ],
+      "axes": {
+        "concept_type": "Visual metaphor",
+        "visual_style": "Flat graphic animation",
+        "tension_axis": "Register: high culture against pop, severe against playful"
+      },
+      "hook": "A severe gallery wall-label frame keeps trying to contain a bouncing pop-coloured squiggle until the squiggle is finally disciplined into the exact shape of the '36' logotype.",
+      "story": "Showing playful, undisciplined generative energy getting forcibly framed into something precise and official is a direct image of the harness's self-critique loop at work.",
+      "ending": "Each time the squiggle escapes the frame it gets snapped back with increasing, almost punishing severity on a hard cut — funny to some, uncomfortable to others."
+    },
+    {
+      "id": "C5",
+      "title": "Same Circle",
+      "one_line_idea": "A single wobbly, hand-sketched circle is hard-cut into the exact same circle rendered as the polished liquid-halftone aperture icon — then the whole beat repeats once, slightly rougher.",
+      "how_it_proves_the_truth": "Using identical geometry for both states proves it's the same creative seed, pushed through the harness into something finished — raw and polished are the same idea, disciplined.",
+      "brand_codes_used": [
+        "fal's gear/aperture squircle icon",
+        "Liquid halftone gradient finish",
+        "Black/cream bounding bands as the frame"
+      ],
+      "tension": "Raw, matte, scratchy line against polished, smooth gradient finish, held as a hard binary cut with zero blending, repeated once to prove it's a system and not an accident.",
+      "provocation": "On the second repeat, the raw sketch is drawn noticeably worse and more hesitant than the first before it still snaps to polished — undercutting the expectation of a clean improvement curve.",
+      "second_read": "Counted frame by frame, the raw circle is drawn with exactly 36 short strokes — a numeral easter egg only visible on a slow rewatch.",
+      "assets_needed": [
+        "img_05",
+        "img_10",
+        "img_01"
+      ],
+      "risks": [
+        "The 36-stroke detail may go entirely unnoticed, leaving only a simple raw/polished gag",
+        "The two-repeat structure could feel repetitive rather than systemic within a short runtime"
+      ],
+      "axes": {
+        "concept_type": "Before / after",
+        "visual_style": "Flat graphic animation",
+        "tension_axis": "Finish: raw against polished"
+      },
+      "hook": "A single wobbly, hand-sketched circle is hard-cut into the exact same circle rendered as the polished liquid-halftone aperture icon — then the whole beat repeats once, slightly rougher.",
+      "story": "Using identical geometry for both states proves it's the same creative seed, pushed through the harness into something finished — raw and polished are the same idea, disciplined.",
+      "ending": "On the second repeat, the raw sketch is drawn noticeably worse and more hesitant than the first before it still snaps to polished — undercutting the expectation of a clean improvement curve."
+    }
+  ],
+  "scores": [
+    {
+      "id": "C3",
+      "score": 8,
+      "taste_score": "4T",
+      "reason": "Juxtaposing an inert, looping vast wall against one small, singular, complete card makes 'quality over volume of generation' directly legible as the harness's output, without any generated text or morph risk."
+    },
+    {
+      "id": "C5",
+      "score": 8,
+      "taste_score": "4T",
+      "reason": "Identical geometry carried from raw sketch to fal's polished aperture icon, repeated with a rougher second pass, makes literal that the harness disciplines the same seed through iteration — directly matching the stated product truth with low structural risk."
+    },
+    {
+      "id": "C2",
+      "score": 5,
+      "taste_score": "3",
+      "reason": "One instant click visualizes a single snap decision, not the stated 'self-critique and iterate' loop, so the device is structurally safe but misrepresents the exact product truth it's meant to prove."
+    },
+    {
+      "id": "C1",
+      "score": 3,
+      "taste_score": "2",
+      "reason": "The climax requires chaotic matter to continuously morph into the precise '36 x fal' lockup, which is exactly the flagged morph/text-formation risk and threatens to break logo identity rather than reveal it."
+    },
+    {
+      "id": "C4",
+      "score": 3,
+      "taste_score": "2",
+      "reason": "Two stacked text-dependent payoffs — a squiggle morphing into an exact logotype silhouette and a caption legible only on freeze-frame — compound the risk of broken or illegible brand marks, a consequential structural failure."
+    }
+  ],
+  "taste": {
+    "profile": {
+      "brand": "No Slop Allowed (36 Labs x fal)",
+      "product_type": "SERVICE",
+      "tones": [
+        "BOLD",
+        "TECHNICAL"
+      ],
+      "product_truth": "It's a one-day hackathon that forces teams to build an AI 'harness' which plans, self-critiques, and iterates — producing a finished video actually worth watching, not generic AI slop.",
+      "audience": "AI engineers, creative technologists, and generative-media builders in or visiting London who want to prove their craft in applied, agentic creative AI — and potentially get fast-tracked into 36 Labs' hiring pipeline.",
+      "brand_codes": [
+        "Liquid halftone gradient (cream→orange→red-magenta→violet) bounded by solid black top/bottom bands",
+        "'36' custom chunky slanted logotype in white/cream on black",
+        "'36 x fal' lockup — always the two marks joined by an 'x', never solo",
+        "fal's gear/aperture squircle icon preceding lowercase 'fal' wordmark",
+        "Dark rounded pill badge reading 'PRIZE POOL $4,000'",
+        "Bottom-locked caption line: 'No Slop Allowed · Sat 28 Nov · Ramen Space, Dalston'"
+      ],
+      "brand_line": "No Slop Allowed",
+      "colours": [
+        "#0E0E0E",
+        "#F4ECDD",
+        "#F0401A",
+        "#E8197A",
+        "#8A2BE2",
+        "#7FE8FA",
+        "#2E2A0E",
+        "#B6FF3C"
+      ],
+      "type_feel": "chunky slanted custom numerals paired with plain small-caps sans captions — poster-flat, not corporate",
+      "category_defaults": [
+        "Generic hackathon/startup event photography: laptops, crowded tables, lanyards",
+        "Sponsor-logo-wall collages",
+        "Bright, cheerful corporate gradients and stock 'teamwork' imagery",
+        "Overused neon-cyberpunk 'AI' visual clichés (circuit patterns, glowing brains, robot hands)",
+        "Polished studio lifestyle shots of 'developers smiling at screens'"
+      ],
+      "avoid": [
+        "Implying this is a mass-attendance or open walk-in event — it's small, invite-approved, ~100 registrants",
+        "Implying guaranteed job offer at 36 Labs — only a fast-track interview chance",
+        "Overstating prize pool beyond confirmed $4,000",
+        "Using 'No Slop Allowed' to disparage AI video generation broadly — it's about raising the bar, not mocking the medium",
+        "Implying 36 Labs is a large/mature company — it's an early-stage, seed startup",
+        "Literal AI-slop aesthetics: warped faces/hands, nonsensical text, over-smoothed generic renders",
+        "Mixing fal's dark-olive/neon-lime product palette into the primary 36 x fal event gradient",
+        "Using Luma/browser UI screenshots as brand imagery",
+        "Illegible glitch-text typography treatments",
+        "Generic corporate gloss or cheerful stock-photo energy that contradicts the anti-hype tone"
+      ],
+      "assets": [
+        {
+          "id": "img_01",
+          "role": "product",
+          "usable": true,
+          "note": "Primary square key-art: black-bounded liquid halftone gradient, '36 x fal' lockup, full event caption line — core usable hero asset."
+        },
+        {
+          "id": "img_02",
+          "role": "style",
+          "usable": true,
+          "note": "36 Labs manifesto image — dot-matrix crowd silhouette with CV bounding-box tags and headline 'Teaching machines what wins human attention'; figures are anonymous silhouettes, not identifiable individuals. Strong tone/positioning reference, not event-specific art."
+        },
+        {
+          "id": "img_03",
+          "role": "style",
+          "usable": true,
+          "note": "Cinematic, film-grain still of a silhouetted figure from behind against a window — no identifiable face. Useful only as a reference for the 'worth-watching' output quality bar, not as event marketing itself."
+        },
+        {
+          "id": "img_04",
+          "role": "other",
+          "usable": true,
+          "note": "Pure pink/magenta bokeh texture, no branding — usable as abstract background texture if tonally matched."
+        },
+        {
+          "id": "img_05",
+          "role": "logo",
+          "usable": true,
+          "note": "Standalone white '36' logotype on black — clean brand mark for lockups or endframes."
+        },
+        {
+          "id": "img_07",
+          "role": "product",
+          "usable": true,
+          "note": "Wide hero banner with 'No Slop Allowed' headline, '36 x fal' lockup, and 'PRIZE POOL $4,000' pill badge — strongest asset for key messaging."
+        },
+        {
+          "id": "img_08",
+          "role": "other",
+          "usable": true,
+          "note": "fal's own product ad (dark olive, neon cyan/lime) — shows partner's visual language; use only for partner context, not as primary event palette."
+        },
+        {
+          "id": "img_10",
+          "role": "style",
+          "usable": true,
+          "note": "Internal brand-system moodboard for fal's gear icon and swatches — lower quality/finish, best as a background reference, not hero art."
+        },
+        {
+          "id": "img_11",
+          "role": "other",
+          "usable": true,
+          "note": "Soft pastel painterly texture, no text/logo — usable as ambient background filler."
+        },
+        {
+          "id": "img_13",
+          "role": "product",
+          "usable": true,
+          "note": "Near-duplicate wide crop of img_01's key-art system; usable as an alternate aspect ratio of the same hero asset."
+        },
+        {
+          "id": "img_14",
+          "role": "person",
+          "usable": false,
+          "note": "Studio headshot of a recognisable individual — per policy, real-person imagery is never usable."
+        }
+      ],
+      "uncertain": [
+        "product_type set to SERVICE since this is an event/hackathon rather than a physical/digital good — closest fit among allowed categories",
+        "Tones BOLD/TECHNICAL inferred from 'no-nonsense, research-grounded builder energy' language; PLAYFUL undertone also present in the tagline but kept secondary",
+        "img_14's subject assumed to be a real, identifiable person (standard studio headshot) rather than a synthetic/stock-anonymized image — treated conservatively as not usable",
+        "img_02 and img_03 figures assumed non-identifiable (silhouette/back-of-head) based on description"
+      ]
+    },
+    "judgments": [
+      {
+        "id": "C1",
+        "structural": "revisable",
+        "nearest_template": "morph-transition reveal (AI-video default: chaos matter morphing into readable logotype/lockup)",
+        "substitution_test": "fail",
+        "professional": "conditional",
+        "resonance": "medium",
+        "score": "2",
+        "decisive_reason": "The climax requires chaotic matter to continuously morph into the precise '36 x fal' lockup, which is exactly the flagged morph/text-formation risk and threatens to break logo identity rather than reveal it.",
+        "counterweight": "The static, overlong press-hold before any release is a genuinely disciplined use of duration-as-provocation that fits the BOLD/TECHNICAL tone.",
+        "fix": "Cut hard from the extruded ribbon to the pre-made static key-art lockup instead of morphing matter into logo shape, removing the generative-text risk."
+      },
+      {
+        "id": "C2",
+        "structural": "pass",
+        "nearest_template": "noise-to-signal sudden reveal flip",
+        "substitution_test": "fail",
+        "professional": "conditional",
+        "resonance": "medium",
+        "score": "3",
+        "decisive_reason": "One instant click visualizes a single snap decision, not the stated 'self-critique and iterate' loop, so the device is structurally safe but misrepresents the exact product truth it's meant to prove.",
+        "counterweight": "The silence-impact-silence sound structure is a precise, restrained rhythmic choice that renders with very low structural risk.",
+        "fix": "Insert at least two visible correction passes before the final snap so the mechanism reads as iteration, not a single flip."
+      },
+      {
+        "id": "C3",
+        "structural": "pass",
+        "nearest_template": "scale-contrast quality-vs-volume comparison (non-standard formula)",
+        "substitution_test": "pass",
+        "professional": "ship",
+        "resonance": "high",
+        "score": "4T",
+        "decisive_reason": "Juxtaposing an inert, looping vast wall against one small, singular, complete card makes 'quality over volume of generation' directly legible as the harness's output, without any generated text or morph risk.",
+        "counterweight": "The deliberately boring, long static wall shot risks reading as production/budget failure rather than intentional critique, especially with sound off.",
+        "fix": "Add a brief, subtle loop-seam flash early in the wall shot so the artifice registers faster and can't be mistaken for an error."
+      },
+      {
+        "id": "C4",
+        "structural": "revisable",
+        "nearest_template": "framing-discipline containment gag (order vs. chaos)",
+        "substitution_test": "fail",
+        "professional": "no",
+        "resonance": "low",
+        "score": "2",
+        "decisive_reason": "Two stacked text-dependent payoffs — a squiggle morphing into an exact logotype silhouette and a caption legible only on freeze-frame — compound the risk of broken or illegible brand marks, a consequential structural failure.",
+        "counterweight": "The severity/playfulness tension and punishing snap-back cut rhythm are a distinctive device well matched to the brand's bold voice.",
+        "fix": "Replace the squiggle-to-logotype morph with a hard cut to the pre-made '36' asset (img_05), keeping the framing-discipline idea without generative text risk."
+      },
+      {
+        "id": "C5",
+        "structural": "pass",
+        "nearest_template": "before/after hard-cut comparison",
+        "substitution_test": "pass",
+        "professional": "ship",
+        "resonance": "high",
+        "score": "4T",
+        "decisive_reason": "Identical geometry carried from raw sketch to fal's polished aperture icon, repeated with a rougher second pass, makes literal that the harness disciplines the same seed through iteration — directly matching the stated product truth with low structural risk.",
+        "counterweight": "The claimed 36-stroke easter egg is unverifiable by a video model and almost certainly imperceptible to any viewer, making that specific detail more aspirational than functional.",
+        "fix": "Drop the unverifiable 36-stroke claim and instead make the second repeat's rough line quality visibly distinct so the iteration beat reads on first watch."
+      }
+    ],
+    "assets": [
+      {
+        "id": "img_01",
+        "path": "outputs/02-no-slop-allowed-b-20261128-154157/refs/img_01.jpg",
+        "kind": "image",
+        "role": "product",
+        "description": "Square event key-art: black top/bottom bands with a liquid halftone gradient (cream→orange→red→magenta→violet) through the middle, white '36 x fal' wordmark/lockup centered, event line 'No Slop Allowed · Sat 28 Nov · Ramen Space, Dalston' set in clean sans caption type at the bottom. (quality 5/5)"
+      },
+      {
+        "id": "img_02",
+        "path": "outputs/02-no-slop-allowed-b-20261128-154157/refs/img_02.jpg",
+        "kind": "image",
+        "role": "detail",
+        "description": "36 Labs brand/manifesto image: near-black cityscape of walking silhouettes rendered in dot-matrix/halftone noise, two figures picked out with CV-style bounding boxes and labels (name, age, city, interest tags) in purple and amber, large headline 'Teaching machines what wins human attention' and the '36' logo top-left. (quality 5/5)"
+      },
+      {
+        "id": "img_03",
+        "path": "outputs/02-no-slop-allowed-b-20261128-154157/refs/img_03.jpg",
+        "kind": "image",
+        "role": "lifestyle",
+        "description": "Cinematic, film-grain still of a man in a dark suit seen from behind, silhouetted against a sunlit period window with floral wallpaper and timber floor — a framed, art-directed 'worth-watching' video-still aesthetic (not event marketing, but a reference for the quality bar entrants are building toward). (quality 5/5)"
+      },
+      {
+        "id": "img_04",
+        "path": "outputs/02-no-slop-allowed-b-20261128-154157/refs/img_04.jpg",
+        "kind": "image",
+        "role": "texture",
+        "description": "Abstract macro bokeh of soft pink/magenta light discs scattered on near-black — pure texture, no branding or text. (quality 4/5)"
+      },
+      {
+        "id": "img_05",
+        "path": "outputs/02-no-slop-allowed-b-20261128-154157/refs/img_05.jpg",
+        "kind": "image",
+        "role": "detail",
+        "description": "Standalone white '36' wordmark/logo centered on solid black. (quality 5/5)"
+      },
+      {
+        "id": "img_07",
+        "path": "outputs/02-no-slop-allowed-b-20261128-154157/refs/img_07.jpg",
+        "kind": "image",
+        "role": "product",
+        "description": "Wide hero banner: same liquid halftone gradient background, bold 'No Slop Allowed' headline in cream type, small '36 x fal' logo lockup top-left and a dark pill badge reading 'PRIZE POOL $4,000' top-right. (quality 5/5)"
+      },
+      {
+        "id": "img_08",
+        "path": "outputs/02-no-slop-allowed-b-20261128-154157/refs/img_08.jpg",
+        "kind": "image",
+        "role": "detail",
+        "description": "fal brand ad on a dark olive-brown field: white fal logo lockup with video/image/audio glyph icons, cyan headline 'Your full stack for generative media', lime-green abstract blob shape top-right and a pink textured swatch and lime pixel-scatter accents — this is fal's own product marketing, showing the partner's visual language. (quality 4/5)"
+      },
+      {
+        "id": "img_10",
+        "path": "outputs/02-no-slop-allowed-b-20261128-154157/refs/img_10.jpg",
+        "kind": "image",
+        "role": "detail",
+        "description": "Design-exploration composition: a white squircle card holding a dashed-line gear/aperture icon (the fal mark) centered on a grainy lavender noise field, flanked by a dark-green swatch with lime dots and a violet swatch with lilac dots — a UI/brand-system mood board rather than a finished creative asset. (quality 3/5)"
+      },
+      {
+        "id": "img_11",
+        "path": "outputs/02-no-slop-allowed-b-20261128-154157/refs/img_11.jpg",
+        "kind": "image",
+        "role": "texture",
+        "description": "Soft painterly abstract texture of swirling pastel green, lilac and pink brushed streaks — ambient background texture with no text or logo. (quality 3/5)"
+      },
+      {
+        "id": "img_13",
+        "path": "outputs/02-no-slop-allowed-b-20261128-154157/refs/img_13.jpg",
+        "kind": "image",
+        "role": "product",
+        "description": "Square variant of the key-art (duplicate framing of img_01): black bands, liquid halftone gradient, white '36 x fal' lockup, event details caption at bottom. (quality 5/5)"
+      },
+      {
+        "id": "img_14",
+        "path": "outputs/02-no-slop-allowed-b-20261128-154157/refs/img_14.jpg",
+        "kind": "image",
+        "role": "lifestyle",
+        "description": "Clean studio portrait of a young man with curly dark hair and light stubble, wearing a plain black crewneck, against a flat light-grey backdrop — a neutral 'builder/participant' headshot with no event branding. (quality 4/5)"
+      }
+    ]
+  }
+}

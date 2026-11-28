@@ -1,0 +1,501 @@
+{
+  "chosen": "C3",
+  "concepts": [
+    {
+      "id": "C1",
+      "title": "The Rejection Seal",
+      "one_line_idea": "A flat, severe heraldic seal inspects a parade of glossy, pop-gloss AI renders, dissolving most into static and letting exactly one pass unmarked.",
+      "how_it_proves_the_truth": "The pipeline is shown physically filtering its own output — most 'impressive' generations fail inspection and dissolve, proving the harness critiques rather than just produces more AI content.",
+      "brand_codes_used": [
+        "pixel-dissolve glitch motif",
+        "fal hexagonal 'O' icon as the stamp shape",
+        "signature halftone gradient backdrop",
+        "bold rounded 36 logotype on end card"
+      ],
+      "tension": "Register is held from first frame to last: every rejected subject is maximally pop and glossy, the seal apparatus is maximally severe, geometric and heraldic — neither side ever softens toward the other.",
+      "provocation": "The seal rejects the single shiniest, most spectacular render in the lineup, implying the best-looking AI output is still the most likely to be slop.",
+      "second_read": "The one image that survives inspection is the plainest, least decorated frame in the sequence — on rewatch it reveals 'finished' and 'impressive' are not the same claim.",
+      "assets_needed": [
+        "img_07",
+        "img_08",
+        "img_11",
+        "img_02",
+        "img_06"
+      ],
+      "risks": [
+        "Stamp motif can tip into a generic compliance-ad cliché if timing is loose",
+        "Needs exact comedic rhythm or it reads as a pretty-picture listicle",
+        "Risk of looking decorative if the severity of the seal isn't graphically extreme"
+      ],
+      "axes": {
+        "concept_type": "Visual metaphor",
+        "visual_style": "Flat graphic animation",
+        "tension_axis": "Register: high culture against pop, severe against playful"
+      },
+      "hook": "A flat, severe heraldic seal inspects a parade of glossy, pop-gloss AI renders, dissolving most into static and letting exactly one pass unmarked.",
+      "story": "The pipeline is shown physically filtering its own output — most 'impressive' generations fail inspection and dissolve, proving the harness critiques rather than just produces more AI content.",
+      "ending": "The seal rejects the single shiniest, most spectacular render in the lineup, implying the best-looking AI output is still the most likely to be slop."
+    },
+    {
+      "id": "C2",
+      "title": "Spec Sheet No. 36",
+      "one_line_idea": "A dead-still vintage mail-order catalogue of numbered AI-generated items holds its pose until one entry convulses into pixel-dissolve static mid-page.",
+      "how_it_proves_the_truth": "The stillness performs the lie of 'finished product'; the sudden glitch exposes the harness's live self-critique catching a bad generation inside what looked like an already-shipped catalogue.",
+      "brand_codes_used": [
+        "pixel-dissolve glitch",
+        "halftone gradient as swatch ground",
+        "bold rounded numeral type for catalogue entries",
+        "fal hex-O as a certification stamp"
+      ],
+      "tension": "Tempo is held as long, frozen, record-framed catalogue stillness, broken exactly once by a violent, unscripted movement — no other shot moves.",
+      "provocation": "The glitching entry is staged as the catalogue's flagship, highest-value item — the one you'd bet on fails hardest.",
+      "second_read": "The failing item's catalogue number, visible only on a paused frame, is '36' — the brand quietly marking itself as the one that gets caught and corrected.",
+      "assets_needed": [
+        "img_07",
+        "img_08",
+        "img_11",
+        "img_09",
+        "img_12",
+        "img_06",
+        "img_02"
+      ],
+      "risks": [
+        "Catalogue stillness can read as generic stock-photo pacing if not graphically bold",
+        "The single sudden movement must be genuinely startling, not just a transition effect",
+        "Could collapse into a product-ad template with a glitch bolted on for novelty"
+      ],
+      "axes": {
+        "concept_type": "Visual metaphor",
+        "visual_style": "Retro catalogue",
+        "tension_axis": "Tempo: stillness against sudden movement"
+      },
+      "hook": "A dead-still vintage mail-order catalogue of numbered AI-generated items holds its pose until one entry convulses into pixel-dissolve static mid-page.",
+      "story": "The stillness performs the lie of 'finished product'; the sudden glitch exposes the harness's live self-critique catching a bad generation inside what looked like an already-shipped catalogue.",
+      "ending": "The glitching entry is staged as the catalogue's flagship, highest-value item — the one you'd bet on fails hardest."
+    },
+    {
+      "id": "C3",
+      "title": "One Thud",
+      "one_line_idea": "A packed wall of overlapping flat AI-shape clutter sits in total silence until one hard rectangle locks into frame with a single mechanical thud, then silence returns.",
+      "how_it_proves_the_truth": "The silent clutter is literally 'more AI output' with nothing in it worth a sound; the one impact marks the single output the harness judged worth the audience's attention.",
+      "brand_codes_used": [
+        "halftone gradient dissolving into the clutter",
+        "pixel-dissolve wipes clearing the mess",
+        "bold rounded 36 numeral as the surviving shape",
+        "fal hex-O appearing only after the cut"
+      ],
+      "tension": "Sound is held as near-unbearable silence through the dense, chaotic first half, broken by exactly one impact, then silence resumes to the end — no music, no wallpaper.",
+      "provocation": "The silent 'before' section is allowed to run uncomfortably long and genuinely chaotic before the cut, testing the viewer's patience on purpose.",
+      "second_read": "On rewatch, a tiny 36-shaped outline is visible buried inside the chaotic clutter from the first frame — it was there all along, waiting to be separated from the noise.",
+      "assets_needed": [
+        "img_03",
+        "img_02",
+        "img_14",
+        "img_06"
+      ],
+      "risks": [
+        "Extended silence can feel like dead air instead of tension without exact timing",
+        "The single impact sound must be precisely designed or it reads as a stock glitch SFX",
+        "Flat clutter risks resembling generic kinetic-type motion graphics"
+      ],
+      "axes": {
+        "concept_type": "Before / after",
+        "visual_style": "Flat graphic animation",
+        "tension_axis": "Sound: silence against impact"
+      },
+      "hook": "A packed wall of overlapping flat AI-shape clutter sits in total silence until one hard rectangle locks into frame with a single mechanical thud, then silence returns.",
+      "story": "The silent clutter is literally 'more AI output' with nothing in it worth a sound; the one impact marks the single output the harness judged worth the audience's attention.",
+      "ending": "The silent 'before' section is allowed to run uncomfortably long and genuinely chaotic before the cut, testing the viewer's patience on purpose."
+    },
+    {
+      "id": "C4",
+      "title": "Hard Edges Only",
+      "one_line_idea": "Bold manifesto lines in the brand's rounded type physically carve themselves, one by one, as hard matte shapes cut free of a soft, reflective, iridescent slop-blob ground.",
+      "how_it_proves_the_truth": "Each statement is enacted materially: the harness is shown turning formless glossy excess into something exact and finished, not just claiming to.",
+      "brand_codes_used": [
+        "bold rounded 'No Slop Allowed' headline treatment",
+        "halftone gradient used as the slop material's surface",
+        "pixel-dissolve at the moment of separation",
+        "36 logotype as the final carved shape"
+      ],
+      "tension": "Material tension is held identically across every line: hard, matte, cut-paper typography against the same soft, wet, reflective slop field, the same cutting gesture repeated without variation.",
+      "provocation": "The soft reflective slop is made genuinely beautiful and tempting, so cutting it away produces real discomfort rather than easy satisfaction.",
+      "second_read": "The discarded off-cuts of slop, seen together in a freeze-frame, arrange into the shapes of generic AI buzzwords — a hidden joke only visible on a paused viewing.",
+      "assets_needed": [
+        "img_14",
+        "img_06",
+        "img_02"
+      ],
+      "risks": [
+        "Text-led manifesto format risks the words doing the proving instead of the image",
+        "Could drift into a typography showreel if the cutting motion isn't sharp and specific",
+        "Flat animation may struggle to sell tactile soft-vs-hard material contrast convincingly"
+      ],
+      "axes": {
+        "concept_type": "Manifesto",
+        "visual_style": "Flat graphic animation",
+        "tension_axis": "Material: hard against soft, matte against reflective"
+      },
+      "hook": "Bold manifesto lines in the brand's rounded type physically carve themselves, one by one, as hard matte shapes cut free of a soft, reflective, iridescent slop-blob ground.",
+      "story": "Each statement is enacted materially: the harness is shown turning formless glossy excess into something exact and finished, not just claiming to.",
+      "ending": "The soft reflective slop is made genuinely beautiful and tempting, so cutting it away produces real discomfort rather than easy satisfaction."
+    },
+    {
+      "id": "C5",
+      "title": "The Old Caliper",
+      "one_line_idea": "In a bare white studio, an ancient stone measuring tool tests a glossy, state-of-the-art CG creature render, and the instant it fails the old standard, it dissolves into pixels on the spot.",
+      "how_it_proves_the_truth": "Placing an ancient, unforgiving standard against today's most polished AI render in one gesture shows the harness holding new output to a stricter, older bar than 'looks impressive.'",
+      "brand_codes_used": [
+        "pixel-dissolve glitch as the failure moment",
+        "fal hex-O icon etched into the ancient tool",
+        "bold rounded 36 numeral on the end card",
+        "halftone gradient confined to the final logo card"
+      ],
+      "tension": "Era is held without resolving which side wins: the worn ancient instrument and the glossy current render share the same frame, light and authority until the final cut.",
+      "provocation": "The ancient tool is given more visual authority than the cutting-edge render, unsettling the assumption that old automatically means obsolete.",
+      "second_read": "On close inspection, the engraved markings on the ancient tool are the fal hex-O pattern — the 'ancient standard' was the brand's critique system all along.",
+      "assets_needed": [
+        "img_07",
+        "img_08",
+        "img_11",
+        "img_09",
+        "img_12",
+        "img_06",
+        "img_02"
+      ],
+      "risks": [
+        "Can tip into reverent 'museum ad' tone if lighting becomes precious instead of dry",
+        "The ancient prop risks reading as a generic history cliché if not designed distinctively",
+        "Needs exact single-shot staging or the tension collapses into a static diorama"
+      ],
+      "axes": {
+        "concept_type": "Visual metaphor",
+        "visual_style": "Clean studio",
+        "tension_axis": "Era: ancient against current"
+      },
+      "hook": "In a bare white studio, an ancient stone measuring tool tests a glossy, state-of-the-art CG creature render, and the instant it fails the old standard, it dissolves into pixels on the spot.",
+      "story": "Placing an ancient, unforgiving standard against today's most polished AI render in one gesture shows the harness holding new output to a stricter, older bar than 'looks impressive.'",
+      "ending": "The ancient tool is given more visual authority than the cutting-edge render, unsettling the assumption that old automatically means obsolete."
+    }
+  ],
+  "scores": [
+    {
+      "id": "C3",
+      "score": 10,
+      "taste_score": "5",
+      "reason": "Sound is used structurally—held silence broken by one precise thud—so the device enacts the harness's self-critique truth rather than illustrating it with imagery alone."
+    },
+    {
+      "id": "C2",
+      "score": 7,
+      "taste_score": "4P",
+      "reason": "The stillness-broken-once structure dramatizes the harness catching its own flagship failure with real precision, but the concept leans on legible generated catalogue numerals that carry real misread risk."
+    },
+    {
+      "id": "C1",
+      "score": 5,
+      "taste_score": "3",
+      "reason": "The seal-rejects-content mechanic is a familiar AI-moderation trope any brand could claim, so specificity rests on asset dressing rather than the structure itself."
+    },
+    {
+      "id": "C5",
+      "score": 5,
+      "taste_score": "3",
+      "reason": "The mechanism by which an ancient caliper 'tests' a CG creature is physically undefined, so the central judgment risks reading as a static diorama rather than a demonstrated action."
+    },
+    {
+      "id": "C4",
+      "score": 3,
+      "taste_score": "2",
+      "reason": "The core mechanic requires a continuous morph from soft reflective material into carved type, which is exactly the morphing/melting failure mode video models struggle to render without artifacts or identity drift."
+    }
+  ],
+  "taste": {
+    "profile": {
+      "brand": "No Slop Allowed (36 Labs × fal)",
+      "product_type": "SERVICE",
+      "tones": [
+        "BOLD",
+        "TECHNICAL"
+      ],
+      "product_truth": "It pushes builders to turn a generative-AI pipeline into a self-critiquing 'creative harness' that produces a finished video good enough to hold human attention, not just more AI output.",
+      "audience": "London-based AI builders, ML/creative-AI engineers, indie hackers, founders and students competing in a one-day hackathon, plus the wider creative-AI community who'll see the recap.",
+      "brand_codes": [
+        "Custom rounded '36' numeral logotype, white on dark/gradient ground",
+        "fal's hexagonal/gear-outline 'O' icon paired with lowercase 'fal' wordmark in combined lockups",
+        "Signature black→orange→red→magenta→purple halftone dot-gradient backdrop",
+        "Pixel-dissolve/dithering glitch effect breaking apart subjects as a 'mid-generation' motif",
+        "Bold, rounded, friendly sans-serif for 'No Slop Allowed' headline, never thin or script"
+      ],
+      "brand_line": "No Slop Allowed",
+      "colours": [
+        "#0A0A0A",
+        "#FF4B1F",
+        "#E8157A",
+        "#7A2BD9",
+        "#F5F0E6",
+        "#8FE8DE",
+        "#C6FF3D",
+        "#FFC93C"
+      ],
+      "type_feel": "Bold, rounded, confident sans-serif — chunky and friendly, never thin, script, or corporate",
+      "category_defaults": [
+        "Generic hackathon flyers with laptops, lanyards and countdown timers",
+        "Stock photos of diverse people coding at desks",
+        "Clichéd AI imagery: glowing brains, circuit patterns, robot hands",
+        "Dense sponsor-logo-wall banners and schedule grids as hero visuals"
+      ],
+      "avoid": [
+        "Generic, cluttered 'AI slop' look — clip-art mashups, garish oversaturation without intent",
+        "Dense paragraph-of-text slides used as hero imagery",
+        "Third-party UI screenshots (e.g. Luma page chrome) carrying another platform's branding",
+        "Low-information abstract blur/bokeh crops with no subject as standalone hero art",
+        "Using fal's generic platform ad copy as if it were this event's own voice",
+        "Flat, low-contrast renders lacking the cinematic lighting or glossy CG finish that defines the brand",
+        "Implying guaranteed jobs at 36 Labs or overstating attendee numbers/prize structure"
+      ],
+      "assets": [
+        {
+          "id": "img_01",
+          "role": "style",
+          "usable": true,
+          "note": "Cinematic silhouette rider on horse against gradient sky with pixel-dissolve glitch — exemplifies the brand's high-fidelity, non-slop generative look; no identifiable person (full silhouette)."
+        },
+        {
+          "id": "img_02",
+          "role": "logo",
+          "usable": true,
+          "note": "Official 36×fal lockup on the signature halftone gradient with full event line — core brand identity card, directly usable as key art."
+        },
+        {
+          "id": "img_03",
+          "role": "other",
+          "usable": true,
+          "note": "36 Labs positioning slide ('Teaching machines what wins human attention') with ghosted, non-identifiable crowd silhouettes and tracking-box graphic — useful for conceptual/brand context, not hero imagery (dense text)."
+        },
+        {
+          "id": "img_04",
+          "role": "style",
+          "usable": true,
+          "note": "Cinematic film-still mood shot, man shown only from behind (no identifiable face) — supports the 'film still, not render' half of the visual DNA."
+        },
+        {
+          "id": "img_05",
+          "role": "other",
+          "usable": true,
+          "note": "Pure bokeh texture crop, no subject or brand mark — only useful as background texture, not standalone brand image."
+        },
+        {
+          "id": "img_06",
+          "role": "logo",
+          "usable": true,
+          "note": "Standalone '36' wordmark on black — clean core logotype asset."
+        },
+        {
+          "id": "img_07",
+          "role": "style",
+          "usable": true,
+          "note": "CGI panda cubs with glitch trail on flat seamless colour — showcases glossy, high-fidelity creature-render signature and pixel-dissolve motif."
+        },
+        {
+          "id": "img_08",
+          "role": "style",
+          "usable": true,
+          "note": "Glossy iridescent CGI fox on flat teal ground — same render-quality signature, usable as supporting generative-media example."
+        },
+        {
+          "id": "img_09",
+          "role": "place",
+          "usable": true,
+          "note": "Symmetrical glass pavilion render with mirrored reflection — demonstrates the brand's architectural/CG symmetry motif, usable as atmosphere/place-type visual (not the literal venue)."
+        },
+        {
+          "id": "img_10",
+          "role": "other",
+          "usable": true,
+          "note": "Abstract gradient smear with grain, no subject — background texture only."
+        },
+        {
+          "id": "img_11",
+          "role": "style",
+          "usable": true,
+          "note": "Sports car splashing through water with dither overlay on flat sky — strong example of the glossy CG + pixel-dissolve signature pairing."
+        },
+        {
+          "id": "img_12",
+          "role": "place",
+          "usable": true,
+          "note": "Variant pastel glass-pavilion render — reinforces symmetrical architectural motif, same caveat as img_09 (not the real venue)."
+        },
+        {
+          "id": "img_14",
+          "role": "logo",
+          "usable": true,
+          "note": "Full hero banner with 36×fal lockup, $4,000 prize pill, and 'No Slop Allowed' headline on gradient — the most complete single piece of key art for the event."
+        }
+      ],
+      "uncertain": [
+        "product_type set to SERVICE as closest fit; this is technically a one-day event/hackathon, not a conventional service offering",
+        "Tones BOLD/TECHNICAL inferred from provocative naming and hacker/builder framing; PLAYFUL or EDGY could also apply",
+        "brand_line taken as the event name itself ('No Slop Allowed') since no separate tagline was given as 'famous line'",
+        "img_09 and img_12 pavilion renders treated as mood/style assets, not confirmed as the actual Ramen Space venue",
+        "Exact final attendee count and whether all 140+ registrants will attend is unconfirmed"
+      ]
+    },
+    "judgments": [
+      {
+        "id": "C3",
+        "structural": "pass",
+        "nearest_template": "the montage-of-everything formula, inverted into a filtration device",
+        "substitution_test": "pass",
+        "professional": "ship",
+        "resonance": "exceptional",
+        "score": "5",
+        "decisive_reason": "Sound is used structurally—held silence broken by one precise thud—so the device enacts the harness's self-critique truth rather than illustrating it with imagery alone.",
+        "counterweight": "The extended silent clutter section is entirely timing-dependent; if the pacing is off it reads as dead air rather than deliberate tension.",
+        "fix": "Specify the exact duration of the silence and the decay profile of the single thud so sound design can't default to a generic glitch SFX."
+      },
+      {
+        "id": "C1",
+        "structural": "pass",
+        "nearest_template": "inspection/quality-stamp conveyor (performed-authenticity-via-judgment formula)",
+        "substitution_test": "fail",
+        "professional": "conditional",
+        "resonance": "medium",
+        "score": "3",
+        "decisive_reason": "The seal-rejects-content mechanic is a familiar AI-moderation trope any brand could claim, so specificity rests on asset dressing rather than the structure itself.",
+        "counterweight": "Rejecting the shiniest render and letting the plainest one pass is a genuinely sharp, brand-true inversion of 'impressive vs finished.'",
+        "fix": "Replace the universal heraldic-stamp device with an action tied to the harness's actual critique behavior, not a generic rejection-stamp trope."
+      },
+      {
+        "id": "C5",
+        "structural": "revisable",
+        "nearest_template": "old-vs-new prestige juxtaposition (luxury-by-provenance formula)",
+        "substitution_test": "fail",
+        "professional": "conditional",
+        "resonance": "medium",
+        "score": "3",
+        "decisive_reason": "The mechanism by which an ancient caliper 'tests' a CG creature is physically undefined, so the central judgment risks reading as a static diorama rather than a demonstrated action.",
+        "counterweight": "The hidden hex-O engraving as a second read is a strong, specific device tying the ancient object directly to the brand's own critique system.",
+        "fix": "Replace the vague 'testing' gesture with one concrete, physically legible measuring action, such as the tool's edge visibly failing to align with the render."
+      },
+      {
+        "id": "C2",
+        "structural": "revisable",
+        "nearest_template": "stock-catalogue/product-grid formula with a glitch insert",
+        "substitution_test": "pass",
+        "professional": "ship",
+        "resonance": "high",
+        "score": "4P",
+        "decisive_reason": "The stillness-broken-once structure dramatizes the harness catching its own flagship failure with real precision, but the concept leans on legible generated catalogue numerals that carry real misread risk.",
+        "counterweight": "The failing item being numbered '36' is a sharp, self-implicating joke most catalogue-formula films lack.",
+        "fix": "Lock the catalogue numbers and all on-screen text to a pre-designed static graphic layer instead of generated text, removing the legibility risk."
+      },
+      {
+        "id": "C4",
+        "structural": "revisable",
+        "nearest_template": "kinetic-typography manifesto with material morph (trend-editing/tech-futurism adjacent)",
+        "substitution_test": "fail",
+        "professional": "conditional",
+        "resonance": "low",
+        "score": "2",
+        "decisive_reason": "The core mechanic requires a continuous morph from soft reflective material into carved type, which is exactly the morphing/melting failure mode video models struggle to render without artifacts or identity drift.",
+        "counterweight": "Making the slop genuinely seductive before cutting it away, plus the buried-buzzword freeze-frame joke, are specific, disposition-aligned choices.",
+        "fix": "Replace the continuous soft-to-hard morph with a hard cut between two static states, preserving the material contrast without requiring a believable morph transition."
+      }
+    ],
+    "assets": [
+      {
+        "id": "img_01",
+        "path": "outputs/02-no-slop-allowed-a-20261128-154156/refs/img_01.jpg",
+        "kind": "image",
+        "role": "lifestyle",
+        "description": "Cinematic silhouetted figure in cowboy hat riding a galloping horse against a vivid orange-to-pink gradient sky, with a pixel-dissolve glitch effect breaking apart the upper-left background (quality 5/5)"
+      },
+      {
+        "id": "img_02",
+        "path": "outputs/02-no-slop-allowed-a-20261128-154156/refs/img_02.jpg",
+        "kind": "image",
+        "role": "product",
+        "description": "Official '36 × fal' lockup on the signature black→orange→red→magenta→purple halftone gradient, with event line 'No Slop Allowed · Sat 28 Nov · Ramen Space, Dalston' (quality 5/5)"
+      },
+      {
+        "id": "img_03",
+        "path": "outputs/02-no-slop-allowed-a-20261128-154156/refs/img_03.jpg",
+        "kind": "image",
+        "role": "detail",
+        "description": "36 Labs brand slide: dark grained background with ghosted crowd silhouettes, AI-style tracking boxes labelling individuals (name/age/city/interest), headline 'Teaching machines what wins human attention' and the '36' mark (quality 4/5)"
+      },
+      {
+        "id": "img_04",
+        "path": "outputs/02-no-slop-allowed-a-20261128-154156/refs/img_04.jpg",
+        "kind": "image",
+        "role": "lifestyle",
+        "description": "Cinematic film still of a man in a suit, back to camera, standing at a sunlit window in a vintage wallpapered room looking out onto a garden with set tables (quality 5/5)"
+      },
+      {
+        "id": "img_05",
+        "path": "outputs/02-no-slop-allowed-a-20261128-154156/refs/img_05.jpg",
+        "kind": "image",
+        "role": "texture",
+        "description": "Abstract out-of-focus pink bokeh circles on black — pure texture/background crop with no brand marks or subject (quality 3/5)"
+      },
+      {
+        "id": "img_06",
+        "path": "outputs/02-no-slop-allowed-a-20261128-154156/refs/img_06.jpg",
+        "kind": "image",
+        "role": "product",
+        "description": "Standalone '36' wordmark in off-white on solid black background (quality 5/5)"
+      },
+      {
+        "id": "img_07",
+        "path": "outputs/02-no-slop-allowed-a-20261128-154156/refs/img_07.jpg",
+        "kind": "image",
+        "role": "lifestyle",
+        "description": "Two realistic CGI panda cubs walking on a flat yellow seamless background, with a pixel-dissolve glitch trailing off the rear cub (quality 5/5)"
+      },
+      {
+        "id": "img_08",
+        "path": "outputs/02-no-slop-allowed-a-20261128-154156/refs/img_08.jpg",
+        "kind": "image",
+        "role": "lifestyle",
+        "description": "Glossy iridescent blue CGI fox mid-run against a flat mint/teal seamless background (quality 5/5)"
+      },
+      {
+        "id": "img_09",
+        "path": "outputs/02-no-slop-allowed-a-20261128-154156/refs/img_09.jpg",
+        "kind": "image",
+        "role": "lifestyle",
+        "description": "Symmetrical pastel-gradient glass pavilion with a glowing green doorway, flanked by cherry blossom trees, reflected in a still pink-tinted pool (quality 4/5)"
+      },
+      {
+        "id": "img_10",
+        "path": "outputs/02-no-slop-allowed-a-20261128-154156/refs/img_10.jpg",
+        "kind": "image",
+        "role": "texture",
+        "description": "Pure abstract diagonal color-smear gradient (yellow→orange→red→pink) with fine grain texture, no subject (quality 3/5)"
+      },
+      {
+        "id": "img_11",
+        "path": "outputs/02-no-slop-allowed-a-20261128-154156/refs/img_11.jpg",
+        "kind": "image",
+        "role": "lifestyle",
+        "description": "Cream-white sports car splashing through shallow water against a flat teal sky, rendered with a pixel-dither texture overlay (quality 5/5)"
+      },
+      {
+        "id": "img_12",
+        "path": "outputs/02-no-slop-allowed-a-20261128-154156/refs/img_12.jpg",
+        "kind": "image",
+        "role": "detail",
+        "description": "Similar pastel glass-pavilion composition with yellow-green walls and lime-green glowing doorway, flanked by pink flowering shrubs on a pink-sky backdrop (quality 4/5)"
+      },
+      {
+        "id": "img_14",
+        "path": "outputs/02-no-slop-allowed-a-20261128-154156/refs/img_14.jpg",
+        "kind": "image",
+        "role": "product",
+        "description": "Hero banner: '36 × fal' lockup top-left, 'PRIZE POOL $4,000' pill top-right, bold 'No Slop Allowed' headline over a purple-to-orange gradient (quality 5/5)"
+      }
+    ]
+  }
+}

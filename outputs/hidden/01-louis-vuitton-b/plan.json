@@ -1,0 +1,21 @@
+{
+  "concept": "A locked-off, symmetrical studio frame holds an engraved brass lock beside a vachetta strap in total stillness until the lock turns and closes with one audible click — the only motion and sound in the film.",
+  "tagline": "The Click",
+  "brand_color": "#5A3A22",
+  "music_prompt": "",
+  "native_audio": true,
+  "aspect_ratio": "16:9",
+  "shots": [
+    {
+      "prompt": "Locked-off studio film in warm neutral tones — cream ground, aged brass gold, tobacco vachetta tan — one half of the frame lit hard and specular on metal, the other soft and diffuse on leather, static 50mm framing held without drift, fine analog grain on every surface. [0 to 3 seconds] Camera locked off, frontal. The historic Art Nouveau heritage house from [img_01], unchanged, holds motionless as dusk light fades across its stone front in the Parisian garden. Sound: distant Paris street ambience, no music. Hard cut to [3 to 11 seconds] Camera locked off, symmetrical, centred on the exact hard-sided Monogram trunk-bag from [img_07], unchanged, resting on a bare studio floor. It stays completely still: the engraved brass lock catching hard specular light on the left, the vachetta leather handle sitting in soft diffuse light on the right, silence held a beat longer than expected. Sound: faint room tone only, no music. Hard cut to [11 to 12 seconds] Camera cuts to an extreme macro close-up, locked. One anonymous, cropped hand turns the exact brass lock from [img_07], unchanged, once, and it clicks shut. Sound: one sharp mechanical click, no music. Hard cut to [12 to 13.5 seconds] Camera cuts to a macro close-up, locked, on the exact vachetta leather grain from [img_02], unchanged, beside the now-closed brass lock. It holds still, revealing the leather's grain sharing the same rhythmic spacing as the lock's engraved pattern. Sound: faint room tone only, no music. Hard cut to [13.5 to 15 seconds] Camera cuts back to the wide locked frame on the exact trunk-bag from [img_07], unchanged, now closed, the brass lock still catching hard light beside the vachetta handle in soft light. It rests motionless in silence. Sound: one soft leather creak settling, then silence, no music.",
+      "image_ids": [
+        "img_01",
+        "img_07",
+        "img_02"
+      ],
+      "duration": 15
+    }
+  ],
+  "on_screen_text": [],
+  "rule_problems": []
+}

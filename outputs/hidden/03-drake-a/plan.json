@@ -1,0 +1,23 @@
+{
+  "concept": "A flat architectural blueprint of a house unfolds room by room, each space held as a black silhouette until it snaps into full color, revealing a different corner of the Drake Related world.",
+  "tagline": "The Floor Plan",
+  "brand_color": "#0A0A0A",
+  "music_prompt": "",
+  "native_audio": true,
+  "aspect_ratio": "16:9",
+  "shots": [
+    {
+      "prompt": "Flat architectural blueprint animation: matte black ground, thin white chalk-line room outlines, color arriving only in abrupt solid blocks within Drake Related's maroon, lilac and cream palette, static orthographic camera throughout, no floating or drift. No music; sound design carries the film. [0 to 1.5 seconds] Camera static, overhead-flat angle. Subject: a black silhouette room shaped like a speaker grille, anticipating [img_05]. Action: the chalk-line outline holds still. Setting: Studio room on the blueprint. Sound: a muffled bass thump pulses through the wall. [1.5 to 3 seconds] Hard cut to: camera pushes tight. Subject: the exact album mockup from [img_05], unchanged, tracklist and crayon doodles visible. Action: the silhouette snaps instantly into full color. Setting: Studio room, now lit. Sound: a vinyl needle drops into crackle. [3 to 4.5 seconds] Hard cut to: camera static. Subject: a black silhouette room shaped like a dog's ear, anticipating [img_06]. Action: the outline holds still. Setting: Bedroom on the blueprint. Sound: a single chalk-stick scratch. [4.5 to 6 seconds] Hard cut to: camera pushes tight. Subject: the exact dog-donkey mascot graphic from [img_06], unchanged, red eyes and Parental Advisory label visible. Action: the silhouette snaps into full color. Setting: Bedroom, now lit. Sound: a stamped explicit-content thud. [6 to 7.5 seconds] Hard cut to: camera static. Subject: a black silhouette room shaped like a flame-tipped paw print, anticipating [img_07]. Action: the outline holds still. Setting: Kitchen on the blueprint. Sound: a marker tip squeaks once. [7.5 to 9 seconds] Hard cut to: camera pushes tight. Subject: the exact tee from [img_07], unchanged, hand-scrawled red 'FOR ALL THE DOGS' wordmark visible. Action: the silhouette snaps into full color. Setting: Kitchen, now lit. Sound: a marker cap snaps shut. [9 to 10 seconds] Hard cut to: camera static. Subject: a black silhouette room shaped like a rippling pool line, anticipating [img_12]. Action: the outline holds still. Setting: Pool on the blueprint. Sound: a single water drip echoes. [10 to 11.5 seconds] Hard cut to: camera pushes tight. Subject: the exact charcoal tee from [img_12], unchanged, bold text visible. Action: the silhouette snaps into full color. Setting: Pool, now lit. Sound: fabric rustles once. [11.5 to 13 seconds] Hard cut to: camera static. Subject: a black silhouette room shaped like a sneaker sole tread, anticipating [img_09]. Action: the outline holds still, longer than the prior silhouettes. Setting: Closet on the blueprint, the final room. Sound: a zipper pulls slowly. [13 to 15 seconds] Hard cut to: camera pushes slowly into the sole. Subject: the exact NOCTA Air Force 1 from [img_09], unchanged, cursive 'Love You Forever' debossed script and icy sole visible. Action: the silhouette snaps into full color, then the camera holds on the script as a confirming detail. Setting: Closet, fully lit, blueprint complete. Sound: leather creaks once, then silence.",
+      "image_ids": [
+        "img_05",
+        "img_06",
+        "img_07",
+        "img_09",
+        "img_12"
+      ],
+      "duration": 15
+    }
+  ],
+  "on_screen_text": [],
+  "rule_problems": []
+}

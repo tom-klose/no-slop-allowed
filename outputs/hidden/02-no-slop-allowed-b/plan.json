@@ -1,0 +1,24 @@
+{
+  "concept": "A wall-sized screen of grey, featureless generic AI drift fills the frame; a hard cut reveals the entire finished piece lives on a single business-card-sized print on a bare table.",
+  "tagline": "No Slop Allowed",
+  "brand_color": "#0E0E0E",
+  "music_prompt": "",
+  "native_audio": true,
+  "aspect_ratio": "16:9",
+  "shots": [
+    {
+      "prompt": "Flat matte studio record, held in one unmoving lock-off: a vast grey-brown AI-drift field sealed between hard black bands, cut against one sharp cream card on a bare matte table. No floating camera, no color accent beyond the brand's own gradient, hard graphic light throughout. [0 to 2 seconds] Camera: locked frontal, wall-filling. Subject: a vast grey-brown halftone drift, textured like [img_11] but drained to grey-brown. Action: the drift pulses in a slow two-second loop; at 1.5 seconds a single-frame flash breaks the loop, exposing a hard seam before it resets. Setting: the drift fills the entire frame edge to edge, no room, no horizon visible. Sound: a flat electronic hum, constant, no music. [2 to 8 seconds] Camera: locked, unchanged, same frontal hold. Subject: the same grey-brown drift, now carrying [img_04]'s granular bokeh grain, desaturated to match. Action: the loop repeats without variation; the seam flash recurs once near 7 seconds. Setting: same full-frame drift, no edges, nothing else in view. Sound: the hum continues unbroken, flat and unmoving. Hard cut to: [8 to 12 seconds] Camera: locked, close, frontal, level with the tabletop. Subject: the exact card from [img_01], unchanged, business-card-sized, printed with the black-bounded liquid halftone key art and its caption line. Action: the card sits still on a bare dark matte table; nothing else enters frame. Setting: an empty dark surface, no hands, no clutter. Sound: one sharp paper-on-wood tap, then silence. [12 to 15 seconds] Camera: locked, static, identical framing. Subject: the logo from [img_05], unchanged, resting at the card's lower edge beside its own printed caption line. Action: the frame holds without movement as small plain text appears low in frame reading \"No Slop Allowed\". Setting: same bare table, same card, nothing added. Sound: the hum returns briefly, then cuts to silence.",
+      "image_ids": [
+        "img_11",
+        "img_04",
+        "img_01",
+        "img_05"
+      ],
+      "duration": 15
+    }
+  ],
+  "on_screen_text": [
+    "No Slop Allowed"
+  ],
+  "rule_problems": []
+}

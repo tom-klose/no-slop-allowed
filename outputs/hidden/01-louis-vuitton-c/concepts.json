@@ -1,0 +1,306 @@
+{
+  "chosen": "C4",
+  "concepts": [
+    {
+      "id": "C1",
+      "title": "One Stamp, Many",
+      "one_line_idea": "A single blank panel of canvas is struck, over and over in hard cuts, until the empty weave is completely filled with the monogram — then the film pulls back to one stamp alone, revealing the whole field was built from it.",
+      "how_it_proves_the_truth": "Shows, without a word, that the world's most recognised pattern is nothing but a trunk-maker's single mark repeated by hand until it becomes a surface.",
+      "brand_codes_used": [
+        "Monogram canvas (since 1896)",
+        "Trunk-making heritage imagery",
+        "LV initials motif"
+      ],
+      "tension": "Opens on raw, empty canvas; each hard cut adds one stamp until the frame is fully packed monogram; the last shot returns to a single isolated stamp, holding empty-against-packed to the final frame.",
+      "provocation": "The stamping press sound is mechanical and loud — closer to a workshop than a boutique — too blunt for how 'luxury' is expected to sound.",
+      "second_read": "The final isolated stamp is framed identically to the first one: what looked like an ending is the same shape the film began with, now understood as the unit of everything in between.",
+      "assets_needed": [
+        "LV_monogram_canvas_macro",
+        "LV_brass_stamp_die",
+        "LV_logo_endcard"
+      ],
+      "risks": [
+        "The repeated stamping could read as a loop/gimmick if the cuts aren't tightly timed",
+        "Accumulation needs exact pacing or it feels like a montage rather than a built reveal"
+      ],
+      "axes": {
+        "concept_type": "Visual metaphor",
+        "visual_style": "Macro tactile",
+        "tension_axis": "Density: empty against packed"
+      },
+      "hook": "A single blank panel of canvas is struck, over and over in hard cuts, until the empty weave is completely filled with the monogram — then the film pulls back to one stamp alone, revealing the whole field was built from it.",
+      "story": "Shows, without a word, that the world's most recognised pattern is nothing but a trunk-maker's single mark repeated by hand until it becomes a surface.",
+      "ending": "The stamping press sound is mechanical and loud — closer to a workshop than a boutique — too blunt for how 'luxury' is expected to sound."
+    },
+    {
+      "id": "C2",
+      "title": "The Mallet Count",
+      "one_line_idea": "Grainy 16mm follows an anonymous hand striking a brass die into leather with an old wooden mallet, held almost too long on the ritual, before one hard cut lands the finished trim on a current, sharply lit handbag.",
+      "how_it_proves_the_truth": "The same hand tool and the same strike, unchanged for over a century, is what still produces today's recognised good — proven by cutting straight from the old tool to the new object.",
+      "brand_codes_used": [
+        "Trunk-making heritage imagery",
+        "Natural cowhide leather trim",
+        "LV initials motif"
+      ],
+      "tension": "16mm grain, warm tungsten light and an old wooden workbench root the first two-thirds in the past; the hard cut to the clean, cold, contemporary bag shot snaps the film into the present and holds there to the end.",
+      "provocation": "The mallet-strike shot is held for several seconds longer than comfortable — a near-monastic stillness broken only by the repeated impact sound.",
+      "second_read": "The rhythm of the mallet strikes, on replay, is the same rhythm as the single click of the end card's logo appearing — the ritual never stopped, it just changed material.",
+      "assets_needed": [
+        "LV_brass_stamp_die",
+        "LV_cowhide_leather_trim",
+        "LV_workshop_mallet_reference",
+        "LV_logo_endcard"
+      ],
+      "risks": [
+        "If the 16mm grain is overdone it can read as pastiche nostalgia rather than considered contrast",
+        "The era cut must be instant and exact or the tension collapses into a generic 'then and now' montage"
+      ],
+      "axes": {
+        "concept_type": "Sensory ritual",
+        "visual_style": "16mm film",
+        "tension_axis": "Era: ancient against current"
+      },
+      "hook": "Grainy 16mm follows an anonymous hand striking a brass die into leather with an old wooden mallet, held almost too long on the ritual, before one hard cut lands the finished trim on a current, sharply lit handbag.",
+      "story": "The same hand tool and the same strike, unchanged for over a century, is what still produces today's recognised good — proven by cutting straight from the old tool to the new object.",
+      "ending": "The mallet-strike shot is held for several seconds longer than comfortable — a near-monastic stillness broken only by the repeated impact sound."
+    },
+    {
+      "id": "C3",
+      "title": "Two Temperatures",
+      "one_line_idea": "An anonymous hand rests first against a cold brass trunk corner until the skin reacts, then against warm natural cowhide — the film's only subject is the body registering the two materials that make the goods.",
+      "how_it_proves_the_truth": "By literally measuring temperature on skin, the film shows the two raw materials — hardware and hide — that a trunk-maker's workshop still combines into its most recognised objects.",
+      "brand_codes_used": [
+        "Natural cowhide leather trim",
+        "Trunk-making heritage imagery"
+      ],
+      "tension": "Cold, hard, reflective brass against warm, soft, bodily leather is held shot for shot, resolved only in a final frame where both touch the same hand at once.",
+      "provocation": "The camera stays on goosebumps rising on skin against cold metal long enough to feel uncomfortable — bodily realism inside an editorial luxury frame.",
+      "second_read": "The brass trunk corner, reframed in the closing shot, is the same quatrefoil shape as the monogram motif — hardware and emblem are the same geometry.",
+      "assets_needed": [
+        "LV_trunk_brass_corner",
+        "LV_cowhide_leather_trim",
+        "LV_monogram_canvas_macro"
+      ],
+      "risks": [
+        "Skin-on-metal realism could tip into discomfort rather than elegance if lit wrong",
+        "Needs a model direction with zero charm or performance, which is a fine line to hold on camera"
+      ],
+      "axes": {
+        "concept_type": "Origin / craft",
+        "visual_style": "Fashion editorial",
+        "tension_axis": "Temperature: cold against saturated or bodily"
+      },
+      "hook": "An anonymous hand rests first against a cold brass trunk corner until the skin reacts, then against warm natural cowhide — the film's only subject is the body registering the two materials that make the goods.",
+      "story": "By literally measuring temperature on skin, the film shows the two raw materials — hardware and hide — that a trunk-maker's workshop still combines into its most recognised objects.",
+      "ending": "The camera stays on goosebumps rising on skin against cold metal long enough to feel uncomfortable — bodily realism inside an editorial luxury frame."
+    },
+    {
+      "id": "C4",
+      "title": "Lock and Weave",
+      "one_line_idea": "A locked camera holds on a single polished brass lock resting on matte monogram canvas; the only movement in the entire film is the key turning and the lock releasing.",
+      "how_it_proves_the_truth": "The hard, reflective trunk-lock mechanism and the soft, matte woven canvas are shown fused in one static frame — proof that heritage hardware and heritage textile are still built as one object.",
+      "brand_codes_used": [
+        "LV initials motif",
+        "Monogram canvas (since 1896)",
+        "Trunk-making heritage imagery"
+      ],
+      "tension": "Hard/reflective brass against soft/matte canvas is held in total stillness for most of the film, broken only by the single mechanical action of the key turning, which is the only event allowed.",
+      "provocation": "The lock's click is mixed far louder and sharper than expected — closer to a vault sealing than a handbag closing.",
+      "second_read": "A maker's year is engraved on the lock face, legible only if you look closely at the still frame — missed on first viewing, found on the second.",
+      "assets_needed": [
+        "LV_brass_lock_hardware",
+        "LV_monogram_canvas_macro",
+        "LV_engraved_date_detail"
+      ],
+      "risks": [
+        "Near-total stillness risks feeling static rather than tense if the single sound cue isn't perfectly placed",
+        "If the lock reads as generic hardware rather than recognisably LV, the substitution test fails"
+      ],
+      "axes": {
+        "concept_type": "Product hero",
+        "visual_style": "Macro tactile",
+        "tension_axis": "Material: hard against soft, matte against reflective"
+      },
+      "hook": "A locked camera holds on a single polished brass lock resting on matte monogram canvas; the only movement in the entire film is the key turning and the lock releasing.",
+      "story": "The hard, reflective trunk-lock mechanism and the soft, matte woven canvas are shown fused in one static frame — proof that heritage hardware and heritage textile are still built as one object.",
+      "ending": "The lock's click is mixed far louder and sharper than expected — closer to a vault sealing than a handbag closing."
+    },
+    {
+      "id": "C5",
+      "title": "Behind the Rope",
+      "one_line_idea": "A single bag sits on a plinth under museum track-lighting behind a velvet rope, treated with total art-world severity, until a visitor's phone flash fires and catches in the hardware.",
+      "how_it_proves_the_truth": "Presenting ordinary trunk-maker's goods with the gravity of a museum artefact shows, visually, that they have become exactly that — the most recognised objects in the world.",
+      "brand_codes_used": [
+        "Damier canvas",
+        "Monogram canvas (since 1896)",
+        "Trunk-making heritage imagery"
+      ],
+      "tension": "The museum register is severe and silent, held in long, locked, frontal shots; the one pop intrusion — a visitor's phone flash — breaks it for a single frame before the film returns to silence.",
+      "provocation": "The phone's camera-click and flash land in an otherwise reverent, hushed room — a deliberately mundane, pop sound inside high-culture framing.",
+      "second_read": "The velvet-rope stanchions, framed straight-on in the opening shot, are cast in the same corner-hardware shape as a trunk — missed at first, legible once you know to look.",
+      "assets_needed": [
+        "LV_damier_canvas_swatch",
+        "LV_monogram_bag_hero",
+        "LV_trunk_corner_hardware",
+        "LV_museum_plinth_reference"
+      ],
+      "risks": [
+        "If the museum setting tips into pastiche or comedy, it reads as a gimmick rather than an earned register shift",
+        "The flash intrusion must be a single, controlled beat — more than one breaks the 'one provocation' rule"
+      ],
+      "axes": {
+        "concept_type": "Product hero",
+        "visual_style": "Fashion editorial",
+        "tension_axis": "Register: high culture against pop, severe against playful"
+      },
+      "hook": "A single bag sits on a plinth under museum track-lighting behind a velvet rope, treated with total art-world severity, until a visitor's phone flash fires and catches in the hardware.",
+      "story": "Presenting ordinary trunk-maker's goods with the gravity of a museum artefact shows, visually, that they have become exactly that — the most recognised objects in the world.",
+      "ending": "The phone's camera-click and flash land in an otherwise reverent, hushed room — a deliberately mundane, pop sound inside high-culture framing."
+    }
+  ],
+  "scores": [
+    {
+      "id": "C4",
+      "score": 10,
+      "taste_score": "5",
+      "reason": "A static frame with one governed action (the key turn) fuses hardware and canvas into a single object-truth, and the engraved-date second read rewards close attention without adding visual risk."
+    },
+    {
+      "id": "C1",
+      "score": 8,
+      "taste_score": "4T",
+      "reason": "The accumulating-stamp system literalizes 'the pattern is one mark repeated' with a clean second-read loop, but maintaining exact monogram geometry across many hard cuts is a real logo-fidelity risk for a video model."
+    },
+    {
+      "id": "C3",
+      "score": 8,
+      "taste_score": "4T",
+      "reason": "Measuring two raw materials through a body's physical reaction is a genuinely specific proof of construction, but goosebumps-on-skin is a subtle physiological detail that AI video models frequently fail to render convincingly without morphing or plastic skin."
+    },
+    {
+      "id": "C2",
+      "score": 5,
+      "taste_score": "3",
+      "reason": "16mm grain plus an old-tool-to-new-object hard cut is the category's default heritage device, and the concept itself names the risk of collapsing into generic 'then and now' montage."
+    },
+    {
+      "id": "C5",
+      "score": 5,
+      "taste_score": "3",
+      "reason": "Staging a bag as a museum artefact to assert 'most recognised object' is a prestige-cue metaphor that any luxury monogram brand could use unchanged, so it argues status rather than showing LV-specific construction."
+    }
+  ],
+  "taste": {
+    "profile": {
+      "brand": "Louis Vuitton",
+      "product_type": "FASHION",
+      "tones": [
+        "PREMIUM",
+        "CALM"
+      ],
+      "product_truth": "Heritage French craftsmanship turns a travel trunk-maker's canvas and leather into the most recognised luxury goods in the world.",
+      "audience": "Affluent, style-conscious adults roughly 25-55 who follow luxury fashion and craftsmanship, spanning existing LV clients and aspirational global shoppers, with handbag content skewing female.",
+      "brand_codes": [
+        "Monogram canvas (since 1896)",
+        "Damier canvas",
+        "LV initials motif",
+        "Natural cowhide leather trim",
+        "Trunk-making heritage imagery"
+      ],
+      "brand_line": "",
+      "colours": [
+        "#000000"
+      ],
+      "type_feel": "classic, understated serif/wordmark elegance (not visually confirmed)",
+      "category_defaults": [
+        "Clean studio product shots on white/neutral backgrounds",
+        "Heritage/travel storytelling",
+        "Muted, rich luxury palettes",
+        "Runway and editorial lifestyle imagery",
+        "Monogram-centric branding across competitors like Gucci, Chanel, Hermès"
+      ],
+      "avoid": [
+        "Discount, sale, or bargain language",
+        "Framing as financial 'investment' or guaranteed resale value",
+        "Any counterfeit, 'inspired by', or replica implication",
+        "Altering, cropping, or recoloring the Monogram/LV logo",
+        "Misstating materials (e.g., calling canvas 'vegan leather')",
+        "Direct competitor comparisons",
+        "Unconfirmed celebrity/influencer endorsement",
+        "Casual or low-quality context inconsistent with luxury positioning",
+        "Generic 'luxury brand' visual clichés not actually verified from LV photography"
+      ],
+      "assets": [],
+      "uncertain": [
+        "Tones (PREMIUM, CALM) are inferred from brand copy only; no imagery was verified to confirm visual mood",
+        "Palette limited to #000000 as the only verifiable value; true brand palette (e.g., LV brown/tan monogram tones, gold hardware) could not be confirmed from research",
+        "Type_feel is a guess based on general LV reputation, not confirmed by any typography sample",
+        "Product truth and category_defaults are based on general brand facts/summary, not on verified photography",
+        "No assets were provided or accessible (louisvuitton.com returned 403 errors), so no product/lifestyle images could be verified"
+      ]
+    },
+    "judgments": [
+      {
+        "id": "C1",
+        "structural": "revisable",
+        "nearest_template": "legible system / construction build-up (stamp accumulation), not a standard orbit or montage formula",
+        "substitution_test": "pass",
+        "professional": "conditional",
+        "resonance": "high",
+        "score": "4T",
+        "decisive_reason": "The accumulating-stamp system literalizes 'the pattern is one mark repeated' with a clean second-read loop, but maintaining exact monogram geometry across many hard cuts is a real logo-fidelity risk for a video model.",
+        "counterweight": "If the stamping/press is read as mechanical and loud, it could undercut the brand's premium-calm register rather than reinforce heritage.",
+        "fix": "Pre-lock the monogram grid/alignment as a fixed asset so every stamp cut composites onto the same canvas geometry, removing drift risk."
+      },
+      {
+        "id": "C4",
+        "structural": "pass",
+        "nearest_template": "the decisive single-device concept (locked frame, one mechanical event) — not a stock formula",
+        "substitution_test": "pass",
+        "professional": "ship",
+        "resonance": "exceptional",
+        "score": "5",
+        "decisive_reason": "A static frame with one governed action (the key turn) fuses hardware and canvas into a single object-truth, and the engraved-date second read rewards close attention without adding visual risk.",
+        "counterweight": "If the lock silhouette isn't instantly legible as LV hardware, the whole film reduces to generic 'nice lock' footage and the substitution test would flip to fail.",
+        "fix": "None needed structurally; confirm the lock asset is unmistakably an LV trunk-lock profile before production."
+      },
+      {
+        "id": "C3",
+        "structural": "revisable",
+        "nearest_template": "sensory material-contrast macro (not a named stock formula, but close to 'texture as disclosure')",
+        "substitution_test": "pass",
+        "professional": "conditional",
+        "resonance": "high",
+        "score": "4T",
+        "decisive_reason": "Measuring two raw materials through a body's physical reaction is a genuinely specific proof of construction, but goosebumps-on-skin is a subtle physiological detail that AI video models frequently fail to render convincingly without morphing or plastic skin.",
+        "counterweight": "If executed cleanly, the quatrefoil/monogram geometry payoff gives real specificity that resists becoming generic luxury-ASMR.",
+        "fix": "Replace the goosebumps beat with a coarser, more renderable skin reaction (e.g., visible shiver, hand withdrawal) to lower structural risk while keeping the temperature contrast."
+      },
+      {
+        "id": "C2",
+        "structural": "revisable",
+        "nearest_template": "performed authenticity / then-and-now heritage cut",
+        "substitution_test": "fail",
+        "professional": "conditional",
+        "resonance": "medium",
+        "score": "3",
+        "decisive_reason": "16mm grain plus an old-tool-to-new-object hard cut is the category's default heritage device, and the concept itself names the risk of collapsing into generic 'then and now' montage.",
+        "counterweight": "The mallet-rhythm/logo-click second read is a genuinely specific detail that, if felt, elevates the cut above pure nostalgia costume.",
+        "fix": "Drop the grain/tungsten authenticity markers and let the single hard cut and the rhythm-match carry the heritage claim on their own."
+      },
+      {
+        "id": "C5",
+        "structural": "pass",
+        "nearest_template": "luxury by prestige cues alone (museum staging, track lighting, velvet rope)",
+        "substitution_test": "fail",
+        "professional": "conditional",
+        "resonance": "medium",
+        "score": "3",
+        "decisive_reason": "Staging a bag as a museum artefact to assert 'most recognised object' is a prestige-cue metaphor that any luxury monogram brand could use unchanged, so it argues status rather than showing LV-specific construction.",
+        "counterweight": "The rope-stanchion-as-trunk-corner second read is a precise, LV-specific visual rhyme that partially resists the genericness of the museum conceit.",
+        "fix": "Replace the generic museum set with an LV-specific site (e.g., an actual trunk archive or atelier vitrine) so the prestige framing is materially tied to the brand rather than borrowed from art-world convention."
+      }
+    ],
+    "assets": []
+  }
+}

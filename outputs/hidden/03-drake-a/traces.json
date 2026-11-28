@@ -1,0 +1,905 @@
+{
+  "brief": "briefs/hidden/03-drake-a.md",
+  "output_video": "outputs/03-drake-a-20261128-154158/final.mp4",
+  "started_at": "2026-11-28T15:41:58Z",
+  "finished_at": "2026-11-28T15:53:22Z",
+  "config": {
+    "llm": "sonnet",
+    "video": "bytedance/seedance-2.5/reference-to-video",
+    "resolution": "480p",
+    "music": "cassetteai/music-generator",
+    "num_shots": 3
+  },
+  "steps": [
+    {
+      "id": "step-1",
+      "name": "research",
+      "model": "claude-cli",
+      "prompt": "# Drake\n\nURL: https://drakerelated.com/\n\nA Toronto rapper, singer and songwriter whose music spans hip-hop, R&B and pop. His albums include Take Care, Views and Scorpion.\n",
+      "inputs": {
+        "model": "sonnet",
+        "tools": [
+          "WebSearch",
+          "WebFetch"
+        ],
+        "system_prompt": "You are a brand researcher preparing reference material for a short promo video. Use web search and fetch. Rely on official sources (the brand's own site, product pages, press kits). Only list image URLs you actually saw in fetched pages; never guess URLs. Prefer large product and lifestyle photography; skip icons, logos alone and UI sprites."
+      },
+      "outputs": {
+        "data": {
+          "brand": "Drake Related (Drake's official brand hub)",
+          "product": "Drake Related \u2013 official website/ecommerce hub for Drake's music, merchandise, and affiliated ventures",
+          "summary": "Drake Related (drakerelated.com) is the official digital home for Toronto artist Drake, unifying his music catalog (Take Care, Views, Scorpion, Certified Lover Boy, Her Loss, For All The Dogs, $ome $exy $ongs 4 U) with his branded ventures \u2014 OVO Sound, October's Very Own (OVO), NOCTA, DreamCrew, El Chico Studios, and Better World Fragrance House. The site uses an immersive \"room\" navigation concept (Front, Studio, Bedroom, Closet, Air Drake, Pool, Kitchen, El Chico Studios) to sell album-tied merch (tees, hoodies, vinyl) and lifestyle/footwear collabs like the NOCTA Air Force 1 \"Love You Forever.\"",
+          "audience": "Global hip-hop/R&B fans, streetwear and sneaker collectors, and Drake's established fanbase (predominantly 16\u201334, culturally plugged into music and fashion drops)",
+          "tone": "Premium, culturally cool, understated luxury-streetwear attitude; moody/cinematic visuals, minimal copy, fan-intimate and casual phrasing (e.g., \"Drake's eighth studio album is here\") rather than corporate promotional language",
+          "key_features": [
+            "Discography spanning hip-hop, R&B and pop: Take Care, Views, Scorpion, Certified Lover Boy, Her Loss, For All The Dogs, $ome $exy $ongs 4 U",
+            "Album-specific merch drops (tees, hoodies, vinyl/digital bundles) tied to release cycles, e.g. For All The Dogs deluxe hero art and tees (Heavenly Father, Pinky Promise, Terzian, Rich Baby Daddy, Hate Survivor)",
+            "Affiliated brand ecosystem showcased via a 'Collective' hub: OVO Sound (label), October's Very Own/OVO (lifestyle apparel), NOCTA (Nike collaboration), Better World Fragrance House (fragrance), El Chico Studios (recording facility), DreamCrew (production)",
+            "Immersive 'room-based' site navigation (Studio, Bedroom, Pool, Kitchen, Closet, Air Drake) as a shopping/storytelling device rather than a standard storefront",
+            "Notable product collab: NOCTA 'Love You Forever' Air Force 1 sneaker, priced at $112.00"
+          ],
+          "claims_to_avoid": [
+            "Do not state or imply any unreleased/unconfirmed music, album, or tour details",
+            "Do not claim current availability of 'For All The Dogs' merch items shown \u2014 most are marked SOLD OUT on the official site",
+            "Do not reference or depict controversial personal/legal matters, feuds, or unverified tabloid claims about Drake",
+            "Do not use any logo-only or UI/icon graphics as hero imagery \u2014 use only large product or lifestyle photography",
+            "Do not imply direct endorsement or quotes from Drake unless sourced verbatim from an official page",
+            "Do not fabricate pricing, chart positions, award claims, or sales figures not confirmed on official sources",
+            "Do not use third-party or fan-made images; only use imagery confirmed present on official drakerelated.com pages"
+          ],
+          "official_urls": [
+            "https://drakerelated.com/",
+            "https://drakerelated.com/collections/collective",
+            "https://drakerelated.com/collections/for-all-the-dogs"
+          ],
+          "image_urls": [
+            "https://cdn.shopify.com/s/files/1/0454/5616/2972/files/front_frozen.png",
+            "https://calm-charity-0631d2bca7.media.strapiapp.com/COLLECTION_FATD_DELUXE_HERO_BACK_76942f6d7d.jpg",
+            "https://calm-charity-0631d2bca7.media.strapiapp.com/COLLECTION_FATD_DELUXE_HERO_FRONT_a21399b0ee.jpg",
+            "https://calm-charity-0631d2bca7.media.strapiapp.com/COLLECTION_FATD_HERO_BACK_4a094e056e.jpg",
+            "https://calm-charity-0631d2bca7.media.strapiapp.com/COLLECTION_FATD_HERO_0d99e56a24.jpg",
+            "https://cdn.shopify.com/s/files/1/0454/5616/2972/files/FATD_BLACK_BACK.jpg",
+            "https://cdn.shopify.com/s/files/1/0454/5616/2972/files/FATD_BLACK_FRONT.jpg",
+            "https://cdn.shopify.com/s/files/1/0454/5616/2972/files/AF1_ADULT_1.png?v=1739400225&width=600&height=600&crop=center"
+          ]
+        },
+        "num_turns": 7,
+        "usage": {
+          "input_tokens": 7,
+          "cache_creation_input_tokens": 4792,
+          "cache_read_input_tokens": 13993,
+          "output_tokens": 4679,
+          "server_tool_use": {
+            "web_search_requests": 0,
+            "web_fetch_requests": 0
+          },
+          "service_tier": "standard",
+          "cache_creation": {
+            "ephemeral_1h_input_tokens": 4792,
+            "ephemeral_5m_input_tokens": 0
+          },
+          "inference_geo": "global",
+          "iterations": [
+            {
+              "input_tokens": 2,
+              "output_tokens": 1870,
+              "cache_read_input_tokens": 5423,
+              "cache_creation_input_tokens": 1524,
+              "cache_creation": {
+                "ephemeral_5m_input_tokens": 0,
+                "ephemeral_1h_input_tokens": 1524
+              },
+              "type": "message"
+            }
+          ],
+          "speed": "standard"
+        },
+        "cost_usd_notional": 0.1332839
+      },
+      "duration_ms": 56118,
+      "error": null,
+      "at": "2026-11-28T15:42:54Z"
+    },
+    {
+      "id": "step-2",
+      "name": "collect-refs",
+      "model": "local",
+      "prompt": null,
+      "inputs": {
+        "pages": [
+          "https://drakerelated.com/",
+          "https://drakerelated.com/collections/collective",
+          "https://drakerelated.com/collections/for-all-the-dogs"
+        ],
+        "candidates": 37
+      },
+      "outputs": {
+        "kept": [
+          {
+            "id": "img_01",
+            "path": "outputs/03-drake-a-20261128-154158/refs/img_01.jpg",
+            "source_url": "https://calm-charity-0631d2bca7.media.strapiapp.com/ANOTHER_LATE_NIGHT_THUMBNAIL_55020c7107.png",
+            "width": 3840,
+            "height": 2160
+          },
+          {
+            "id": "img_02",
+            "path": "outputs/03-drake-a-20261128-154158/refs/img_02.jpg",
+            "source_url": "https://calm-charity-0631d2bca7.media.strapiapp.com/2023_10_06_at_05_00_38_113653e7a2.png",
+            "width": 3024,
+            "height": 1701
+          },
+          {
+            "id": "img_03",
+            "path": "outputs/03-drake-a-20261128-154158/refs/img_03.jpg",
+            "source_url": "https://calm-charity-0631d2bca7.media.strapiapp.com/COLLECTION_FATD_DELUXE_HERO_BACK_76942f6d7d.jpg",
+            "width": 2200,
+            "height": 2200
+          },
+          {
+            "id": "img_04",
+            "path": "outputs/03-drake-a-20261128-154158/refs/img_04.jpg",
+            "source_url": "https://calm-charity-0631d2bca7.media.strapiapp.com/COLLECTION_FATD_DELUXE_HERO_FRONT_a21399b0ee.jpg",
+            "width": 2200,
+            "height": 2200
+          },
+          {
+            "id": "img_05",
+            "path": "outputs/03-drake-a-20261128-154158/refs/img_05.jpg",
+            "source_url": "https://calm-charity-0631d2bca7.media.strapiapp.com/COLLECTION_FATD_HERO_BACK_4a094e056e.jpg",
+            "width": 2200,
+            "height": 2200
+          },
+          {
+            "id": "img_06",
+            "path": "outputs/03-drake-a-20261128-154158/refs/img_06.jpg",
+            "source_url": "https://calm-charity-0631d2bca7.media.strapiapp.com/COLLECTION_FATD_HERO_0d99e56a24.jpg",
+            "width": 2200,
+            "height": 2200
+          },
+          {
+            "id": "img_07",
+            "path": "outputs/03-drake-a-20261128-154158/refs/img_07.jpg",
+            "source_url": "https://cdn.shopify.com/s/files/1/0454/5616/2972/files/FATD_BLACK_BACK.jpg",
+            "width": 2200,
+            "height": 2200
+          },
+          {
+            "id": "img_08",
+            "path": "outputs/03-drake-a-20261128-154158/refs/img_08.jpg",
+            "source_url": "https://cdn.shopify.com/s/files/1/0454/5616/2972/files/FATD_BLACK_FRONT.jpg",
+            "width": 2200,
+            "height": 2200
+          },
+          {
+            "id": "img_09",
+            "path": "outputs/03-drake-a-20261128-154158/refs/img_09.jpg",
+            "source_url": "https://cdn.shopify.com/s/files/1/0454/5616/2972/files/AF1_ADULT_1.png?v=1739400225&width=1800&height=1800&crop=center",
+            "width": 1800,
+            "height": 1800
+          },
+          {
+            "id": "img_10",
+            "path": "outputs/03-drake-a-20261128-154158/refs/img_10.jpg",
+            "source_url": "https://cdn.shopify.com/s/files/1/0454/5616/2972/files/FATD_BLACK_BACK.jpg?v=1693069621&width=1800&height=1800&crop=center",
+            "width": 1800,
+            "height": 1800
+          },
+          {
+            "id": "img_11",
+            "path": "outputs/03-drake-a-20261128-154158/refs/img_11.jpg",
+            "source_url": "https://cdn.shopify.com/s/files/1/0454/5616/2972/files/FATD_BLACK_FRONT.jpg?v=1693069621&width=1800&height=1800&crop=center",
+            "width": 1800,
+            "height": 1800
+          },
+          {
+            "id": "img_12",
+            "path": "outputs/03-drake-a-20261128-154158/refs/img_12.jpg",
+            "source_url": "https://cdn.shopify.com/s/files/1/0454/5616/2972/files/HEAVEN_BACK.png?v=1697506043&width=1800&height=1800&crop=center",
+            "width": 1800,
+            "height": 1800
+          },
+          {
+            "id": "img_13",
+            "path": "outputs/03-drake-a-20261128-154158/refs/img_13.jpg",
+            "source_url": "https://cdn.shopify.com/s/files/1/0454/5616/2972/files/HEAVEN_FRONT.png?v=1697506043&width=1800&height=1800&crop=center",
+            "width": 1800,
+            "height": 1800
+          },
+          {
+            "id": "img_14",
+            "path": "outputs/03-drake-a-20261128-154158/refs/img_14.jpg",
+            "source_url": "https://cdn.shopify.com/s/files/1/0454/5616/2972/files/HOT_MOMS_DOT_COM_BACK.png?v=1698160813&width=1800&height=1800&crop=center",
+            "width": 1800,
+            "height": 1800
+          },
+          {
+            "id": "img_15",
+            "path": "outputs/03-drake-a-20261128-154158/refs/img_15.jpg",
+            "source_url": "https://cdn.shopify.com/s/files/1/0454/5616/2972/files/HOT_MOMS_DOT_COM_FRONT.png?v=1698160813&width=1800&height=1800&crop=center",
+            "width": 1800,
+            "height": 1800
+          },
+          {
+            "id": "img_16",
+            "path": "outputs/03-drake-a-20261128-154158/refs/img_16.jpg",
+            "source_url": "https://cdn.shopify.com/s/files/1/0454/5616/2972/files/BAHAMAS_BACK.png?v=1697506087&width=1800&height=1800&crop=center",
+            "width": 1800,
+            "height": 1800
+          }
+        ]
+      },
+      "duration_ms": 18365,
+      "error": null,
+      "at": "2026-11-28T15:43:13Z"
+    },
+    {
+      "id": "step-3",
+      "name": "dna",
+      "model": "claude-cli",
+      "prompt": "Brand facts:\n{\n  \"brand\": \"Drake Related (Drake's official brand hub)\",\n  \"product\": \"Drake Related \\u2013 official website/ecommerce hub for Drake's music, merchandise, and affiliated ventures\",\n  \"summary\": \"Drake Related (drakerelated.com) is the official digital home for Toronto artist Drake, unifying his music catalog (Take Care, Views, Scorpion, Certified Lover Boy, Her Loss, For All The Dogs, $ome $exy $ongs 4 U) with his branded ventures \\u2014 OVO Sound, October's Very Own (OVO), NOCTA, DreamCrew, El Chico Studios, and Better World Fragrance House. The site uses an immersive \\\"room\\\" navigation concept (Front, Studio, Bedroom, Closet, Air Drake, Pool, Kitchen, El Chico Studios) to sell album-tied merch (tees, hoodies, vinyl) and lifestyle/footwear collabs like the NOCTA Air Force 1 \\\"Love You Forever.\\\"\",\n  \"tone\": \"Premium, culturally cool, understated luxury-streetwear attitude; moody/cinematic visuals, minimal copy, fan-intimate and casual phrasing (e.g., \\\"Drake's eighth studio album is here\\\") rather than corporate promotional language\",\n  \"key_features\": [\n    \"Discography spanning hip-hop, R&B and pop: Take Care, Views, Scorpion, Certified Lover Boy, Her Loss, For All The Dogs, $ome $exy $ongs 4 U\",\n    \"Album-specific merch drops (tees, hoodies, vinyl/digital bundles) tied to release cycles, e.g. For All The Dogs deluxe hero art and tees (Heavenly Father, Pinky Promise, Terzian, Rich Baby Daddy, Hate Survivor)\",\n    \"Affiliated brand ecosystem showcased via a 'Collective' hub: OVO Sound (label), October's Very Own/OVO (lifestyle apparel), NOCTA (Nike collaboration), Better World Fragrance House (fragrance), El Chico Studios (recording facility), DreamCrew (production)\",\n    \"Immersive 'room-based' site navigation (Studio, Bedroom, Pool, Kitchen, Closet, Air Drake) as a shopping/storytelling device rather than a standard storefront\",\n    \"Notable product collab: NOCTA 'Love You Forever' Air Force 1 sneaker, priced at $112.00\"\n  ]\n}\n\nReference images (Read every one):\n- img_01: outputs/03-drake-a-20261128-154158/refs/img_01.jpg\n- img_02: outputs/03-drake-a-20261128-154158/refs/img_02.jpg\n- img_03: outputs/03-drake-a-20261128-154158/refs/img_03.jpg\n- img_04: outputs/03-drake-a-20261128-154158/refs/img_04.jpg\n- img_05: outputs/03-drake-a-20261128-154158/refs/img_05.jpg\n- img_06: outputs/03-drake-a-20261128-154158/refs/img_06.jpg\n- img_07: outputs/03-drake-a-20261128-154158/refs/img_07.jpg\n- img_08: outputs/03-drake-a-20261128-154158/refs/img_08.jpg\n- img_09: outputs/03-drake-a-20261128-154158/refs/img_09.jpg\n- img_10: outputs/03-drake-a-20261128-154158/refs/img_10.jpg\n- img_11: outputs/03-drake-a-20261128-154158/refs/img_11.jpg\n- img_12: outputs/03-drake-a-20261128-154158/refs/img_12.jpg\n- img_13: outputs/03-drake-a-20261128-154158/refs/img_13.jpg\n- img_14: outputs/03-drake-a-20261128-154158/refs/img_14.jpg\n- img_15: outputs/03-drake-a-20261128-154158/refs/img_15.jpg\n- img_16: outputs/03-drake-a-20261128-154158/refs/img_16.jpg\n\nDescribe the brand's visual DNA from what the images actually show. Mark images that are off-brand, low quality, mostly text or not this product as use_as=reject.",
+      "inputs": {
+        "model": "sonnet",
+        "tools": [
+          "Read"
+        ],
+        "system_prompt": "You are an art director analysing real brand photography. Base every claim on the images you read, not on assumptions about the brand."
+      },
+      "outputs": {
+        "data": {
+          "palette": [
+            "#0A0A0A",
+            "#1C1C1C",
+            "#3A3A3A",
+            "#8B0000",
+            "#D9C9E8",
+            "#C9A0DC",
+            "#E8DCC8"
+          ],
+          "lighting": "Low-key, cinematic, high-contrast lighting dominates the authentic brand imagery \u2014 single hard spotlights carving a figure out of near-total blackness (stage/forest night shots), practical amber/warm pinpoints scattered in deep shadow, and flat, even studio lighting reserved only for product/merch mockups (tees, vinyl, sneaker) shot on neutral grey or pure-black/transparent backdrops. No bright, flat 'influencer' lighting anywhere in the authentic set.",
+          "composition": "Lifestyle imagery is widescreen, sparse and theatrical: a single small human figure placed off-center in a vast dark negative-space environment (empty soundstage, night exterior), emphasizing isolation and scale. Product shots are centered, isometric 3/4 'floating garment' mockups or hero sneaker renders on transparent/grey backgrounds \u2014 consistent e-commerce framing with soft contact shadows. Album-art composites are flat-on, slightly skewed mockups of square covers leaning against a wall, letting hand-drawn/crayon artwork and typewriter-style tracklists read clearly.",
+          "materials": "Heavyweight cotton jersey tees (crewneck, boxy fit) in black/charcoal with raw, hand-scrawled or crayon/chalk-textured graphics; matte vinyl/print album sleeves with a grainy, almost photocopied finish; one leather sneaker (NOCTA AF1) in a soft matte lilac tumbled-leather upper with subtle cursive debossing and a translucent icy outsole.",
+          "mood": "Moody, nocturnal, emotionally raw and understated \u2014 more indie-film / diary-entry than glossy streetwear ad. The hand-drawn 'children's crayon' dog motif and stark Parental Advisory labeling add a vulnerable, confessional, slightly eerie undertone consistent with the 'For All The Dogs' era. Product shots are quiet and minimal, letting the garment/sneaker do the talking with no lifestyle styling noise.",
+          "product_identity": [
+            "Crayon/chalk-style scribbled dog-donkey mascot with red eyes \u2014 the recurring 'For All The Dogs' album motif",
+            "Red hand-written/marker 'FOR ALL THE DOGS' wordmark with a small flame-colored paw/dog icon",
+            "Parental Advisory \u2013 Explicit Content standard label on black album art",
+            "Typewriter/stencil-style all-caps tracklist overlay on black album sleeve matching actual FATD song titles (Virginia Beach, Amen, IDGAF, 7969 Santa, Rich Baby Daddy, etc.)",
+            "NOCTA Air Force 1 'Love You Forever' in soft lilac/pink tumbled leather with cursive 'Love You Forever' debossed script and icy translucent sole, retailing $112",
+            "Moody single-subject night/stage photography of Drake himself in muted earth-tone camo or graphic knitwear"
+          ],
+          "avoid": [
+            "Bright, saturated, cartoon-style illustrations (cute baby/puppy clipart) inconsistent with the brand's raw hand-drawn aesthetic",
+            "Cluttered multi-logo bootleg-style graphics mixing unrelated marks like fan-art horses, skulls, fairies, and 'hotmoms.com' text",
+            "Garbled/broken repeating-letter typography errors on apparel mockups",
+            "Vinyl/album mockups with tracklists or song titles that do not match any real Drake discography (fabricated content)",
+            "Generic neon or candy-colored fairy/angel clip-art silhouettes unrelated to OVO owl or FATD dog iconography",
+            "Busy, loud streetwear graphic mashups that contradict the brand's minimal, moody, understated tone"
+          ],
+          "images": [
+            {
+              "id": "img_01",
+              "shows": "Drake walking through a dark forest at night in a camo-pattern jacket/pants and white sneakers, lit by a single cinematic spotlight with scattered warm bokeh lights in the background; small third-party 'Lyrical Lemonade' logo watermark in corner",
+              "use_as": "lifestyle",
+              "quality": 4
+            },
+            {
+              "id": "img_02",
+              "shows": "Black-and-white stage shot of Drake standing in a line of overlapping spotlight pools on an empty soundstage, wearing a monogram-pattern sweater and camo pants",
+              "use_as": "lifestyle",
+              "quality": 4
+            },
+            {
+              "id": "img_03",
+              "shows": "Lavender square vinyl/album mockup with a typewriter-style tracklist (Red Button, Stories About My Brother, Wick Man, etc.) that does not match any known Drake album",
+              "use_as": "reject",
+              "quality": 2
+            },
+            {
+              "id": "img_04",
+              "shows": "Lavender square album mockup showing two blurred blue fairy/angel silhouettes holding hands \u2014 imagery unrelated to Drake's established dog/owl visual motifs",
+              "use_as": "reject",
+              "quality": 2
+            },
+            {
+              "id": "img_05",
+              "shows": "Black square album mockup with a scribbled chalk tracklist listing real 'For All The Dogs' song titles (Virginia Beach, Amen, IDGAF, 7969 Santa, Rich Baby Daddy, etc.) plus crayon doodles",
+              "use_as": "product",
+              "quality": 4
+            },
+            {
+              "id": "img_06",
+              "shows": "Black square album cover mockup featuring the crayon-scribbled dog/donkey mascot with red eyes and a Parental Advisory label \u2014 matches the real 'For All The Dogs' deluxe cover art",
+              "use_as": "product",
+              "quality": 4
+            },
+            {
+              "id": "img_07",
+              "shows": "Black crewneck t-shirt mockup with red hand-scrawled 'FOR ALL THE DOGS' wordmark and a small flame-toned paw icon on the chest",
+              "use_as": "product",
+              "quality": 4
+            },
+            {
+              "id": "img_08",
+              "shows": "Black crewneck t-shirt mockup printed with the crayon-scribbled dog/donkey mascot (red eyes) matching the album cover art",
+              "use_as": "product",
+              "quality": 4
+            },
+            {
+              "id": "img_09",
+              "shows": "Pair of NOCTA Air Force 1 'Love You Forever' sneakers in soft lilac leather with cursive debossed script and translucent icy sole, shot on transparent background",
+              "use_as": "product",
+              "quality": 5
+            },
+            {
+              "id": "img_10",
+              "shows": "Alternate angle of the black 'FOR ALL THE DOGS' graphic t-shirt mockup",
+              "use_as": "detail",
+              "quality": 3
+            },
+            {
+              "id": "img_11",
+              "shows": "Alternate angle of the black t-shirt with the scribbled dog/donkey mascot graphic",
+              "use_as": "detail",
+              "quality": 3
+            },
+            {
+              "id": "img_12",
+              "shows": "Charcoal-grey t-shirt mockup with bold white/grey text reading 'ALL MY DOGS ARE GOING TO HEAVEN'",
+              "use_as": "product",
+              "quality": 3
+            },
+            {
+              "id": "img_13",
+              "shows": "Black t-shirt mockup printed with a glossy, cute cartoon illustration of a baby wearing headphones next to a puppy \u2014 illustration style inconsistent with brand's raw/crayon aesthetic",
+              "use_as": "reject",
+              "quality": 2
+            },
+            {
+              "id": "img_14",
+              "shows": "Blue hoodie mockup covered in a cluttered mix of unrelated graphics: a number '4', a wolf, a human figure, and a 'HOTMOMS.COM' text logo",
+              "use_as": "reject",
+              "quality": 1
+            },
+            {
+              "id": "img_15",
+              "shows": "Blue hoodie mockup with a skull-print hood lining, fairy silhouettes, and a horse graphic \u2014 mismatched, bootleg-style collage of unrelated imagery",
+              "use_as": "reject",
+              "quality": 2
+            },
+            {
+              "id": "img_16",
+              "shows": "White t-shirt mockup with garbled, broken repeating-letter text that reads as a rendering error rather than real copy",
+              "use_as": "reject",
+              "quality": 1
+            }
+          ]
+        },
+        "num_turns": 26,
+        "usage": {
+          "input_tokens": 4,
+          "cache_creation_input_tokens": 73083,
+          "cache_read_input_tokens": 5610,
+          "output_tokens": 7182,
+          "server_tool_use": {
+            "web_search_requests": 0,
+            "web_fetch_requests": 0
+          },
+          "service_tier": "standard",
+          "cache_creation": {
+            "ephemeral_1h_input_tokens": 73083,
+            "ephemeral_5m_input_tokens": 0
+          },
+          "inference_geo": "global",
+          "iterations": [
+            {
+              "input_tokens": 2,
+              "output_tokens": 5454,
+              "cache_read_input_tokens": 3924,
+              "cache_creation_input_tokens": 70845,
+              "cache_creation": {
+                "ephemeral_5m_input_tokens": 0,
+                "ephemeral_1h_input_tokens": 70845
+              },
+              "type": "message"
+            }
+          ],
+          "speed": "standard"
+        },
+        "cost_usd_notional": 0.547923
+      },
+      "duration_ms": 74866,
+      "error": null,
+      "at": "2026-11-28T15:44:28Z"
+    },
+    {
+      "id": "step-4",
+      "name": "taste-read",
+      "model": "sonnet",
+      "prompt": null,
+      "inputs": {
+        "prompt": "BRIEF:\n# Drake\n\nURL: https://drakerelated.com/\n\nA Toronto rapper, singer and songwriter whose music spans hip-hop, R&B and pop. His albums include Take Care, Views and Scorpion.\n\n\nRESEARCH:\n{\n  \"facts\": {\n    \"brand\": \"Drake Related (Drake's official brand hub)\",\n    \"product\": \"Drake Related \u2013 official website/ecommerce hub for Drake's music, merchandise, and affiliated ventures\",\n    \"summary\": \"Drake Related (drakerelated.com) is the official digital home for Toronto artist Drake, unifying his music catalog (Take Care, Views, Scorpion, Certified Lover Boy, Her Loss, For All The Dogs, $ome $exy $ongs 4 U) with his branded ventures \u2014 OVO Sound, October's Very Own (OVO), NOCTA, DreamCrew, El Chico Studios, and Better World Fragrance House. The site uses an immersive \\\"room\\\" navigation concept (Front, Studio, Bedroom, Closet, Air Drake, Pool, Kitchen, El Chico Studios) to sell album-tied merch (tees, hoodies, vinyl) and lifestyle/footwear collabs like the NOCTA Air Force 1 \\\"Love You Forever.\\\"\",\n    \"audience\": \"Global hip-hop/R&B fans, streetwear and sneaker collectors, and Drake's established fanbase (predominantly 16\u201334, culturally plugged into music and fashion drops)\",\n    \"tone\": \"Premium, culturally cool, understated luxury-streetwear attitude; moody/cinematic visuals, minimal copy, fan-intimate and casual phrasing (e.g., \\\"Drake's eighth studio album is here\\\") rather than corporate promotional language\",\n    \"key_features\": [\n      \"Discography spanning hip-hop, R&B and pop: Take Care, Views, Scorpion, Certified Lover Boy, Her Loss, For All The Dogs, $ome $exy $ongs 4 U\",\n      \"Album-specific merch drops (tees, hoodies, vinyl/digital bundles) tied to release cycles, e.g. For All The Dogs deluxe hero art and tees (Heavenly Father, Pinky Promise, Terzian, Rich Baby Daddy, Hate Survivor)\",\n      \"Affiliated brand ecosystem showcased via a 'Collective' hub: OVO Sound (label), October's Very Own/OVO (lifestyle apparel), NOCTA (Nike collaboration), Better World Fragrance House (fragrance), El Chico Studios (recording facility), DreamCrew (production)\",\n      \"Immersive 'room-based' site navigation (Studio, Bedroom, Pool, Kitchen, Closet, Air Drake) as a shopping/storytelling device rather than a standard storefront\",\n      \"Notable product collab: NOCTA 'Love You Forever' Air Force 1 sneaker, priced at $112.00\"\n    ],\n    \"claims_to_avoid\": [\n      \"Do not state or imply any unreleased/unconfirmed music, album, or tour details\",\n      \"Do not claim current availability of 'For All The Dogs' merch items shown \u2014 most are marked SOLD OUT on the official site\",\n      \"Do not reference or depict controversial personal/legal matters, feuds, or unverified tabloid claims about Drake\",\n      \"Do not use any logo-only or UI/icon graphics as hero imagery \u2014 use only large product or lifestyle photography\",\n      \"Do not imply direct endorsement or quotes from Drake unless sourced verbatim from an official page\",\n      \"Do not fabricate pricing, chart positions, award claims, or sales figures not confirmed on official sources\",\n      \"Do not use third-party or fan-made images; only use imagery confirmed present on official drakerelated.com pages\"\n    ]\n  },\n  \"visual_dna\": {\n    \"palette\": [\n      \"#0A0A0A\",\n      \"#1C1C1C\",\n      \"#3A3A3A\",\n      \"#8B0000\",\n      \"#D9C9E8\",\n      \"#C9A0DC\",\n      \"#E8DCC8\"\n    ],\n    \"lighting\": \"Low-key, cinematic, high-contrast lighting dominates the authentic brand imagery \u2014 single hard spotlights carving a figure out of near-total blackness (stage/forest night shots), practical amber/warm pinpoints scattered in deep shadow, and flat, even studio lighting reserved only for product/merch mockups (tees, vinyl, sneaker) shot on neutral grey or pure-black/transparent backdrops. No bright, flat 'influencer' lighting anywhere in the authentic set.\",\n    \"composition\": \"Lifestyle imagery is widescreen, sparse and theatrical: a single small human figure placed off-center in a vast dark negative-space environment (empty soundstage, night exterior), emphasizing isolation and scale. Product shots are centered, isometric 3/4 'floating garment' mockups or hero sneaker renders on transparent/grey backgrounds \u2014 consistent e-commerce framing with soft contact shadows. Album-art composites are flat-on, slightly skewed mockups of square covers leaning against a wall, letting hand-drawn/crayon artwork and typewriter-style tracklists read clearly.\",\n    \"materials\": \"Heavyweight cotton jersey tees (crewneck, boxy fit) in black/charcoal with raw, hand-scrawled or crayon/chalk-textured graphics; matte vinyl/print album sleeves with a grainy, almost photocopied finish; one leather sneaker (NOCTA AF1) in a soft matte lilac tumbled-leather upper with subtle cursive debossing and a translucent icy outsole.\",\n    \"mood\": \"Moody, nocturnal, emotionally raw and understated \u2014 more indie-film / diary-entry than glossy streetwear ad. The hand-drawn 'children's crayon' dog motif and stark Parental Advisory labeling add a vulnerable, confessional, slightly eerie undertone consistent with the 'For All The Dogs' era. Product shots are quiet and minimal, letting the garment/sneaker do the talking with no lifestyle styling noise.\",\n    \"product_identity\": [\n      \"Crayon/chalk-style scribbled dog-donkey mascot with red eyes \u2014 the recurring 'For All The Dogs' album motif\",\n      \"Red hand-written/marker 'FOR ALL THE DOGS' wordmark with a small flame-colored paw/dog icon\",\n      \"Parental Advisory \u2013 Explicit Content standard label on black album art\",\n      \"Typewriter/stencil-style all-caps tracklist overlay on black album sleeve matching actual FATD song titles (Virginia Beach, Amen, IDGAF, 7969 Santa, Rich Baby Daddy, etc.)\",\n      \"NOCTA Air Force 1 'Love You Forever' in soft lilac/pink tumbled leather with cursive 'Love You Forever' debossed script and icy translucent sole, retailing $112\",\n      \"Moody single-subject night/stage photography of Drake himself in muted earth-tone camo or graphic knitwear\"\n    ],\n    \"avoid\": [\n      \"Bright, saturated, cartoon-style illustrations (cute baby/puppy clipart) inconsistent with the brand's raw hand-drawn aesthetic\",\n      \"Cluttered multi-logo bootleg-style graphics mixing unrelated marks like fan-art horses, skulls, fairies, and 'hotmoms.com' text\",\n      \"Garbled/broken repeating-letter typography errors on apparel mockups\",\n      \"Vinyl/album mockups with tracklists or song titles that do not match any real Drake discography (fabricated content)\",\n      \"Generic neon or candy-colored fairy/angel clip-art silhouettes unrelated to OVO owl or FATD dog iconography\",\n      \"Busy, loud streetwear graphic mashups that contradict the brand's minimal, moody, understated tone\"\n    ]\n  }\n}\n\nASSETS:\n[\n  {\n    \"id\": \"img_01\",\n    \"kind\": \"image\",\n    \"description\": \"Drake walking through a dark forest at night in a camo-pattern jacket/pants and white sneakers, lit by a single cinematic spotlight with scattered warm bokeh lights in the background; small third-party 'Lyrical Lemonade' logo watermark in corner (quality 4/5)\",\n    \"role\": \"lifestyle\"\n  },\n  {\n    \"id\": \"img_02\",\n    \"kind\": \"image\",\n    \"description\": \"Black-and-white stage shot of Drake standing in a line of overlapping spotlight pools on an empty soundstage, wearing a monogram-pattern sweater and camo pants (quality 4/5)\",\n    \"role\": \"lifestyle\"\n  },\n  {\n    \"id\": \"img_05\",\n    \"kind\": \"image\",\n    \"description\": \"Black square album mockup with a scribbled chalk tracklist listing real 'For All The Dogs' song titles (Virginia Beach, Amen, IDGAF, 7969 Santa, Rich Baby Daddy, etc.) plus crayon doodles (quality 4/5)\",\n    \"role\": \"product\"\n  },\n  {\n    \"id\": \"img_06\",\n    \"kind\": \"image\",\n    \"description\": \"Black square album cover mockup featuring the crayon-scribbled dog/donkey mascot with red eyes and a Parental Advisory label \u2014 matches the real 'For All The Dogs' deluxe cover art (quality 4/5)\",\n    \"role\": \"product\"\n  },\n  {\n    \"id\": \"img_07\",\n    \"kind\": \"image\",\n    \"description\": \"Black crewneck t-shirt mockup with red hand-scrawled 'FOR ALL THE DOGS' wordmark and a small flame-toned paw icon on the chest (quality 4/5)\",\n    \"role\": \"product\"\n  },\n  {\n    \"id\": \"img_08\",\n    \"kind\": \"image\",\n    \"description\": \"Black crewneck t-shirt mockup printed with the crayon-scribbled dog/donkey mascot (red eyes) matching the album cover art (quality 4/5)\",\n    \"role\": \"product\"\n  },\n  {\n    \"id\": \"img_09\",\n    \"kind\": \"image\",\n    \"description\": \"Pair of NOCTA Air Force 1 'Love You Forever' sneakers in soft lilac leather with cursive debossed script and translucent icy sole, shot on transparent background (quality 5/5)\",\n    \"role\": \"product\"\n  },\n  {\n    \"id\": \"img_10\",\n    \"kind\": \"image\",\n    \"description\": \"Alternate angle of the black 'FOR ALL THE DOGS' graphic t-shirt mockup (quality 3/5)\",\n    \"role\": \"detail\"\n  },\n  {\n    \"id\": \"img_11\",\n    \"kind\": \"image\",\n    \"description\": \"Alternate angle of the black t-shirt with the scribbled dog/donkey mascot graphic (quality 3/5)\",\n    \"role\": \"detail\"\n  },\n  {\n    \"id\": \"img_12\",\n    \"kind\": \"image\",\n    \"description\": \"Charcoal-grey t-shirt mockup with bold white/grey text reading 'ALL MY DOGS ARE GOING TO HEAVEN' (quality 3/5)\",\n    \"role\": \"product\"\n  }\n]"
+      },
+      "outputs": {
+        "brand": "Drake Related",
+        "product_type": "BRAND",
+        "tones": [
+          "PREMIUM",
+          "EDGY"
+        ],
+        "product_truth": "It's the one place that unifies Drake's full discography with his entire branded ecosystem (OVO, NOCTA, OVO Sound) into a single immersive, cinematic digital storefront no other artist hub matches.",
+        "audience": "Global hip-hop/R&B fans, streetwear and sneaker collectors, roughly 16\u201334, who are culturally plugged into music and fashion drops.",
+        "brand_codes": [
+          "Crayon/chalk-scribbled dog-donkey mascot with red eyes (For All The Dogs era)",
+          "Hand-scrawled red marker 'FOR ALL THE DOGS' wordmark with flame-toned paw icon",
+          "Parental Advisory \u2013 Explicit Content label used as a graphic design element",
+          "NOCTA cursive 'Love You Forever' debossed script on lilac leather",
+          "Immersive 'room-based' site navigation (Studio, Bedroom, Closet, Pool, Kitchen) as the shopping/storytelling device"
+        ],
+        "brand_line": "",
+        "colours": [
+          "#0A0A0A",
+          "#1C1C1C",
+          "#3A3A3A",
+          "#8B0000",
+          "#D9C9E8",
+          "#C9A0DC",
+          "#E8DCC8"
+        ],
+        "type_feel": "Raw hand-scrawled crayon/marker lettering paired with flat typewriter/stencil tracklist type \u2014 confessional, not corporate",
+        "category_defaults": [
+          "Bright, saturated cartoon-style graphics and clipart mascots",
+          "Logo-heavy, loud multi-mark streetwear mashups",
+          "Glossy, evenly-lit 'influencer' lifestyle shoots",
+          "Generic hype-drop marketing copy and countdown urgency"
+        ],
+        "avoid": [
+          "Bright, saturated cartoon/clipart style inconsistent with the raw hand-drawn aesthetic",
+          "Cluttered multi-logo bootleg graphics mixing unrelated marks (fan-art horses, skulls, fairies, unrelated text)",
+          "Garbled or broken repeating-letter typography on apparel mockups",
+          "Fabricated tracklists, song titles, pricing, chart positions or sales figures not confirmed on official pages",
+          "Neon/candy-colored fairy or angel clip-art unrelated to the OVO owl or FATD dog iconography",
+          "Referencing unreleased music/tour details, controversies, feuds, or unverified personal claims",
+          "Using sold-out merch as if currently available",
+          "Logo-only or UI/icon graphics as hero imagery"
+        ],
+        "assets": [
+          {
+            "id": "img_01",
+            "role": "person",
+            "usable": false,
+            "note": "Shows recognisable real person (Drake); never usable regardless of strong cinematic lighting/forest spotlight styling."
+          },
+          {
+            "id": "img_02",
+            "role": "person",
+            "usable": false,
+            "note": "Black-and-white stage shot showing recognisable real person (Drake) in spotlight pools; never usable."
+          },
+          {
+            "id": "img_05",
+            "role": "product",
+            "usable": true,
+            "note": "Album mockup with real FATD tracklist and crayon doodles \u2014 strong on-brand confessional typography asset."
+          },
+          {
+            "id": "img_06",
+            "role": "product",
+            "usable": true,
+            "note": "Matches real FATD deluxe cover art; crayon dog/donkey mascot with Parental Advisory label, core brand motif."
+          },
+          {
+            "id": "img_07",
+            "role": "product",
+            "usable": true,
+            "note": "Tee with hand-scrawled red 'FOR ALL THE DOGS' wordmark and flame paw icon \u2014 signature verbal/visual code."
+          },
+          {
+            "id": "img_08",
+            "role": "product",
+            "usable": true,
+            "note": "Tee printed with the dog/donkey mascot matching the album art \u2014 consistent brand iconography."
+          },
+          {
+            "id": "img_09",
+            "role": "product",
+            "usable": true,
+            "note": "Highest quality asset; NOCTA AF1 'Love You Forever' sneaker on transparent background, showcases cursive debossed script and icy sole detail."
+          },
+          {
+            "id": "img_10",
+            "role": "product",
+            "usable": true,
+            "note": "Alternate angle of FATD graphic tee; lower quality but usable as detail shot."
+          },
+          {
+            "id": "img_11",
+            "role": "product",
+            "usable": true,
+            "note": "Alternate angle of dog/donkey mascot tee; lower quality but usable as detail shot."
+          },
+          {
+            "id": "img_12",
+            "role": "product",
+            "usable": true,
+            "note": "Charcoal tee with bold text 'ALL MY DOGS ARE GOING TO HEAVEN' \u2014 ties to album themes, usable but verify against official merch before claiming availability."
+          }
+        ],
+        "uncertain": [
+          "product_type set to BRAND since the site spans music, merch and a licensing ecosystem rather than a single product category",
+          "Tones limited to PREMIUM and EDGY based on moody/cinematic visual DNA; BOLD could also apply but was excluded to stay within the 1-2 limit",
+          "No official brand_line/tagline was found in the research, so it was left empty",
+          "img_01 carries a third-party 'Lyrical Lemonade' watermark, adding a usability risk beyond the real-person restriction",
+          "img_12's product claim ('ALL MY DOGS ARE GOING TO HEAVEN') is not explicitly confirmed as currently available merch"
+        ]
+      },
+      "duration_ms": 30663,
+      "error": null,
+      "at": "2026-11-28T15:47:40Z"
+    },
+    {
+      "id": "step-5",
+      "name": "taste-ideate",
+      "model": "sonnet",
+      "prompt": null,
+      "inputs": {
+        "prompt": "BRAND PROFILE:\n{\n  \"brand\": \"Drake Related\",\n  \"product_type\": \"BRAND\",\n  \"tones\": [\n    \"PREMIUM\",\n    \"EDGY\"\n  ],\n  \"product_truth\": \"It's the one place that unifies Drake's full discography with his entire branded ecosystem (OVO, NOCTA, OVO Sound) into a single immersive, cinematic digital storefront no other artist hub matches.\",\n  \"audience\": \"Global hip-hop/R&B fans, streetwear and sneaker collectors, roughly 16\u201334, who are culturally plugged into music and fashion drops.\",\n  \"brand_codes\": [\n    \"Crayon/chalk-scribbled dog-donkey mascot with red eyes (For All The Dogs era)\",\n    \"Hand-scrawled red marker 'FOR ALL THE DOGS' wordmark with flame-toned paw icon\",\n    \"Parental Advisory \u2013 Explicit Content label used as a graphic design element\",\n    \"NOCTA cursive 'Love You Forever' debossed script on lilac leather\",\n    \"Immersive 'room-based' site navigation (Studio, Bedroom, Closet, Pool, Kitchen) as the shopping/storytelling device\"\n  ],\n  \"brand_line\": \"\",\n  \"colours\": [\n    \"#0A0A0A\",\n    \"#1C1C1C\",\n    \"#3A3A3A\",\n    \"#8B0000\",\n    \"#D9C9E8\",\n    \"#C9A0DC\",\n    \"#E8DCC8\"\n  ],\n  \"type_feel\": \"Raw hand-scrawled crayon/marker lettering paired with flat typewriter/stencil tracklist type \u2014 confessional, not corporate\",\n  \"category_defaults\": [\n    \"Bright, saturated cartoon-style graphics and clipart mascots\",\n    \"Logo-heavy, loud multi-mark streetwear mashups\",\n    \"Glossy, evenly-lit 'influencer' lifestyle shoots\",\n    \"Generic hype-drop marketing copy and countdown urgency\"\n  ],\n  \"avoid\": [\n    \"Bright, saturated cartoon/clipart style inconsistent with the raw hand-drawn aesthetic\",\n    \"Cluttered multi-logo bootleg graphics mixing unrelated marks (fan-art horses, skulls, fairies, unrelated text)\",\n    \"Garbled or broken repeating-letter typography on apparel mockups\",\n    \"Fabricated tracklists, song titles, pricing, chart positions or sales figures not confirmed on official pages\",\n    \"Neon/candy-colored fairy or angel clip-art unrelated to the OVO owl or FATD dog iconography\",\n    \"Referencing unreleased music/tour details, controversies, feuds, or unverified personal claims\",\n    \"Using sold-out merch as if currently available\",\n    \"Logo-only or UI/icon graphics as hero imagery\"\n  ],\n  \"assets\": [\n    {\n      \"id\": \"img_01\",\n      \"role\": \"person\",\n      \"usable\": false,\n      \"note\": \"Shows recognisable real person (Drake); never usable regardless of strong cinematic lighting/forest spotlight styling.\"\n    },\n    {\n      \"id\": \"img_02\",\n      \"role\": \"person\",\n      \"usable\": false,\n      \"note\": \"Black-and-white stage shot showing recognisable real person (Drake) in spotlight pools; never usable.\"\n    },\n    {\n      \"id\": \"img_05\",\n      \"role\": \"product\",\n      \"usable\": true,\n      \"note\": \"Album mockup with real FATD tracklist and crayon doodles \u2014 strong on-brand confessional typography asset.\"\n    },\n    {\n      \"id\": \"img_06\",\n      \"role\": \"product\",\n      \"usable\": true,\n      \"note\": \"Matches real FATD deluxe cover art; crayon dog/donkey mascot with Parental Advisory label, core brand motif.\"\n    },\n    {\n      \"id\": \"img_07\",\n      \"role\": \"product\",\n      \"usable\": true,\n      \"note\": \"Tee with hand-scrawled red 'FOR ALL THE DOGS' wordmark and flame paw icon \u2014 signature verbal/visual code.\"\n    },\n    {\n      \"id\": \"img_08\",\n      \"role\": \"product\",\n      \"usable\": true,\n      \"note\": \"Tee printed with the dog/donkey mascot matching the album art \u2014 consistent brand iconography.\"\n    },\n    {\n      \"id\": \"img_09\",\n      \"role\": \"product\",\n      \"usable\": true,\n      \"note\": \"Highest quality asset; NOCTA AF1 'Love You Forever' sneaker on transparent background, showcases cursive debossed script and icy sole detail.\"\n    },\n    {\n      \"id\": \"img_10\",\n      \"role\": \"product\",\n      \"usable\": true,\n      \"note\": \"Alternate angle of FATD graphic tee; lower quality but usable as detail shot.\"\n    },\n    {\n      \"id\": \"img_11\",\n      \"role\": \"product\",\n      \"usable\": true,\n      \"note\": \"Alternate angle of dog/donkey mascot tee; lower quality but usable as detail shot.\"\n    },\n    {\n      \"id\": \"img_12\",\n      \"role\": \"product\",\n      \"usable\": true,\n      \"note\": \"Charcoal tee with bold text 'ALL MY DOGS ARE GOING TO HEAVEN' \u2014 ties to album themes, usable but verify against official merch before claiming availability.\"\n    }\n  ],\n  \"uncertain\": [\n    \"product_type set to BRAND since the site spans music, merch and a licensing ecosystem rather than a single product category\",\n    \"Tones limited to PREMIUM and EDGY based on moody/cinematic visual DNA; BOLD could also apply but was excluded to stay within the 1-2 limit\",\n    \"No official brand_line/tagline was found in the research, so it was left empty\",\n    \"img_01 carries a third-party 'Lyrical Lemonade' watermark, adding a usability risk beyond the real-person restriction\",\n    \"img_12's product claim ('ALL MY DOGS ARE GOING TO HEAVEN') is not explicitly confirmed as currently available merch\"\n  ]\n}\n\nASSIGNED AXES (one concept per row, ids C1..Cn in this order):\n[\n  {\n    \"concept_type\": \"Manifesto\",\n    \"visual_style\": \"Flat graphic animation\",\n    \"tension_axis\": \"Legibility: obvious against hidden\"\n  },\n  {\n    \"concept_type\": \"Manifesto\",\n    \"visual_style\": \"Clean studio\",\n    \"tension_axis\": \"Tempo: stillness against sudden movement\"\n  },\n  {\n    \"concept_type\": \"Manifesto\",\n    \"visual_style\": \"16mm film\",\n    \"tension_axis\": \"Finish: raw against polished\"\n  },\n  {\n    \"concept_type\": \"Origin / craft\",\n    \"visual_style\": \"Clean studio\",\n    \"tension_axis\": \"Material: hard against soft, matte against reflective\"\n  },\n  {\n    \"concept_type\": \"Visual metaphor\",\n    \"visual_style\": \"16mm film\",\n    \"tension_axis\": \"Density: empty against packed\"\n  }\n]"
+      },
+      "outputs": {
+        "concepts": [
+          {
+            "id": "C1",
+            "title": "The Floor Plan",
+            "one_line_idea": "A flat architectural blueprint of a house unfolds room by room, each space held as a black silhouette until it snaps into full color, revealing a different corner of the Drake Related world.",
+            "how_it_proves_the_truth": "By mapping music, merch and sound inside one continuous floor plan instead of separate product shots, the film shows a single navigable storefront, not a catalog of unrelated drops.",
+            "brand_codes_used": [
+              "Immersive room-based navigation (Studio, Bedroom, Closet, Pool, Kitchen)",
+              "Crayon/chalk dog-donkey mascot with red eyes",
+              "NOCTA cursive 'Love You Forever' debossed script",
+              "Parental Advisory label as graphic element"
+            ],
+            "tension": "Legibility: the blueprint's architecture is instantly obvious and geometric, but what fills each room stays hidden as pure black silhouette until one hard cut snaps it into full color and detail; the last room to resolve is the Closet, holding the biggest reveal to the end.",
+            "provocation": "No room is ever labeled with a word. The audience must recognize every code purely by shape and color, or miss it entirely.",
+            "second_read": "On rewatch, the blueprint's room outlines secretly mirror the shape of what's hidden inside them: the Studio's linework echoes a speaker grille, the Closet's outline echoes a sneaker sole's tread.",
+            "assets_needed": [
+              "img_05",
+              "img_06",
+              "img_07",
+              "img_09",
+              "img_12"
+            ],
+            "risks": [
+              "Could read as a UI pitch rather than a film if the flat animation lacks line texture and weight",
+              "Snap-reveals need exact timing or the silhouette device feels like a gimmick rather than a structure",
+              "Risk of feeling generic if the blueprint style isn't paired with a distinct linework hand"
+            ],
+            "axes": {
+              "concept_type": "Manifesto",
+              "visual_style": "Flat graphic animation",
+              "tension_axis": "Legibility: obvious against hidden"
+            }
+          },
+          {
+            "id": "C2",
+            "title": "One Freeze",
+            "one_line_idea": "Five objects spanning the entire Drake ecosystem sit frozen on identical pedestals in a stark empty studio for far longer than expected, until one sudden violent motion collapses the distance between them into a single cluster.",
+            "how_it_proves_the_truth": "The instant, physical convergence of separately-staged pedestals into one tight unit visualizes many brand worlds becoming one storefront in a single move.",
+            "brand_codes_used": [
+              "Crayon/chalk dog-donkey mascot tee",
+              "NOCTA cursive 'Love You Forever' debossed script",
+              "Parental Advisory label as graphic element",
+              "Hand-scrawled red marker FOR ALL THE DOGS wordmark"
+            ],
+            "tension": "Tempo: an uncomfortably long still hold, near motionless, with near-silence, broken by one hard, fast event where the pedestals slam together or a whip of red marker connects every surface in one unbroken motion.",
+            "provocation": "The stillness is held well past where an ad would normally cut, so the sudden collapse, when it finally happens, lands closer to a shock than a flourish.",
+            "second_read": "On a first viewing the pedestal spacing looks arbitrary; on rewatch it matches the exact layout of the real hub's room icons, and the shadows beneath each object are already touching before the slam, foreshadowing the union.",
+            "assets_needed": [
+              "img_05",
+              "img_06",
+              "img_07",
+              "img_09",
+              "img_12"
+            ],
+            "risks": [
+              "The sudden collapse must be staged as a real physical event, not a floaty digital slide, or it reads as AI-video drift",
+              "Holding stillness too long risks losing the viewer before the payoff lands",
+              "Could tip into epic/dramatic if the sound design overplays the impact"
+            ],
+            "axes": {
+              "concept_type": "Manifesto",
+              "visual_style": "Clean studio",
+              "tension_axis": "Tempo: stillness against sudden movement"
+            }
+          },
+          {
+            "id": "C3",
+            "title": "Marker to Metal",
+            "one_line_idea": "A single red marker line, drawn raw on loose paper and shot on grainy 16mm, survives a series of match cuts as it becomes a screen print, then a debossed script, then the reflective sneaker sole itself.",
+            "how_it_proves_the_truth": "Showing one continuous stroke travel unbroken from sketchpad to print to leather to metal proves every product comes from the same creative source, held together under one roof.",
+            "brand_codes_used": [
+              "Hand-scrawled red marker FOR ALL THE DOGS wordmark",
+              "Crayon/chalk dog-donkey mascot with red eyes",
+              "NOCTA cursive 'Love You Forever' debossed script",
+              "Parental Advisory label as graphic element"
+            ],
+            "tension": "Finish: each match cut trades the raw grain and scribble texture of the opening shots for progressively more polished surfaces, ending on the sneaker's icy reflective sole, with the 16mm grain itself never fully disappearing even at peak polish.",
+            "provocation": "The final 'polished' shot is held a beat too long, long enough that the viewer notices film grain sitting on top of the reflective surface, refusing it total slickness.",
+            "second_read": "The marker stroke drawn in the first shot has the exact weight and curve as the cursive 'Love You Forever' script on the shoe in the final shot: same hand, different material.",
+            "assets_needed": [
+              "img_07",
+              "img_06",
+              "img_09",
+              "img_12"
+            ],
+            "risks": [
+              "Match cuts need precise shape continuity across shots or they read as a generic morph transition",
+              "16mm grain and a reflective product shot in the same sequence can look like two mismatched styles if lighting isn't unified",
+              "Needs frame-accurate framing discipline to avoid feeling like a stock transition reel"
+            ],
+            "axes": {
+              "concept_type": "Manifesto",
+              "visual_style": "16mm film",
+              "tension_axis": "Finish: raw against polished"
+            }
+          },
+          {
+            "id": "C4",
+            "title": "Debossed",
+            "one_line_idea": "An extreme macro, single-take sequence watches the stamp press 'Love You Forever' into soft lilac leather, then cuts directly to the sneaker's hard reflective icy sole catching the same light.",
+            "how_it_proves_the_truth": "One object carrying two opposite material languages, soft confessional script and hard street armor, stands for the whole ecosystem's unification of music and merch inside a single storefront.",
+            "brand_codes_used": [
+              "NOCTA cursive 'Love You Forever' debossed script on lilac leather",
+              "NOCTA AF1 icy sole detailing"
+            ],
+            "tension": "Material: held throughout between matte soft leather and hard reflective sole, cutting back and forth with no camera movement wasted, each cut existing only to deliver a new material contrast.",
+            "provocation": "The stamp presses with enough visible weight and sound that it registers closer to a mark being made on skin than a logo being applied, an uncomfortable intimacy in what should be a clean product shot.",
+            "second_read": "The curve the stamp leaves in the leather matches exactly the curve of the highlight thrown across the sole when it's tilted into the light, as if the soft indentation and the hard shine are the same gesture rendered in two materials.",
+            "assets_needed": [
+              "img_09",
+              "img_07"
+            ],
+            "risks": [
+              "Single-object focus risks feeling too narrow to carry the 'storefront unifies everything' claim without careful framing",
+              "Could default into a straight product ad if the macro work isn't paired with a genuinely uncomfortable or exact sound design",
+              "Reflective sole shots risk reading as glossy lifestyle imagery if lighting isn't kept hard and graphic"
+            ],
+            "axes": {
+              "concept_type": "Origin / craft",
+              "visual_style": "Clean studio",
+              "tension_axis": "Material: hard against soft, matte against reflective"
+            }
+          },
+          {
+            "id": "C5",
+            "title": "The Room Fills",
+            "one_line_idea": "A bare room shot on grainy 16mm sits empty and silent for several seconds, then one hard cut reveals it completely packed floor to ceiling with every object from the entire Drake Related world at once.",
+            "how_it_proves_the_truth": "The jump from nothing to a single room holding the full discography and branded ecosystem at once is a literal image of one storefront unifying everything no other artist hub matches.",
+            "brand_codes_used": [
+              "Crayon/chalk dog-donkey mascot tee",
+              "Hand-scrawled red marker FOR ALL THE DOGS wordmark",
+              "NOCTA cursive 'Love You Forever' debossed script",
+              "Parental Advisory label as graphic element",
+              "Immersive room-based navigation layout"
+            ],
+            "tension": "Density: an austere empty room held in silence against a single frame packed to its edges, delivered in one hard cut rather than a gradual build, holding both extremes without a middle state.",
+            "provocation": "The fill happens in one uncompromising cut, not a time-lapse accumulation, and the packed frame is held a beat longer than comfortable, forcing the eye to scan it like a shelf.",
+            "second_read": "On rewatch, every object in the packed room sits in the exact position of the real hub's room layout, Studio upper-left, Closet right, Kitchen lower corner, so the apparent clutter is actually a hidden floor plan.",
+            "assets_needed": [
+              "img_05",
+              "img_06",
+              "img_07",
+              "img_08",
+              "img_09",
+              "img_12"
+            ],
+            "risks": [
+              "Packed density risks reading as the cluttered bootleg mashup the brand explicitly avoids unless composition keeps a strict grid logic underneath",
+              "The hard-cut fill needs convincing physical staging or it looks like a digital composite",
+              "16mm grain across a very dense frame could reduce legibility of individual codes if not lit distinctly"
+            ],
+            "axes": {
+              "concept_type": "Visual metaphor",
+              "visual_style": "16mm film",
+              "tension_axis": "Density: empty against packed"
+            }
+          }
+        ]
+      },
+      "duration_ms": 86950,
+      "error": null,
+      "at": "2026-11-28T15:47:40Z"
+    },
+    {
+      "id": "step-6",
+      "name": "taste-judge",
+      "model": "sonnet",
+      "prompt": null,
+      "inputs": {
+        "prompt": "BRAND PROFILE:\n{\n  \"brand\": \"Drake Related\",\n  \"product_type\": \"BRAND\",\n  \"tones\": [\n    \"PREMIUM\",\n    \"EDGY\"\n  ],\n  \"product_truth\": \"It's the one place that unifies Drake's full discography with his entire branded ecosystem (OVO, NOCTA, OVO Sound) into a single immersive, cinematic digital storefront no other artist hub matches.\",\n  \"audience\": \"Global hip-hop/R&B fans, streetwear and sneaker collectors, roughly 16\u201334, who are culturally plugged into music and fashion drops.\",\n  \"brand_codes\": [\n    \"Crayon/chalk-scribbled dog-donkey mascot with red eyes (For All The Dogs era)\",\n    \"Hand-scrawled red marker 'FOR ALL THE DOGS' wordmark with flame-toned paw icon\",\n    \"Parental Advisory \u2013 Explicit Content label used as a graphic design element\",\n    \"NOCTA cursive 'Love You Forever' debossed script on lilac leather\",\n    \"Immersive 'room-based' site navigation (Studio, Bedroom, Closet, Pool, Kitchen) as the shopping/storytelling device\"\n  ],\n  \"brand_line\": \"\",\n  \"colours\": [\n    \"#0A0A0A\",\n    \"#1C1C1C\",\n    \"#3A3A3A\",\n    \"#8B0000\",\n    \"#D9C9E8\",\n    \"#C9A0DC\",\n    \"#E8DCC8\"\n  ],\n  \"type_feel\": \"Raw hand-scrawled crayon/marker lettering paired with flat typewriter/stencil tracklist type \u2014 confessional, not corporate\",\n  \"category_defaults\": [\n    \"Bright, saturated cartoon-style graphics and clipart mascots\",\n    \"Logo-heavy, loud multi-mark streetwear mashups\",\n    \"Glossy, evenly-lit 'influencer' lifestyle shoots\",\n    \"Generic hype-drop marketing copy and countdown urgency\"\n  ],\n  \"avoid\": [\n    \"Bright, saturated cartoon/clipart style inconsistent with the raw hand-drawn aesthetic\",\n    \"Cluttered multi-logo bootleg graphics mixing unrelated marks (fan-art horses, skulls, fairies, unrelated text)\",\n    \"Garbled or broken repeating-letter typography on apparel mockups\",\n    \"Fabricated tracklists, song titles, pricing, chart positions or sales figures not confirmed on official pages\",\n    \"Neon/candy-colored fairy or angel clip-art unrelated to the OVO owl or FATD dog iconography\",\n    \"Referencing unreleased music/tour details, controversies, feuds, or unverified personal claims\",\n    \"Using sold-out merch as if currently available\",\n    \"Logo-only or UI/icon graphics as hero imagery\"\n  ],\n  \"assets\": [\n    {\n      \"id\": \"img_01\",\n      \"role\": \"person\",\n      \"usable\": false,\n      \"note\": \"Shows recognisable real person (Drake); never usable regardless of strong cinematic lighting/forest spotlight styling.\"\n    },\n    {\n      \"id\": \"img_02\",\n      \"role\": \"person\",\n      \"usable\": false,\n      \"note\": \"Black-and-white stage shot showing recognisable real person (Drake) in spotlight pools; never usable.\"\n    },\n    {\n      \"id\": \"img_05\",\n      \"role\": \"product\",\n      \"usable\": true,\n      \"note\": \"Album mockup with real FATD tracklist and crayon doodles \u2014 strong on-brand confessional typography asset.\"\n    },\n    {\n      \"id\": \"img_06\",\n      \"role\": \"product\",\n      \"usable\": true,\n      \"note\": \"Matches real FATD deluxe cover art; crayon dog/donkey mascot with Parental Advisory label, core brand motif.\"\n    },\n    {\n      \"id\": \"img_07\",\n      \"role\": \"product\",\n      \"usable\": true,\n      \"note\": \"Tee with hand-scrawled red 'FOR ALL THE DOGS' wordmark and flame paw icon \u2014 signature verbal/visual code.\"\n    },\n    {\n      \"id\": \"img_08\",\n      \"role\": \"product\",\n      \"usable\": true,\n      \"note\": \"Tee printed with the dog/donkey mascot matching the album art \u2014 consistent brand iconography.\"\n    },\n    {\n      \"id\": \"img_09\",\n      \"role\": \"product\",\n      \"usable\": true,\n      \"note\": \"Highest quality asset; NOCTA AF1 'Love You Forever' sneaker on transparent background, showcases cursive debossed script and icy sole detail.\"\n    },\n    {\n      \"id\": \"img_10\",\n      \"role\": \"product\",\n      \"usable\": true,\n      \"note\": \"Alternate angle of FATD graphic tee; lower quality but usable as detail shot.\"\n    },\n    {\n      \"id\": \"img_11\",\n      \"role\": \"product\",\n      \"usable\": true,\n      \"note\": \"Alternate angle of dog/donkey mascot tee; lower quality but usable as detail shot.\"\n    },\n    {\n      \"id\": \"img_12\",\n      \"role\": \"product\",\n      \"usable\": true,\n      \"note\": \"Charcoal tee with bold text 'ALL MY DOGS ARE GOING TO HEAVEN' \u2014 ties to album themes, usable but verify against official merch before claiming availability.\"\n    }\n  ],\n  \"uncertain\": [\n    \"product_type set to BRAND since the site spans music, merch and a licensing ecosystem rather than a single product category\",\n    \"Tones limited to PREMIUM and EDGY based on moody/cinematic visual DNA; BOLD could also apply but was excluded to stay within the 1-2 limit\",\n    \"No official brand_line/tagline was found in the research, so it was left empty\",\n    \"img_01 carries a third-party 'Lyrical Lemonade' watermark, adding a usability risk beyond the real-person restriction\",\n    \"img_12's product claim ('ALL MY DOGS ARE GOING TO HEAVEN') is not explicitly confirmed as currently available merch\"\n  ]\n}\n\nCONCEPTS:\n[\n  {\n    \"id\": \"C3\",\n    \"title\": \"Marker to Metal\",\n    \"one_line_idea\": \"A single red marker line, drawn raw on loose paper and shot on grainy 16mm, survives a series of match cuts as it becomes a screen print, then a debossed script, then the reflective sneaker sole itself.\",\n    \"how_it_proves_the_truth\": \"Showing one continuous stroke travel unbroken from sketchpad to print to leather to metal proves every product comes from the same creative source, held together under one roof.\",\n    \"brand_codes_used\": [\n      \"Hand-scrawled red marker FOR ALL THE DOGS wordmark\",\n      \"Crayon/chalk dog-donkey mascot with red eyes\",\n      \"NOCTA cursive 'Love You Forever' debossed script\",\n      \"Parental Advisory label as graphic element\"\n    ],\n    \"tension\": \"Finish: each match cut trades the raw grain and scribble texture of the opening shots for progressively more polished surfaces, ending on the sneaker's icy reflective sole, with the 16mm grain itself never fully disappearing even at peak polish.\",\n    \"provocation\": \"The final 'polished' shot is held a beat too long, long enough that the viewer notices film grain sitting on top of the reflective surface, refusing it total slickness.\",\n    \"second_read\": \"The marker stroke drawn in the first shot has the exact weight and curve as the cursive 'Love You Forever' script on the shoe in the final shot: same hand, different material.\",\n    \"assets_needed\": [\n      \"img_07\",\n      \"img_06\",\n      \"img_09\",\n      \"img_12\"\n    ],\n    \"risks\": [\n      \"Match cuts need precise shape continuity across shots or they read as a generic morph transition\",\n      \"16mm grain and a reflective product shot in the same sequence can look like two mismatched styles if lighting isn't unified\",\n      \"Needs frame-accurate framing discipline to avoid feeling like a stock transition reel\"\n    ]\n  },\n  {\n    \"id\": \"C5\",\n    \"title\": \"The Room Fills\",\n    \"one_line_idea\": \"A bare room shot on grainy 16mm sits empty and silent for several seconds, then one hard cut reveals it completely packed floor to ceiling with every object from the entire Drake Related world at once.\",\n    \"how_it_proves_the_truth\": \"The jump from nothing to a single room holding the full discography and branded ecosystem at once is a literal image of one storefront unifying everything no other artist hub matches.\",\n    \"brand_codes_used\": [\n      \"Crayon/chalk dog-donkey mascot tee\",\n      \"Hand-scrawled red marker FOR ALL THE DOGS wordmark\",\n      \"NOCTA cursive 'Love You Forever' debossed script\",\n      \"Parental Advisory label as graphic element\",\n      \"Immersive room-based navigation layout\"\n    ],\n    \"tension\": \"Density: an austere empty room held in silence against a single frame packed to its edges, delivered in one hard cut rather than a gradual build, holding both extremes without a middle state.\",\n    \"provocation\": \"The fill happens in one uncompromising cut, not a time-lapse accumulation, and the packed frame is held a beat longer than comfortable, forcing the eye to scan it like a shelf.\",\n    \"second_read\": \"On rewatch, every object in the packed room sits in the exact position of the real hub's room layout, Studio upper-left, Closet right, Kitchen lower corner, so the apparent clutter is actually a hidden floor plan.\",\n    \"assets_needed\": [\n      \"img_05\",\n      \"img_06\",\n      \"img_07\",\n      \"img_08\",\n      \"img_09\",\n      \"img_12\"\n    ],\n    \"risks\": [\n      \"Packed density risks reading as the cluttered bootleg mashup the brand explicitly avoids unless composition keeps a strict grid logic underneath\",\n      \"The hard-cut fill needs convincing physical staging or it looks like a digital composite\",\n      \"16mm grain across a very dense frame could reduce legibility of individual codes if not lit distinctly\"\n    ]\n  },\n  {\n    \"id\": \"C4\",\n    \"title\": \"Debossed\",\n    \"one_line_idea\": \"An extreme macro, single-take sequence watches the stamp press 'Love You Forever' into soft lilac leather, then cuts directly to the sneaker's hard reflective icy sole catching the same light.\",\n    \"how_it_proves_the_truth\": \"One object carrying two opposite material languages, soft confessional script and hard street armor, stands for the whole ecosystem's unification of music and merch inside a single storefront.\",\n    \"brand_codes_used\": [\n      \"NOCTA cursive 'Love You Forever' debossed script on lilac leather\",\n      \"NOCTA AF1 icy sole detailing\"\n    ],\n    \"tension\": \"Material: held throughout between matte soft leather and hard reflective sole, cutting back and forth with no camera movement wasted, each cut existing only to deliver a new material contrast.\",\n    \"provocation\": \"The stamp presses with enough visible weight and sound that it registers closer to a mark being made on skin than a logo being applied, an uncomfortable intimacy in what should be a clean product shot.\",\n    \"second_read\": \"The curve the stamp leaves in the leather matches exactly the curve of the highlight thrown across the sole when it's tilted into the light, as if the soft indentation and the hard shine are the same gesture rendered in two materials.\",\n    \"assets_needed\": [\n      \"img_09\",\n      \"img_07\"\n    ],\n    \"risks\": [\n      \"Single-object focus risks feeling too narrow to carry the 'storefront unifies everything' claim without careful framing\",\n      \"Could default into a straight product ad if the macro work isn't paired with a genuinely uncomfortable or exact sound design\",\n      \"Reflective sole shots risk reading as glossy lifestyle imagery if lighting isn't kept hard and graphic\"\n    ]\n  },\n  {\n    \"id\": \"C1\",\n    \"title\": \"The Floor Plan\",\n    \"one_line_idea\": \"A flat architectural blueprint of a house unfolds room by room, each space held as a black silhouette until it snaps into full color, revealing a different corner of the Drake Related world.\",\n    \"how_it_proves_the_truth\": \"By mapping music, merch and sound inside one continuous floor plan instead of separate product shots, the film shows a single navigable storefront, not a catalog of unrelated drops.\",\n    \"brand_codes_used\": [\n      \"Immersive room-based navigation (Studio, Bedroom, Closet, Pool, Kitchen)\",\n      \"Crayon/chalk dog-donkey mascot with red eyes\",\n      \"NOCTA cursive 'Love You Forever' debossed script\",\n      \"Parental Advisory label as graphic element\"\n    ],\n    \"tension\": \"Legibility: the blueprint's architecture is instantly obvious and geometric, but what fills each room stays hidden as pure black silhouette until one hard cut snaps it into full color and detail; the last room to resolve is the Closet, holding the biggest reveal to the end.\",\n    \"provocation\": \"No room is ever labeled with a word. The audience must recognize every code purely by shape and color, or miss it entirely.\",\n    \"second_read\": \"On rewatch, the blueprint's room outlines secretly mirror the shape of what's hidden inside them: the Studio's linework echoes a speaker grille, the Closet's outline echoes a sneaker sole's tread.\",\n    \"assets_needed\": [\n      \"img_05\",\n      \"img_06\",\n      \"img_07\",\n      \"img_09\",\n      \"img_12\"\n    ],\n    \"risks\": [\n      \"Could read as a UI pitch rather than a film if the flat animation lacks line texture and weight\",\n      \"Snap-reveals need exact timing or the silhouette device feels like a gimmick rather than a structure\",\n      \"Risk of feeling generic if the blueprint style isn't paired with a distinct linework hand\"\n    ]\n  },\n  {\n    \"id\": \"C2\",\n    \"title\": \"One Freeze\",\n    \"one_line_idea\": \"Five objects spanning the entire Drake ecosystem sit frozen on identical pedestals in a stark empty studio for far longer than expected, until one sudden violent motion collapses the distance between them into a single cluster.\",\n    \"how_it_proves_the_truth\": \"The instant, physical convergence of separately-staged pedestals into one tight unit visualizes many brand worlds becoming one storefront in a single move.\",\n    \"brand_codes_used\": [\n      \"Crayon/chalk dog-donkey mascot tee\",\n      \"NOCTA cursive 'Love You Forever' debossed script\",\n      \"Parental Advisory label as graphic element\",\n      \"Hand-scrawled red marker FOR ALL THE DOGS wordmark\"\n    ],\n    \"tension\": \"Tempo: an uncomfortably long still hold, near motionless, with near-silence, broken by one hard, fast event where the pedestals slam together or a whip of red marker connects every surface in one unbroken motion.\",\n    \"provocation\": \"The stillness is held well past where an ad would normally cut, so the sudden collapse, when it finally happens, lands closer to a shock than a flourish.\",\n    \"second_read\": \"On a first viewing the pedestal spacing looks arbitrary; on rewatch it matches the exact layout of the real hub's room icons, and the shadows beneath each object are already touching before the slam, foreshadowing the union.\",\n    \"assets_needed\": [\n      \"img_05\",\n      \"img_06\",\n      \"img_07\",\n      \"img_09\",\n      \"img_12\"\n    ],\n    \"risks\": [\n      \"The sudden collapse must be staged as a real physical event, not a floaty digital slide, or it reads as AI-video drift\",\n      \"Holding stillness too long risks losing the viewer before the payoff lands\",\n      \"Could tip into epic/dramatic if the sound design overplays the impact\"\n    ]\n  }\n]"
+      },
+      "outputs": {
+        "judgments": [
+          {
+            "id": "C3",
+            "structural": "revisable",
+            "nearest_template": "object transformation chain / match-cut material journey",
+            "substitution_test": "pass",
+            "professional": "conditional",
+            "resonance": "high",
+            "score": "4P",
+            "decisive_reason": "The chain of match cuts carrying one hand-drawn marker line into a debossed sole and sneaker metal is a precise formal proof of unified authorship, but each transition depends on exact shape continuity across very different materials, which is the kind of thing that lapses into a generic AI morph transition if the video model can't hold it.",
+            "counterweight": "If the shape-matching holds, 'same hand, different material' is one of the most causally specific devices across all five concepts and ties directly to the product truth.",
+            "fix": "Cut the chain from three transitions to two (marker to screen print to debossed script), lowering compounding morph risk while keeping the strongest match."
+          },
+          {
+            "id": "C5",
+            "structural": "revisable",
+            "nearest_template": "the montage of everything",
+            "substitution_test": "fail",
+            "professional": "no",
+            "resonance": "low",
+            "score": "2",
+            "decisive_reason": "Packing every code into a single frame risks exactly the cluttered, logo-heavy bootleg mashup the brand's own guidelines list as something to avoid, and asks a video model to correctly render many distinct products and labels at once without degradation.",
+            "counterweight": "The hidden floor-plan logic underneath the apparent clutter is a legitimate attempt to give the density a governing structure rather than leaving it as unranked competition.",
+            "fix": "Replace the single dense frame with a tightly gridded arrangement of exactly nine recognizable codes so the floor-plan logic is visible on first viewing, not hidden as a twist."
+          },
+          {
+            "id": "C4",
+            "structural": "pass",
+            "nearest_template": "macro product material-contrast ad",
+            "substitution_test": "fail",
+            "professional": "conditional",
+            "resonance": "medium",
+            "score": "3",
+            "decisive_reason": "The two-shot material-contrast structure is the structurally safest of the five concepts but only proves one product's internal duality, not the storefront's unification of the full discography and ecosystem that the brand needs this film to demonstrate.",
+            "counterweight": "The macro execution is the most achievable without breaking, and the soft-stamp-versus-hard-sole tension is a genuinely specific, non-decorative idea rather than a glamour shot.",
+            "fix": "Close on a shot connecting the debossed shoe to another ecosystem code (album art or FATD tee) so the single-object intimacy still resolves on the unification claim."
+          },
+          {
+            "id": "C1",
+            "structural": "pass",
+            "nearest_template": "diagrammatic sequential reveal (room-by-room unveiling)",
+            "substitution_test": "pass",
+            "professional": "ship",
+            "resonance": "high",
+            "score": "4T",
+            "decisive_reason": "The silhouette-to-color room reveal directly literalizes the hub's actual room-based navigation system, making the storefront's real structural mechanic the content of the film rather than a decorative backdrop, and the flat blueprint style minimizes product-redraw and physics risk.",
+            "counterweight": "Without any word labels, every code must be instantly recognizable by shape and color alone, which risks opacity for viewers who don't already know the specific drops.",
+            "fix": "Let the Closet reveal hold one beat longer with a confirming detail shot, protecting comprehension before the film ends on its biggest reveal."
+          },
+          {
+            "id": "C2",
+            "structural": "revisable",
+            "nearest_template": "stillness-to-impact convergence / tableau collapse",
+            "substitution_test": "pass",
+            "professional": "conditional",
+            "resonance": "medium",
+            "score": "3",
+            "decisive_reason": "The sudden physical collision of five pedestals is the implausible-physics event video models struggle to render convincingly, risking the exact floaty AI-drift look the brand needs to avoid even though the extended stillness beforehand is a disciplined use of duration.",
+            "counterweight": "If staged convincingly, the shock of an uncomfortably long hold broken by one real collapse is a legitimate use of tempo to dramatize the 'many worlds, one storefront' claim.",
+            "fix": "Replace the physical slam with a single hard cut from spaced pedestals to a clustered group, keeping the shock of change without requiring believable collision physics."
+          }
+        ]
+      },
+      "duration_ms": 74285,
+      "error": null,
+      "at": "2026-11-28T15:47:40Z"
+    },
+    {
+      "id": "step-7",
+      "name": "taste-write",
+      "model": "sonnet",
+      "prompt": null,
+      "inputs": {
+        "prompt": "BRAND PROFILE:\n{\n  \"brand\": \"Drake Related\",\n  \"product_type\": \"BRAND\",\n  \"tones\": [\n    \"PREMIUM\",\n    \"EDGY\"\n  ],\n  \"product_truth\": \"It's the one place that unifies Drake's full discography with his entire branded ecosystem (OVO, NOCTA, OVO Sound) into a single immersive, cinematic digital storefront no other artist hub matches.\",\n  \"audience\": \"Global hip-hop/R&B fans, streetwear and sneaker collectors, roughly 16\u201334, who are culturally plugged into music and fashion drops.\",\n  \"brand_codes\": [\n    \"Crayon/chalk-scribbled dog-donkey mascot with red eyes (For All The Dogs era)\",\n    \"Hand-scrawled red marker 'FOR ALL THE DOGS' wordmark with flame-toned paw icon\",\n    \"Parental Advisory \u2013 Explicit Content label used as a graphic design element\",\n    \"NOCTA cursive 'Love You Forever' debossed script on lilac leather\",\n    \"Immersive 'room-based' site navigation (Studio, Bedroom, Closet, Pool, Kitchen) as the shopping/storytelling device\"\n  ],\n  \"brand_line\": \"\",\n  \"colours\": [\n    \"#0A0A0A\",\n    \"#1C1C1C\",\n    \"#3A3A3A\",\n    \"#8B0000\",\n    \"#D9C9E8\",\n    \"#C9A0DC\",\n    \"#E8DCC8\"\n  ],\n  \"type_feel\": \"Raw hand-scrawled crayon/marker lettering paired with flat typewriter/stencil tracklist type \u2014 confessional, not corporate\",\n  \"category_defaults\": [\n    \"Bright, saturated cartoon-style graphics and clipart mascots\",\n    \"Logo-heavy, loud multi-mark streetwear mashups\",\n    \"Glossy, evenly-lit 'influencer' lifestyle shoots\",\n    \"Generic hype-drop marketing copy and countdown urgency\"\n  ],\n  \"avoid\": [\n    \"Bright, saturated cartoon/clipart style inconsistent with the raw hand-drawn aesthetic\",\n    \"Cluttered multi-logo bootleg graphics mixing unrelated marks (fan-art horses, skulls, fairies, unrelated text)\",\n    \"Garbled or broken repeating-letter typography on apparel mockups\",\n    \"Fabricated tracklists, song titles, pricing, chart positions or sales figures not confirmed on official pages\",\n    \"Neon/candy-colored fairy or angel clip-art unrelated to the OVO owl or FATD dog iconography\",\n    \"Referencing unreleased music/tour details, controversies, feuds, or unverified personal claims\",\n    \"Using sold-out merch as if currently available\",\n    \"Logo-only or UI/icon graphics as hero imagery\"\n  ],\n  \"assets\": [\n    {\n      \"id\": \"img_01\",\n      \"role\": \"person\",\n      \"usable\": false,\n      \"note\": \"Shows recognisable real person (Drake); never usable regardless of strong cinematic lighting/forest spotlight styling.\"\n    },\n    {\n      \"id\": \"img_02\",\n      \"role\": \"person\",\n      \"usable\": false,\n      \"note\": \"Black-and-white stage shot showing recognisable real person (Drake) in spotlight pools; never usable.\"\n    },\n    {\n      \"id\": \"img_05\",\n      \"role\": \"product\",\n      \"usable\": true,\n      \"note\": \"Album mockup with real FATD tracklist and crayon doodles \u2014 strong on-brand confessional typography asset.\"\n    },\n    {\n      \"id\": \"img_06\",\n      \"role\": \"product\",\n      \"usable\": true,\n      \"note\": \"Matches real FATD deluxe cover art; crayon dog/donkey mascot with Parental Advisory label, core brand motif.\"\n    },\n    {\n      \"id\": \"img_07\",\n      \"role\": \"product\",\n      \"usable\": true,\n      \"note\": \"Tee with hand-scrawled red 'FOR ALL THE DOGS' wordmark and flame paw icon \u2014 signature verbal/visual code.\"\n    },\n    {\n      \"id\": \"img_08\",\n      \"role\": \"product\",\n      \"usable\": true,\n      \"note\": \"Tee printed with the dog/donkey mascot matching the album art \u2014 consistent brand iconography.\"\n    },\n    {\n      \"id\": \"img_09\",\n      \"role\": \"product\",\n      \"usable\": true,\n      \"note\": \"Highest quality asset; NOCTA AF1 'Love You Forever' sneaker on transparent background, showcases cursive debossed script and icy sole detail.\"\n    },\n    {\n      \"id\": \"img_10\",\n      \"role\": \"product\",\n      \"usable\": true,\n      \"note\": \"Alternate angle of FATD graphic tee; lower quality but usable as detail shot.\"\n    },\n    {\n      \"id\": \"img_11\",\n      \"role\": \"product\",\n      \"usable\": true,\n      \"note\": \"Alternate angle of dog/donkey mascot tee; lower quality but usable as detail shot.\"\n    },\n    {\n      \"id\": \"img_12\",\n      \"role\": \"product\",\n      \"usable\": true,\n      \"note\": \"Charcoal tee with bold text 'ALL MY DOGS ARE GOING TO HEAVEN' \u2014 ties to album themes, usable but verify against official merch before claiming availability.\"\n    }\n  ],\n  \"uncertain\": [\n    \"product_type set to BRAND since the site spans music, merch and a licensing ecosystem rather than a single product category\",\n    \"Tones limited to PREMIUM and EDGY based on moody/cinematic visual DNA; BOLD could also apply but was excluded to stay within the 1-2 limit\",\n    \"No official brand_line/tagline was found in the research, so it was left empty\",\n    \"img_01 carries a third-party 'Lyrical Lemonade' watermark, adding a usability risk beyond the real-person restriction\",\n    \"img_12's product claim ('ALL MY DOGS ARE GOING TO HEAVEN') is not explicitly confirmed as currently available merch\"\n  ]\n}\n\nCHOSEN CONCEPT:\n{\n  \"id\": \"C1\",\n  \"title\": \"The Floor Plan\",\n  \"one_line_idea\": \"A flat architectural blueprint of a house unfolds room by room, each space held as a black silhouette until it snaps into full color, revealing a different corner of the Drake Related world.\",\n  \"how_it_proves_the_truth\": \"By mapping music, merch and sound inside one continuous floor plan instead of separate product shots, the film shows a single navigable storefront, not a catalog of unrelated drops.\",\n  \"brand_codes_used\": [\n    \"Immersive room-based navigation (Studio, Bedroom, Closet, Pool, Kitchen)\",\n    \"Crayon/chalk dog-donkey mascot with red eyes\",\n    \"NOCTA cursive 'Love You Forever' debossed script\",\n    \"Parental Advisory label as graphic element\"\n  ],\n  \"tension\": \"Legibility: the blueprint's architecture is instantly obvious and geometric, but what fills each room stays hidden as pure black silhouette until one hard cut snaps it into full color and detail; the last room to resolve is the Closet, holding the biggest reveal to the end.\",\n  \"provocation\": \"No room is ever labeled with a word. The audience must recognize every code purely by shape and color, or miss it entirely.\",\n  \"second_read\": \"On rewatch, the blueprint's room outlines secretly mirror the shape of what's hidden inside them: the Studio's linework echoes a speaker grille, the Closet's outline echoes a sneaker sole's tread.\",\n  \"assets_needed\": [\n    \"img_05\",\n    \"img_06\",\n    \"img_07\",\n    \"img_09\",\n    \"img_12\"\n  ],\n  \"risks\": [\n    \"Could read as a UI pitch rather than a film if the flat animation lacks line texture and weight\",\n    \"Snap-reveals need exact timing or the silhouette device feels like a gimmick rather than a structure\",\n    \"Risk of feeling generic if the blueprint style isn't paired with a distinct linework hand\"\n  ],\n  \"axes\": {\n    \"concept_type\": \"Manifesto\",\n    \"visual_style\": \"Flat graphic animation\",\n    \"tension_axis\": \"Legibility: obvious against hidden\"\n  },\n  \"hook\": \"A flat architectural blueprint of a house unfolds room by room, each space held as a black silhouette until it snaps into full color, revealing a different corner of the Drake Related world.\",\n  \"story\": \"By mapping music, merch and sound inside one continuous floor plan instead of separate product shots, the film shows a single navigable storefront, not a catalog of unrelated drops.\",\n  \"ending\": \"No room is ever labeled with a word. The audience must recognize every code purely by shape and color, or miss it entirely.\"\n}\n\nJUDGE:\n{\n  \"id\": \"C1\",\n  \"structural\": \"pass\",\n  \"nearest_template\": \"diagrammatic sequential reveal (room-by-room unveiling)\",\n  \"substitution_test\": \"pass\",\n  \"professional\": \"ship\",\n  \"resonance\": \"high\",\n  \"score\": \"4T\",\n  \"decisive_reason\": \"The silhouette-to-color room reveal directly literalizes the hub's actual room-based navigation system, making the storefront's real structural mechanic the content of the film rather than a decorative backdrop, and the flat blueprint style minimizes product-redraw and physics risk.\",\n  \"counterweight\": \"Without any word labels, every code must be instantly recognizable by shape and color alone, which risks opacity for viewers who don't already know the specific drops.\",\n  \"fix\": \"Let the Closet reveal hold one beat longer with a confirming detail shot, protecting comprehension before the film ends on its biggest reveal.\"\n}\n\nUSABLE IMAGES:\n[\n  {\n    \"id\": \"img_05\",\n    \"role\": \"product\",\n    \"usable\": true,\n    \"note\": \"Album mockup with real FATD tracklist and crayon doodles \u2014 strong on-brand confessional typography asset.\"\n  },\n  {\n    \"id\": \"img_06\",\n    \"role\": \"product\",\n    \"usable\": true,\n    \"note\": \"Matches real FATD deluxe cover art; crayon dog/donkey mascot with Parental Advisory label, core brand motif.\"\n  },\n  {\n    \"id\": \"img_07\",\n    \"role\": \"product\",\n    \"usable\": true,\n    \"note\": \"Tee with hand-scrawled red 'FOR ALL THE DOGS' wordmark and flame paw icon \u2014 signature verbal/visual code.\"\n  },\n  {\n    \"id\": \"img_08\",\n    \"role\": \"product\",\n    \"usable\": true,\n    \"note\": \"Tee printed with the dog/donkey mascot matching the album art \u2014 consistent brand iconography.\"\n  },\n  {\n    \"id\": \"img_09\",\n    \"role\": \"product\",\n    \"usable\": true,\n    \"note\": \"Highest quality asset; NOCTA AF1 'Love You Forever' sneaker on transparent background, showcases cursive debossed script and icy sole detail.\"\n  },\n  {\n    \"id\": \"img_10\",\n    \"role\": \"product\",\n    \"usable\": true,\n    \"note\": \"Alternate angle of FATD graphic tee; lower quality but usable as detail shot.\"\n  },\n  {\n    \"id\": \"img_11\",\n    \"role\": \"product\",\n    \"usable\": true,\n    \"note\": \"Alternate angle of dog/donkey mascot tee; lower quality but usable as detail shot.\"\n  },\n  {\n    \"id\": \"img_12\",\n    \"role\": \"product\",\n    \"usable\": true,\n    \"note\": \"Charcoal tee with bold text 'ALL MY DOGS ARE GOING TO HEAVEN' \u2014 ties to album themes, usable but verify against official merch before claiming availability.\"\n  }\n]\n\nLENGTH: 15\n\nASPECT RATIO: 16:9"
+      },
+      "outputs": {
+        "endpoint": "reference",
+        "image_ids": [
+          "img_05",
+          "img_06",
+          "img_07",
+          "img_09",
+          "img_12"
+        ],
+        "duration": 15,
+        "aspect_ratio": "16:9",
+        "prompt": "Flat architectural blueprint animation: matte black ground, thin white chalk-line room outlines, color arriving only in abrupt solid blocks within Drake Related's maroon, lilac and cream palette, static orthographic camera throughout, no floating or drift. No music; sound design carries the film. [0 to 1.5 seconds] Camera static, overhead-flat angle. Subject: a black silhouette room shaped like a speaker grille, anticipating @Image1. Action: the chalk-line outline holds still. Setting: Studio room on the blueprint. Sound: a muffled bass thump pulses through the wall. [1.5 to 3 seconds] Hard cut to: camera pushes tight. Subject: the exact album mockup from @Image1, unchanged, tracklist and crayon doodles visible. Action: the silhouette snaps instantly into full color. Setting: Studio room, now lit. Sound: a vinyl needle drops into crackle. [3 to 4.5 seconds] Hard cut to: camera static. Subject: a black silhouette room shaped like a dog's ear, anticipating @Image2. Action: the outline holds still. Setting: Bedroom on the blueprint. Sound: a single chalk-stick scratch. [4.5 to 6 seconds] Hard cut to: camera pushes tight. Subject: the exact dog-donkey mascot graphic from @Image2, unchanged, red eyes and Parental Advisory label visible. Action: the silhouette snaps into full color. Setting: Bedroom, now lit. Sound: a stamped explicit-content thud. [6 to 7.5 seconds] Hard cut to: camera static. Subject: a black silhouette room shaped like a flame-tipped paw print, anticipating @Image3. Action: the outline holds still. Setting: Kitchen on the blueprint. Sound: a marker tip squeaks once. [7.5 to 9 seconds] Hard cut to: camera pushes tight. Subject: the exact tee from @Image3, unchanged, hand-scrawled red 'FOR ALL THE DOGS' wordmark visible. Action: the silhouette snaps into full color. Setting: Kitchen, now lit. Sound: a marker cap snaps shut. [9 to 10 seconds] Hard cut to: camera static. Subject: a black silhouette room shaped like a rippling pool line, anticipating @Image5. Action: the outline holds still. Setting: Pool on the blueprint. Sound: a single water drip echoes. [10 to 11.5 seconds] Hard cut to: camera pushes tight. Subject: the exact charcoal tee from @Image5, unchanged, bold text visible. Action: the silhouette snaps into full color. Setting: Pool, now lit. Sound: fabric rustles once. [11.5 to 13 seconds] Hard cut to: camera static. Subject: a black silhouette room shaped like a sneaker sole tread, anticipating @Image4. Action: the outline holds still, longer than the prior silhouettes. Setting: Closet on the blueprint, the final room. Sound: a zipper pulls slowly. [13 to 15 seconds] Hard cut to: camera pushes slowly into the sole. Subject: the exact NOCTA Air Force 1 from @Image4, unchanged, cursive 'Love You Forever' debossed script and icy sole visible. Action: the silhouette snaps into full color, then the camera holds on the script as a confirming detail. Setting: Closet, fully lit, blueprint complete. Sound: leather creaks once, then silence.",
+        "on_screen_text": [],
+        "self_check": "Rule 13 (every range names its image): each of the 10 ranges references @Image1 to @Image5 by position, including silhouette beats that anticipate the coming reveal. Rule 9 (one subject/action per range): every range isolates a single room-shape or single product reveal, never combining two actions. Rule 10 (named cuts): all ten transitions are explicitly 'Hard cut to', no dissolves. Rule 14 (product shots unchanged): all three product ranges use 'the exact [item] from @ImageN, unchanged'. Rule 17/18 (no recognisable people): no human figures appear anywhere, only architecture and objects. Rule 23 (music vs no music): stated 'No music; sound design carries the film' since concrete diegetic sounds carry every beat. Rule 26 (on-screen text): none used, since no line says something only this brand could say without inventing one."
+      },
+      "duration_ms": 64005,
+      "error": null,
+      "at": "2026-11-28T15:48:44Z"
+    },
+    {
+      "id": "step-8",
+      "name": "seedance-0",
+      "model": "bytedance/seedance-2.5/reference-to-video",
+      "prompt": "Flat architectural blueprint animation: matte black ground, thin white chalk-line room outlines, color arriving only in abrupt solid blocks within Drake Related's maroon, lilac and cream palette, static orthographic camera throughout, no floating or drift. No music; sound design carries the film. [0 to 1.5 seconds] Camera static, overhead-flat angle. Subject: a black silhouette room shaped like a speaker grille, anticipating @Image1. Action: the chalk-line outline holds still. Setting: Studio room on the blueprint. Sound: a muffled bass thump pulses through the wall. [1.5 to 3 seconds] Hard cut to: camera pushes tight. Subject: the exact album mockup from @Image1, unchanged, tracklist and crayon doodles visible. Action: the silhouette snaps instantly into full color. Setting: Studio room, now lit. Sound: a vinyl needle drops into crackle. [3 to 4.5 seconds] Hard cut to: camera static. Subject: a black silhouette room shaped like a dog's ear, anticipating @Image2. Action: the outline holds still. Setting: Bedroom on the blueprint. Sound: a single chalk-stick scratch. [4.5 to 6 seconds] Hard cut to: camera pushes tight. Subject: the exact dog-donkey mascot graphic from @Image2, unchanged, red eyes and Parental Advisory label visible. Action: the silhouette snaps into full color. Setting: Bedroom, now lit. Sound: a stamped explicit-content thud. [6 to 7.5 seconds] Hard cut to: camera static. Subject: a black silhouette room shaped like a flame-tipped paw print, anticipating @Image3. Action: the outline holds still. Setting: Kitchen on the blueprint. Sound: a marker tip squeaks once. [7.5 to 9 seconds] Hard cut to: camera pushes tight. Subject: the exact tee from @Image3, unchanged, hand-scrawled red 'FOR ALL THE DOGS' wordmark visible. Action: the silhouette snaps into full color. Setting: Kitchen, now lit. Sound: a marker cap snaps shut. [9 to 10 seconds] Hard cut to: camera static. Subject: a black silhouette room shaped like a rippling pool line, anticipating @Image4. Action: the outline holds still. Setting: Pool on the blueprint. Sound: a single water drip echoes. [10 to 11.5 seconds] Hard cut to: camera pushes tight. Subject: the exact charcoal tee from @Image4, unchanged, bold text visible. Action: the silhouette snaps into full color. Setting: Pool, now lit. Sound: fabric rustles once. [11.5 to 13 seconds] Hard cut to: camera static. Subject: a black silhouette room shaped like a sneaker sole tread, anticipating @Image5. Action: the outline holds still, longer than the prior silhouettes. Setting: Closet on the blueprint, the final room. Sound: a zipper pulls slowly. [13 to 15 seconds] Hard cut to: camera pushes slowly into the sole. Subject: the exact NOCTA Air Force 1 from @Image5, unchanged, cursive 'Love You Forever' debossed script and icy sole visible. Action: the silhouette snaps into full color, then the camera holds on the script as a confirming detail. Setting: Closet, fully lit, blueprint complete. Sound: leather creaks once, then silence.",
+      "inputs": {
+        "prompt": "Flat architectural blueprint animation: matte black ground, thin white chalk-line room outlines, color arriving only in abrupt solid blocks within Drake Related's maroon, lilac and cream palette, static orthographic camera throughout, no floating or drift. No music; sound design carries the film. [0 to 1.5 seconds] Camera static, overhead-flat angle. Subject: a black silhouette room shaped like a speaker grille, anticipating @Image1. Action: the chalk-line outline holds still. Setting: Studio room on the blueprint. Sound: a muffled bass thump pulses through the wall. [1.5 to 3 seconds] Hard cut to: camera pushes tight. Subject: the exact album mockup from @Image1, unchanged, tracklist and crayon doodles visible. Action: the silhouette snaps instantly into full color. Setting: Studio room, now lit. Sound: a vinyl needle drops into crackle. [3 to 4.5 seconds] Hard cut to: camera static. Subject: a black silhouette room shaped like a dog's ear, anticipating @Image2. Action: the outline holds still. Setting: Bedroom on the blueprint. Sound: a single chalk-stick scratch. [4.5 to 6 seconds] Hard cut to: camera pushes tight. Subject: the exact dog-donkey mascot graphic from @Image2, unchanged, red eyes and Parental Advisory label visible. Action: the silhouette snaps into full color. Setting: Bedroom, now lit. Sound: a stamped explicit-content thud. [6 to 7.5 seconds] Hard cut to: camera static. Subject: a black silhouette room shaped like a flame-tipped paw print, anticipating @Image3. Action: the outline holds still. Setting: Kitchen on the blueprint. Sound: a marker tip squeaks once. [7.5 to 9 seconds] Hard cut to: camera pushes tight. Subject: the exact tee from @Image3, unchanged, hand-scrawled red 'FOR ALL THE DOGS' wordmark visible. Action: the silhouette snaps into full color. Setting: Kitchen, now lit. Sound: a marker cap snaps shut. [9 to 10 seconds] Hard cut to: camera static. Subject: a black silhouette room shaped like a rippling pool line, anticipating @Image4. Action: the outline holds still. Setting: Pool on the blueprint. Sound: a single water drip echoes. [10 to 11.5 seconds] Hard cut to: camera pushes tight. Subject: the exact charcoal tee from @Image4, unchanged, bold text visible. Action: the silhouette snaps into full color. Setting: Pool, now lit. Sound: fabric rustles once. [11.5 to 13 seconds] Hard cut to: camera static. Subject: a black silhouette room shaped like a sneaker sole tread, anticipating @Image5. Action: the outline holds still, longer than the prior silhouettes. Setting: Closet on the blueprint, the final room. Sound: a zipper pulls slowly. [13 to 15 seconds] Hard cut to: camera pushes slowly into the sole. Subject: the exact NOCTA Air Force 1 from @Image5, unchanged, cursive 'Love You Forever' debossed script and icy sole visible. Action: the silhouette snaps into full color, then the camera holds on the script as a confirming detail. Setting: Closet, fully lit, blueprint complete. Sound: leather creaks once, then silence.",
+        "duration": "15",
+        "resolution": "480p",
+        "aspect_ratio": "16:9",
+        "generate_audio": true,
+        "image_urls": [
+          "https://v3b.fal.media/files/b/0ab44bfc/wVT544pbI-hfd6CnVJpWi_img_05.jpg",
+          "https://v3b.fal.media/files/b/0ab44bfd/FMAWHBLH1ia8WCmgKQkF7_img_06.jpg",
+          "https://v3b.fal.media/files/b/0ab44bfd/qTU1S5zPNRLXan8dWKn0F_img_07.jpg",
+          "https://v3b.fal.media/files/b/0ab44bfd/xFCaHx5ncNi9INR2NxXGd_img_12.jpg",
+          "https://v3b.fal.media/files/b/0ab44bfd/awBhL-8x2m_5BSbBwBIR3_img_09.jpg"
+        ]
+      },
+      "outputs": {
+        "video": {
+          "url": "https://v3b.fal.media/files/b/0ab44c17/TWx7diJZ6VJgq6zzzqkzw_video.mp4",
+          "content_type": "video/mp4",
+          "file_name": "video.mp4",
+          "file_size": 1351779
+        },
+        "seed": 683726480,
+        "draft_id": null
+      },
+      "duration_ms": 264833,
+      "error": null,
+      "at": "2026-11-28T15:53:19Z"
+    },
+    {
+      "id": "step-9",
+      "name": "assemble",
+      "model": "ffmpeg",
+      "prompt": null,
+      "inputs": {
+        "clips": [
+          "outputs/03-drake-a-20261128-154158/shot_0.mp4"
+        ],
+        "music": null
+      },
+      "outputs": {
+        "video": "outputs/03-drake-a-20261128-154158/final.mp4",
+        "seconds": 15.041667
+      },
+      "duration_ms": 146,
+      "error": null,
+      "at": "2026-11-28T15:53:22Z"
+    }
+  ],
+  "approvals": [
+    {
+      "stage": "research",
+      "approved": true,
+      "at": "2026-11-28T15:43:13Z",
+      "file": "research.json",
+      "sha256": "3c2e1d8dcb5ff851"
+    },
+    {
+      "stage": "dna",
+      "approved": true,
+      "at": "2026-11-28T15:44:28Z",
+      "file": "dna.json",
+      "sha256": "99f3bbe318244a12"
+    },
+    {
+      "stage": "concepts",
+      "approved": true,
+      "at": "2026-11-28T15:47:40Z",
+      "file": "concepts.json",
+      "sha256": "36d8ae7e9dcb6c53"
+    },
+    {
+      "stage": "plan",
+      "approved": true,
+      "at": "2026-11-28T15:48:44Z",
+      "file": "plan.json",
+      "sha256": "b53fec0b55278b3f"
+    },
+    {
+      "stage": "generate",
+      "approved": true,
+      "at": "2026-11-28T15:48:47Z",
+      "file": "requests.json",
+      "sha256": "6a2400cb32f5b654"
+    }
+  ]
+}

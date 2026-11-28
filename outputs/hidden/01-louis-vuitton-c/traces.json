@@ -1,0 +1,623 @@
+{
+  "brief": "briefs/hidden/01-louis-vuitton-c.md",
+  "output_video": "outputs/01-louis-vuitton-c-20261128-154156/final.mp4",
+  "started_at": "2026-11-28T15:41:56Z",
+  "finished_at": "2026-11-28T15:59:37Z",
+  "config": {
+    "llm": "sonnet",
+    "video": "bytedance/seedance-2.5/reference-to-video",
+    "resolution": "480p",
+    "music": "cassetteai/music-generator",
+    "num_shots": 3
+  },
+  "steps": [
+    {
+      "id": "step-1",
+      "name": "research",
+      "model": "claude-cli",
+      "prompt": "# Louis Vuitton\n\nURL: https://www.louisvuitton.com/\n\nA French fashion house founded in Paris in 1854 as a trunk maker. Its collections include luggage, handbags, clothing, shoes and accessories.\n",
+      "inputs": {
+        "model": "sonnet",
+        "tools": [
+          "WebSearch",
+          "WebFetch"
+        ],
+        "system_prompt": "You are a brand researcher preparing reference material for a short promo video. Use web search and fetch. Rely on official sources (the brand's own site, product pages, press kits). Only list image URLs you actually saw in fetched pages; never guess URLs. Prefer large product and lifestyle photography; skip icons, logos alone and UI sprites."
+      },
+      "outputs": {
+        "data": {
+          "brand": "Louis Vuitton",
+          "product": "Louis Vuitton Neverfull Tote Bag (Monogram Canvas) \u2014 used here as a representative hero product for the house's handbag line",
+          "summary": "Louis Vuitton is a French luxury house founded in Paris in 1854 by Louis Vuitton as a maker of flat-topped travel trunks; it is the flagship Maison of LVMH. Its collections today span luggage, handbags, ready-to-wear, shoes, accessories, watches and jewelry, built on heritage craftsmanship and the iconic Monogram (introduced 1896) and Damier canvases. For this promo, the Neverfull tote \u2014 one of LV's most recognizable bags, launched in 2007 \u2014 is a strong representative hero product: a spacious, laced-side canvas tote with cowhide leather trim, available in multiple sizes (BB, PM, MM, GM) and canvases/materials (Monogram, Damier \u00c9b\u00e8ne, Damier Azur, Epi leather, Monogram Empreinte). IMPORTANT CAVEAT: louisvuitton.com and all its regional subdomains (www/us/eu/en) returned persistent HTTP 403 \"Access denied\" responses to automated fetching throughout this research session \u2014 this happened on the homepage, product pages, category pages, and even editorial/magazine pages \u2014 so no product or lifestyle photography could be opened or verified directly. Per research guidelines against guessing URLs, no image file URLs are included below; a human will need to manually browse the official product pages listed, or contact LV's press office, to pull approved photography for the video.",
+          "audience": "Affluent, style-conscious adults (roughly 25\u201355) who follow luxury fashion and craftsmanship stories \u2014 existing LV clients, aspirational luxury shoppers, and globally-minded fashion/culture audiences. Handbag-specific content skews female, but the house's overall audience spans all genders.",
+          "tone": "Sophisticated, elegant, aspirational, and understated \u2014 confident rather than loud or discount-driven. Visual language favors clean, high-production studio and lifestyle photography, heritage storytelling (trunk-making, travel, savoir-faire), rich-but-muted luxurious palettes, and timeless rather than trendy styling. Avoid casual, bargain-retail, or hard-sell cues.",
+          "key_features": [
+            "Founded 1854 in Paris; began as a trunk/travel-goods maker, now a full luxury house under LVMH",
+            "Iconic Monogram canvas (since 1896) and Damier canvas as signature visual codes",
+            "Handbag heritage exemplified by the Neverfull tote: supple canvas body, natural cowhide leather trim and handles",
+            "Neverfull available in multiple sizes (BB, PM, MM, GM) and materials (Monogram, Damier \u00c9b\u00e8ne, Damier Azur, Epi leather, Monogram Empreinte)",
+            "Side laces that can be cinched for a sleek silhouette or loosened for a casual, roomy tote",
+            "Emphasis on French savoir-faire, artisanal construction, and timeless design over seasonal trends",
+            "Broader house collections include luggage, ready-to-wear, shoes, accessories, watches and jewelry"
+          ],
+          "claims_to_avoid": [
+            "Do not use discount/sale, bargain, or 'cheap' language \u2014 LV does not position on price or promotions",
+            "Do not imply guaranteed resale value or describe items as a financial 'investment'",
+            "Do not depict or claim counterfeit, 'inspired by', or unlicensed replica products",
+            "Do not alter, crop, or recolor the Monogram/LV logo outside approved brand usage",
+            "Do not claim materials that aren't accurate (e.g., calling canvas 'vegan leather' or misstating leather types)",
+            "Do not make direct comparisons to competitor luxury brands",
+            "Do not imply celebrity/influencer endorsement without confirmed rights",
+            "Do not show the product in a casual/low-quality context inconsistent with luxury positioning"
+          ],
+          "official_urls": [
+            "https://www.louisvuitton.com/",
+            "https://us.louisvuitton.com/eng-us/women/handbags/all-handbags/_/N-tfr7qdp",
+            "https://us.louisvuitton.com/eng-us/recommendations/most-popular-bags",
+            "https://us.louisvuitton.com/eng-us/stories/neverfull",
+            "https://us.louisvuitton.com/eng-us/products/neverfull-mm-monogram-nvprod5350101v/M46987",
+            "https://us.louisvuitton.com/eng-us/products/neverfull-gm-monogram-nvprod5350104v/M46978",
+            "https://us.louisvuitton.com/eng-us/products/neverfull-pm-monogram-nvprod5350107v/M46979",
+            "https://www.lvmh.com/houses/fashion-leather-goods/louis-vuitton/"
+          ],
+          "image_urls": []
+        },
+        "num_turns": 20,
+        "usage": {
+          "input_tokens": 21,
+          "cache_creation_input_tokens": 15138,
+          "cache_read_input_tokens": 99198,
+          "output_tokens": 9872,
+          "server_tool_use": {
+            "web_search_requests": 0,
+            "web_fetch_requests": 0
+          },
+          "service_tier": "standard",
+          "cache_creation": {
+            "ephemeral_1h_input_tokens": 15138,
+            "ephemeral_5m_input_tokens": 0
+          },
+          "inference_geo": "global",
+          "iterations": [
+            {
+              "input_tokens": 2,
+              "output_tokens": 1929,
+              "cache_read_input_tokens": 16169,
+              "cache_creation_input_tokens": 1124,
+              "cache_creation": {
+                "ephemeral_5m_input_tokens": 0,
+                "ephemeral_1h_input_tokens": 1124
+              },
+              "type": "message"
+            }
+          ],
+          "speed": "standard"
+        },
+        "cost_usd_notional": 0.4153064
+      },
+      "duration_ms": 144602,
+      "error": null,
+      "at": "2026-11-28T15:44:21Z"
+    },
+    {
+      "id": "step-2",
+      "name": "collect-refs",
+      "model": "local",
+      "prompt": null,
+      "inputs": {
+        "pages": [
+          "https://www.louisvuitton.com/",
+          "https://us.louisvuitton.com/eng-us/women/handbags/all-handbags/_/N-tfr7qdp",
+          "https://us.louisvuitton.com/eng-us/recommendations/most-popular-bags",
+          "https://us.louisvuitton.com/eng-us/stories/neverfull"
+        ],
+        "candidates": 0
+      },
+      "outputs": {
+        "kept": []
+      },
+      "duration_ms": 1011,
+      "error": null,
+      "at": "2026-11-28T15:44:22Z"
+    },
+    {
+      "id": "step-3",
+      "name": "dna",
+      "model": "claude-cli",
+      "prompt": "Brand facts:\n{\n  \"brand\": \"Louis Vuitton\",\n  \"product\": \"Louis Vuitton Neverfull Tote Bag (Monogram Canvas) \\u2014 used here as a representative hero product for the house's handbag line\",\n  \"summary\": \"Louis Vuitton is a French luxury house founded in Paris in 1854 by Louis Vuitton as a maker of flat-topped travel trunks; it is the flagship Maison of LVMH. Its collections today span luggage, handbags, ready-to-wear, shoes, accessories, watches and jewelry, built on heritage craftsmanship and the iconic Monogram (introduced 1896) and Damier canvases. For this promo, the Neverfull tote \\u2014 one of LV's most recognizable bags, launched in 2007 \\u2014 is a strong representative hero product: a spacious, laced-side canvas tote with cowhide leather trim, available in multiple sizes (BB, PM, MM, GM) and canvases/materials (Monogram, Damier \\u00c9b\\u00e8ne, Damier Azur, Epi leather, Monogram Empreinte). IMPORTANT CAVEAT: louisvuitton.com and all its regional subdomains (www/us/eu/en) returned persistent HTTP 403 \\\"Access denied\\\" responses to automated fetching throughout this research session \\u2014 this happened on the homepage, product pages, category pages, and even editorial/magazine pages \\u2014 so no product or lifestyle photography could be opened or verified directly. Per research guidelines against guessing URLs, no image file URLs are included below; a human will need to manually browse the official product pages listed, or contact LV's press office, to pull approved photography for the video.\",\n  \"tone\": \"Sophisticated, elegant, aspirational, and understated \\u2014 confident rather than loud or discount-driven. Visual language favors clean, high-production studio and lifestyle photography, heritage storytelling (trunk-making, travel, savoir-faire), rich-but-muted luxurious palettes, and timeless rather than trendy styling. Avoid casual, bargain-retail, or hard-sell cues.\",\n  \"key_features\": [\n    \"Founded 1854 in Paris; began as a trunk/travel-goods maker, now a full luxury house under LVMH\",\n    \"Iconic Monogram canvas (since 1896) and Damier canvas as signature visual codes\",\n    \"Handbag heritage exemplified by the Neverfull tote: supple canvas body, natural cowhide leather trim and handles\",\n    \"Neverfull available in multiple sizes (BB, PM, MM, GM) and materials (Monogram, Damier \\u00c9b\\u00e8ne, Damier Azur, Epi leather, Monogram Empreinte)\",\n    \"Side laces that can be cinched for a sleek silhouette or loosened for a casual, roomy tote\",\n    \"Emphasis on French savoir-faire, artisanal construction, and timeless design over seasonal trends\",\n    \"Broader house collections include luggage, ready-to-wear, shoes, accessories, watches and jewelry\"\n  ]\n}\n\nReference images (Read every one):\n\n\nDescribe the brand's visual DNA from what the images actually show. Mark images that are off-brand, low quality, mostly text or not this product as use_as=reject.",
+      "inputs": {
+        "model": "sonnet",
+        "tools": [
+          "Read"
+        ],
+        "system_prompt": "You are an art director analysing real brand photography. Base every claim on the images you read, not on assumptions about the brand."
+      },
+      "outputs": {
+        "data": {
+          "palette": [
+            "#000000"
+          ],
+          "lighting": "UNVERIFIED \u2014 no reference images were provided or readable in this session, so lighting characteristics cannot be described from actual photography. Do not treat any lighting claim as confirmed.",
+          "composition": "UNVERIFIED \u2014 no images available to Read. No composition patterns (hero framing, crops, negative space) can be confirmed from source material.",
+          "materials": "UNVERIFIED \u2014 per brand facts, the product is Monogram canvas with cowhide leather trim, but no photograph was available to confirm texture rendering, sheen, or color-accurate material appearance.",
+          "mood": "Cannot be assessed from imagery \u2014 only descriptive brand copy was available ('sophisticated, elegant, aspirational, understated'), which is an assumption-based brand fact, not an image-derived observation.",
+          "product_identity": [
+            "Monogram canvas body (per brand facts, not visually confirmed)",
+            "Natural cowhide leather trim/handles (per brand facts, not visually confirmed)",
+            "Laced sides, cinchable silhouette (per brand facts, not visually confirmed)",
+            "No image was available to verify hardware, stitching, logo placement, or color-accuracy"
+          ],
+          "avoid": [
+            "Do not proceed to video/creative production using fabricated visual-DNA claims",
+            "Do not guess or hallucinate palette hex values, lighting setups, or composition style for this product",
+            "Do not reuse generic 'luxury brand' visual cliches as if they were verified from LV photography"
+          ],
+          "images": []
+        },
+        "num_turns": 2,
+        "usage": {
+          "input_tokens": 2,
+          "cache_creation_input_tokens": 1312,
+          "cache_read_input_tokens": 1686,
+          "output_tokens": 1692,
+          "server_tool_use": {
+            "web_search_requests": 0,
+            "web_fetch_requests": 0
+          },
+          "service_tier": "standard",
+          "cache_creation": {
+            "ephemeral_1h_input_tokens": 1312,
+            "ephemeral_5m_input_tokens": 0
+          },
+          "inference_geo": "global",
+          "iterations": [
+            {
+              "input_tokens": 2,
+              "output_tokens": 1692,
+              "cache_read_input_tokens": 1686,
+              "cache_creation_input_tokens": 1312,
+              "cache_creation": {
+                "ephemeral_5m_input_tokens": 0,
+                "ephemeral_1h_input_tokens": 1312
+              },
+              "type": "message"
+            }
+          ],
+          "speed": "standard"
+        },
+        "cost_usd_notional": 0.0337638
+      },
+      "duration_ms": 23624,
+      "error": null,
+      "at": "2026-11-28T15:44:46Z"
+    },
+    {
+      "id": "step-4",
+      "name": "taste-read",
+      "model": "sonnet",
+      "prompt": null,
+      "inputs": {
+        "prompt": "BRIEF:\n# Louis Vuitton\n\nURL: https://www.louisvuitton.com/\n\nA French fashion house founded in Paris in 1854 as a trunk maker. Its collections include luggage, handbags, clothing, shoes and accessories.\n\n\nRESEARCH:\n{\n  \"facts\": {\n    \"brand\": \"Louis Vuitton\",\n    \"product\": \"Louis Vuitton Neverfull Tote Bag (Monogram Canvas) \u2014 used here as a representative hero product for the house's handbag line\",\n    \"summary\": \"Louis Vuitton is a French luxury house founded in Paris in 1854 by Louis Vuitton as a maker of flat-topped travel trunks; it is the flagship Maison of LVMH. Its collections today span luggage, handbags, ready-to-wear, shoes, accessories, watches and jewelry, built on heritage craftsmanship and the iconic Monogram (introduced 1896) and Damier canvases. For this promo, the Neverfull tote \u2014 one of LV's most recognizable bags, launched in 2007 \u2014 is a strong representative hero product: a spacious, laced-side canvas tote with cowhide leather trim, available in multiple sizes (BB, PM, MM, GM) and canvases/materials (Monogram, Damier \u00c9b\u00e8ne, Damier Azur, Epi leather, Monogram Empreinte). IMPORTANT CAVEAT: louisvuitton.com and all its regional subdomains (www/us/eu/en) returned persistent HTTP 403 \\\"Access denied\\\" responses to automated fetching throughout this research session \u2014 this happened on the homepage, product pages, category pages, and even editorial/magazine pages \u2014 so no product or lifestyle photography could be opened or verified directly. Per research guidelines against guessing URLs, no image file URLs are included below; a human will need to manually browse the official product pages listed, or contact LV's press office, to pull approved photography for the video.\",\n    \"audience\": \"Affluent, style-conscious adults (roughly 25\u201355) who follow luxury fashion and craftsmanship stories \u2014 existing LV clients, aspirational luxury shoppers, and globally-minded fashion/culture audiences. Handbag-specific content skews female, but the house's overall audience spans all genders.\",\n    \"tone\": \"Sophisticated, elegant, aspirational, and understated \u2014 confident rather than loud or discount-driven. Visual language favors clean, high-production studio and lifestyle photography, heritage storytelling (trunk-making, travel, savoir-faire), rich-but-muted luxurious palettes, and timeless rather than trendy styling. Avoid casual, bargain-retail, or hard-sell cues.\",\n    \"key_features\": [\n      \"Founded 1854 in Paris; began as a trunk/travel-goods maker, now a full luxury house under LVMH\",\n      \"Iconic Monogram canvas (since 1896) and Damier canvas as signature visual codes\",\n      \"Handbag heritage exemplified by the Neverfull tote: supple canvas body, natural cowhide leather trim and handles\",\n      \"Neverfull available in multiple sizes (BB, PM, MM, GM) and materials (Monogram, Damier \u00c9b\u00e8ne, Damier Azur, Epi leather, Monogram Empreinte)\",\n      \"Side laces that can be cinched for a sleek silhouette or loosened for a casual, roomy tote\",\n      \"Emphasis on French savoir-faire, artisanal construction, and timeless design over seasonal trends\",\n      \"Broader house collections include luggage, ready-to-wear, shoes, accessories, watches and jewelry\"\n    ],\n    \"claims_to_avoid\": [\n      \"Do not use discount/sale, bargain, or 'cheap' language \u2014 LV does not position on price or promotions\",\n      \"Do not imply guaranteed resale value or describe items as a financial 'investment'\",\n      \"Do not depict or claim counterfeit, 'inspired by', or unlicensed replica products\",\n      \"Do not alter, crop, or recolor the Monogram/LV logo outside approved brand usage\",\n      \"Do not claim materials that aren't accurate (e.g., calling canvas 'vegan leather' or misstating leather types)\",\n      \"Do not make direct comparisons to competitor luxury brands\",\n      \"Do not imply celebrity/influencer endorsement without confirmed rights\",\n      \"Do not show the product in a casual/low-quality context inconsistent with luxury positioning\"\n    ]\n  },\n  \"visual_dna\": {\n    \"palette\": [\n      \"#000000\"\n    ],\n    \"lighting\": \"UNVERIFIED \u2014 no reference images were provided or readable in this session, so lighting characteristics cannot be described from actual photography. Do not treat any lighting claim as confirmed.\",\n    \"composition\": \"UNVERIFIED \u2014 no images available to Read. No composition patterns (hero framing, crops, negative space) can be confirmed from source material.\",\n    \"materials\": \"UNVERIFIED \u2014 per brand facts, the product is Monogram canvas with cowhide leather trim, but no photograph was available to confirm texture rendering, sheen, or color-accurate material appearance.\",\n    \"mood\": \"Cannot be assessed from imagery \u2014 only descriptive brand copy was available ('sophisticated, elegant, aspirational, understated'), which is an assumption-based brand fact, not an image-derived observation.\",\n    \"product_identity\": [\n      \"Monogram canvas body (per brand facts, not visually confirmed)\",\n      \"Natural cowhide leather trim/handles (per brand facts, not visually confirmed)\",\n      \"Laced sides, cinchable silhouette (per brand facts, not visually confirmed)\",\n      \"No image was available to verify hardware, stitching, logo placement, or color-accuracy\"\n    ],\n    \"avoid\": [\n      \"Do not proceed to video/creative production using fabricated visual-DNA claims\",\n      \"Do not guess or hallucinate palette hex values, lighting setups, or composition style for this product\",\n      \"Do not reuse generic 'luxury brand' visual cliches as if they were verified from LV photography\"\n    ]\n  }\n}\n\nASSETS: none"
+      },
+      "outputs": {
+        "brand": "Louis Vuitton",
+        "product_type": "FASHION",
+        "tones": [
+          "PREMIUM",
+          "CALM"
+        ],
+        "product_truth": "Heritage French craftsmanship turns a travel trunk-maker's canvas and leather into the most recognised luxury goods in the world.",
+        "audience": "Affluent, style-conscious adults roughly 25-55 who follow luxury fashion and craftsmanship, spanning existing LV clients and aspirational global shoppers, with handbag content skewing female.",
+        "brand_codes": [
+          "Monogram canvas (since 1896)",
+          "Damier canvas",
+          "LV initials motif",
+          "Natural cowhide leather trim",
+          "Trunk-making heritage imagery"
+        ],
+        "brand_line": "",
+        "colours": [
+          "#000000"
+        ],
+        "type_feel": "classic, understated serif/wordmark elegance (not visually confirmed)",
+        "category_defaults": [
+          "Clean studio product shots on white/neutral backgrounds",
+          "Heritage/travel storytelling",
+          "Muted, rich luxury palettes",
+          "Runway and editorial lifestyle imagery",
+          "Monogram-centric branding across competitors like Gucci, Chanel, Herm\u00e8s"
+        ],
+        "avoid": [
+          "Discount, sale, or bargain language",
+          "Framing as financial 'investment' or guaranteed resale value",
+          "Any counterfeit, 'inspired by', or replica implication",
+          "Altering, cropping, or recoloring the Monogram/LV logo",
+          "Misstating materials (e.g., calling canvas 'vegan leather')",
+          "Direct competitor comparisons",
+          "Unconfirmed celebrity/influencer endorsement",
+          "Casual or low-quality context inconsistent with luxury positioning",
+          "Generic 'luxury brand' visual clich\u00e9s not actually verified from LV photography"
+        ],
+        "assets": [],
+        "uncertain": [
+          "Tones (PREMIUM, CALM) are inferred from brand copy only; no imagery was verified to confirm visual mood",
+          "Palette limited to #000000 as the only verifiable value; true brand palette (e.g., LV brown/tan monogram tones, gold hardware) could not be confirmed from research",
+          "Type_feel is a guess based on general LV reputation, not confirmed by any typography sample",
+          "Product truth and category_defaults are based on general brand facts/summary, not on verified photography",
+          "No assets were provided or accessible (louisvuitton.com returned 403 errors), so no product/lifestyle images could be verified"
+        ]
+      },
+      "duration_ms": 15751,
+      "error": null,
+      "at": "2026-11-28T15:47:04Z"
+    },
+    {
+      "id": "step-5",
+      "name": "taste-ideate",
+      "model": "sonnet",
+      "prompt": null,
+      "inputs": {
+        "prompt": "BRAND PROFILE:\n{\n  \"brand\": \"Louis Vuitton\",\n  \"product_type\": \"FASHION\",\n  \"tones\": [\n    \"PREMIUM\",\n    \"CALM\"\n  ],\n  \"product_truth\": \"Heritage French craftsmanship turns a travel trunk-maker's canvas and leather into the most recognised luxury goods in the world.\",\n  \"audience\": \"Affluent, style-conscious adults roughly 25-55 who follow luxury fashion and craftsmanship, spanning existing LV clients and aspirational global shoppers, with handbag content skewing female.\",\n  \"brand_codes\": [\n    \"Monogram canvas (since 1896)\",\n    \"Damier canvas\",\n    \"LV initials motif\",\n    \"Natural cowhide leather trim\",\n    \"Trunk-making heritage imagery\"\n  ],\n  \"brand_line\": \"\",\n  \"colours\": [\n    \"#000000\"\n  ],\n  \"type_feel\": \"classic, understated serif/wordmark elegance (not visually confirmed)\",\n  \"category_defaults\": [\n    \"Clean studio product shots on white/neutral backgrounds\",\n    \"Heritage/travel storytelling\",\n    \"Muted, rich luxury palettes\",\n    \"Runway and editorial lifestyle imagery\",\n    \"Monogram-centric branding across competitors like Gucci, Chanel, Herm\u00e8s\"\n  ],\n  \"avoid\": [\n    \"Discount, sale, or bargain language\",\n    \"Framing as financial 'investment' or guaranteed resale value\",\n    \"Any counterfeit, 'inspired by', or replica implication\",\n    \"Altering, cropping, or recoloring the Monogram/LV logo\",\n    \"Misstating materials (e.g., calling canvas 'vegan leather')\",\n    \"Direct competitor comparisons\",\n    \"Unconfirmed celebrity/influencer endorsement\",\n    \"Casual or low-quality context inconsistent with luxury positioning\",\n    \"Generic 'luxury brand' visual clich\u00e9s not actually verified from LV photography\"\n  ],\n  \"assets\": [],\n  \"uncertain\": [\n    \"Tones (PREMIUM, CALM) are inferred from brand copy only; no imagery was verified to confirm visual mood\",\n    \"Palette limited to #000000 as the only verifiable value; true brand palette (e.g., LV brown/tan monogram tones, gold hardware) could not be confirmed from research\",\n    \"Type_feel is a guess based on general LV reputation, not confirmed by any typography sample\",\n    \"Product truth and category_defaults are based on general brand facts/summary, not on verified photography\",\n    \"No assets were provided or accessible (louisvuitton.com returned 403 errors), so no product/lifestyle images could be verified\"\n  ]\n}\n\nASSIGNED AXES (one concept per row, ids C1..Cn in this order):\n[\n  {\n    \"concept_type\": \"Visual metaphor\",\n    \"visual_style\": \"Macro tactile\",\n    \"tension_axis\": \"Density: empty against packed\"\n  },\n  {\n    \"concept_type\": \"Sensory ritual\",\n    \"visual_style\": \"16mm film\",\n    \"tension_axis\": \"Era: ancient against current\"\n  },\n  {\n    \"concept_type\": \"Origin / craft\",\n    \"visual_style\": \"Fashion editorial\",\n    \"tension_axis\": \"Temperature: cold against saturated or bodily\"\n  },\n  {\n    \"concept_type\": \"Product hero\",\n    \"visual_style\": \"Macro tactile\",\n    \"tension_axis\": \"Material: hard against soft, matte against reflective\"\n  },\n  {\n    \"concept_type\": \"Product hero\",\n    \"visual_style\": \"Fashion editorial\",\n    \"tension_axis\": \"Register: high culture against pop, severe against playful\"\n  }\n]"
+      },
+      "outputs": {
+        "concepts": [
+          {
+            "id": "C1",
+            "title": "One Stamp, Many",
+            "one_line_idea": "A single blank panel of canvas is struck, over and over in hard cuts, until the empty weave is completely filled with the monogram \u2014 then the film pulls back to one stamp alone, revealing the whole field was built from it.",
+            "how_it_proves_the_truth": "Shows, without a word, that the world's most recognised pattern is nothing but a trunk-maker's single mark repeated by hand until it becomes a surface.",
+            "brand_codes_used": [
+              "Monogram canvas (since 1896)",
+              "Trunk-making heritage imagery",
+              "LV initials motif"
+            ],
+            "tension": "Opens on raw, empty canvas; each hard cut adds one stamp until the frame is fully packed monogram; the last shot returns to a single isolated stamp, holding empty-against-packed to the final frame.",
+            "provocation": "The stamping press sound is mechanical and loud \u2014 closer to a workshop than a boutique \u2014 too blunt for how 'luxury' is expected to sound.",
+            "second_read": "The final isolated stamp is framed identically to the first one: what looked like an ending is the same shape the film began with, now understood as the unit of everything in between.",
+            "assets_needed": [
+              "LV_monogram_canvas_macro",
+              "LV_brass_stamp_die",
+              "LV_logo_endcard"
+            ],
+            "risks": [
+              "The repeated stamping could read as a loop/gimmick if the cuts aren't tightly timed",
+              "Accumulation needs exact pacing or it feels like a montage rather than a built reveal"
+            ],
+            "axes": {
+              "concept_type": "Visual metaphor",
+              "visual_style": "Macro tactile",
+              "tension_axis": "Density: empty against packed"
+            }
+          },
+          {
+            "id": "C2",
+            "title": "The Mallet Count",
+            "one_line_idea": "Grainy 16mm follows an anonymous hand striking a brass die into leather with an old wooden mallet, held almost too long on the ritual, before one hard cut lands the finished trim on a current, sharply lit handbag.",
+            "how_it_proves_the_truth": "The same hand tool and the same strike, unchanged for over a century, is what still produces today's recognised good \u2014 proven by cutting straight from the old tool to the new object.",
+            "brand_codes_used": [
+              "Trunk-making heritage imagery",
+              "Natural cowhide leather trim",
+              "LV initials motif"
+            ],
+            "tension": "16mm grain, warm tungsten light and an old wooden workbench root the first two-thirds in the past; the hard cut to the clean, cold, contemporary bag shot snaps the film into the present and holds there to the end.",
+            "provocation": "The mallet-strike shot is held for several seconds longer than comfortable \u2014 a near-monastic stillness broken only by the repeated impact sound.",
+            "second_read": "The rhythm of the mallet strikes, on replay, is the same rhythm as the single click of the end card's logo appearing \u2014 the ritual never stopped, it just changed material.",
+            "assets_needed": [
+              "LV_brass_stamp_die",
+              "LV_cowhide_leather_trim",
+              "LV_workshop_mallet_reference",
+              "LV_logo_endcard"
+            ],
+            "risks": [
+              "If the 16mm grain is overdone it can read as pastiche nostalgia rather than considered contrast",
+              "The era cut must be instant and exact or the tension collapses into a generic 'then and now' montage"
+            ],
+            "axes": {
+              "concept_type": "Sensory ritual",
+              "visual_style": "16mm film",
+              "tension_axis": "Era: ancient against current"
+            }
+          },
+          {
+            "id": "C3",
+            "title": "Two Temperatures",
+            "one_line_idea": "An anonymous hand rests first against a cold brass trunk corner until the skin reacts, then against warm natural cowhide \u2014 the film's only subject is the body registering the two materials that make the goods.",
+            "how_it_proves_the_truth": "By literally measuring temperature on skin, the film shows the two raw materials \u2014 hardware and hide \u2014 that a trunk-maker's workshop still combines into its most recognised objects.",
+            "brand_codes_used": [
+              "Natural cowhide leather trim",
+              "Trunk-making heritage imagery"
+            ],
+            "tension": "Cold, hard, reflective brass against warm, soft, bodily leather is held shot for shot, resolved only in a final frame where both touch the same hand at once.",
+            "provocation": "The camera stays on goosebumps rising on skin against cold metal long enough to feel uncomfortable \u2014 bodily realism inside an editorial luxury frame.",
+            "second_read": "The brass trunk corner, reframed in the closing shot, is the same quatrefoil shape as the monogram motif \u2014 hardware and emblem are the same geometry.",
+            "assets_needed": [
+              "LV_trunk_brass_corner",
+              "LV_cowhide_leather_trim",
+              "LV_monogram_canvas_macro"
+            ],
+            "risks": [
+              "Skin-on-metal realism could tip into discomfort rather than elegance if lit wrong",
+              "Needs a model direction with zero charm or performance, which is a fine line to hold on camera"
+            ],
+            "axes": {
+              "concept_type": "Origin / craft",
+              "visual_style": "Fashion editorial",
+              "tension_axis": "Temperature: cold against saturated or bodily"
+            }
+          },
+          {
+            "id": "C4",
+            "title": "Lock and Weave",
+            "one_line_idea": "A locked camera holds on a single polished brass lock resting on matte monogram canvas; the only movement in the entire film is the key turning and the lock releasing.",
+            "how_it_proves_the_truth": "The hard, reflective trunk-lock mechanism and the soft, matte woven canvas are shown fused in one static frame \u2014 proof that heritage hardware and heritage textile are still built as one object.",
+            "brand_codes_used": [
+              "LV initials motif",
+              "Monogram canvas (since 1896)",
+              "Trunk-making heritage imagery"
+            ],
+            "tension": "Hard/reflective brass against soft/matte canvas is held in total stillness for most of the film, broken only by the single mechanical action of the key turning, which is the only event allowed.",
+            "provocation": "The lock's click is mixed far louder and sharper than expected \u2014 closer to a vault sealing than a handbag closing.",
+            "second_read": "A maker's year is engraved on the lock face, legible only if you look closely at the still frame \u2014 missed on first viewing, found on the second.",
+            "assets_needed": [
+              "LV_brass_lock_hardware",
+              "LV_monogram_canvas_macro",
+              "LV_engraved_date_detail"
+            ],
+            "risks": [
+              "Near-total stillness risks feeling static rather than tense if the single sound cue isn't perfectly placed",
+              "If the lock reads as generic hardware rather than recognisably LV, the substitution test fails"
+            ],
+            "axes": {
+              "concept_type": "Product hero",
+              "visual_style": "Macro tactile",
+              "tension_axis": "Material: hard against soft, matte against reflective"
+            }
+          },
+          {
+            "id": "C5",
+            "title": "Behind the Rope",
+            "one_line_idea": "A single bag sits on a plinth under museum track-lighting behind a velvet rope, treated with total art-world severity, until a visitor's phone flash fires and catches in the hardware.",
+            "how_it_proves_the_truth": "Presenting ordinary trunk-maker's goods with the gravity of a museum artefact shows, visually, that they have become exactly that \u2014 the most recognised objects in the world.",
+            "brand_codes_used": [
+              "Damier canvas",
+              "Monogram canvas (since 1896)",
+              "Trunk-making heritage imagery"
+            ],
+            "tension": "The museum register is severe and silent, held in long, locked, frontal shots; the one pop intrusion \u2014 a visitor's phone flash \u2014 breaks it for a single frame before the film returns to silence.",
+            "provocation": "The phone's camera-click and flash land in an otherwise reverent, hushed room \u2014 a deliberately mundane, pop sound inside high-culture framing.",
+            "second_read": "The velvet-rope stanchions, framed straight-on in the opening shot, are cast in the same corner-hardware shape as a trunk \u2014 missed at first, legible once you know to look.",
+            "assets_needed": [
+              "LV_damier_canvas_swatch",
+              "LV_monogram_bag_hero",
+              "LV_trunk_corner_hardware",
+              "LV_museum_plinth_reference"
+            ],
+            "risks": [
+              "If the museum setting tips into pastiche or comedy, it reads as a gimmick rather than an earned register shift",
+              "The flash intrusion must be a single, controlled beat \u2014 more than one breaks the 'one provocation' rule"
+            ],
+            "axes": {
+              "concept_type": "Product hero",
+              "visual_style": "Fashion editorial",
+              "tension_axis": "Register: high culture against pop, severe against playful"
+            }
+          }
+        ]
+      },
+      "duration_ms": 71382,
+      "error": null,
+      "at": "2026-11-28T15:47:04Z"
+    },
+    {
+      "id": "step-6",
+      "name": "taste-judge",
+      "model": "sonnet",
+      "prompt": null,
+      "inputs": {
+        "prompt": "BRAND PROFILE:\n{\n  \"brand\": \"Louis Vuitton\",\n  \"product_type\": \"FASHION\",\n  \"tones\": [\n    \"PREMIUM\",\n    \"CALM\"\n  ],\n  \"product_truth\": \"Heritage French craftsmanship turns a travel trunk-maker's canvas and leather into the most recognised luxury goods in the world.\",\n  \"audience\": \"Affluent, style-conscious adults roughly 25-55 who follow luxury fashion and craftsmanship, spanning existing LV clients and aspirational global shoppers, with handbag content skewing female.\",\n  \"brand_codes\": [\n    \"Monogram canvas (since 1896)\",\n    \"Damier canvas\",\n    \"LV initials motif\",\n    \"Natural cowhide leather trim\",\n    \"Trunk-making heritage imagery\"\n  ],\n  \"brand_line\": \"\",\n  \"colours\": [\n    \"#000000\"\n  ],\n  \"type_feel\": \"classic, understated serif/wordmark elegance (not visually confirmed)\",\n  \"category_defaults\": [\n    \"Clean studio product shots on white/neutral backgrounds\",\n    \"Heritage/travel storytelling\",\n    \"Muted, rich luxury palettes\",\n    \"Runway and editorial lifestyle imagery\",\n    \"Monogram-centric branding across competitors like Gucci, Chanel, Herm\u00e8s\"\n  ],\n  \"avoid\": [\n    \"Discount, sale, or bargain language\",\n    \"Framing as financial 'investment' or guaranteed resale value\",\n    \"Any counterfeit, 'inspired by', or replica implication\",\n    \"Altering, cropping, or recoloring the Monogram/LV logo\",\n    \"Misstating materials (e.g., calling canvas 'vegan leather')\",\n    \"Direct competitor comparisons\",\n    \"Unconfirmed celebrity/influencer endorsement\",\n    \"Casual or low-quality context inconsistent with luxury positioning\",\n    \"Generic 'luxury brand' visual clich\u00e9s not actually verified from LV photography\"\n  ],\n  \"assets\": [],\n  \"uncertain\": [\n    \"Tones (PREMIUM, CALM) are inferred from brand copy only; no imagery was verified to confirm visual mood\",\n    \"Palette limited to #000000 as the only verifiable value; true brand palette (e.g., LV brown/tan monogram tones, gold hardware) could not be confirmed from research\",\n    \"Type_feel is a guess based on general LV reputation, not confirmed by any typography sample\",\n    \"Product truth and category_defaults are based on general brand facts/summary, not on verified photography\",\n    \"No assets were provided or accessible (louisvuitton.com returned 403 errors), so no product/lifestyle images could be verified\"\n  ]\n}\n\nCONCEPTS:\n[\n  {\n    \"id\": \"C3\",\n    \"title\": \"Two Temperatures\",\n    \"one_line_idea\": \"An anonymous hand rests first against a cold brass trunk corner until the skin reacts, then against warm natural cowhide \u2014 the film's only subject is the body registering the two materials that make the goods.\",\n    \"how_it_proves_the_truth\": \"By literally measuring temperature on skin, the film shows the two raw materials \u2014 hardware and hide \u2014 that a trunk-maker's workshop still combines into its most recognised objects.\",\n    \"brand_codes_used\": [\n      \"Natural cowhide leather trim\",\n      \"Trunk-making heritage imagery\"\n    ],\n    \"tension\": \"Cold, hard, reflective brass against warm, soft, bodily leather is held shot for shot, resolved only in a final frame where both touch the same hand at once.\",\n    \"provocation\": \"The camera stays on goosebumps rising on skin against cold metal long enough to feel uncomfortable \u2014 bodily realism inside an editorial luxury frame.\",\n    \"second_read\": \"The brass trunk corner, reframed in the closing shot, is the same quatrefoil shape as the monogram motif \u2014 hardware and emblem are the same geometry.\",\n    \"assets_needed\": [\n      \"LV_trunk_brass_corner\",\n      \"LV_cowhide_leather_trim\",\n      \"LV_monogram_canvas_macro\"\n    ],\n    \"risks\": [\n      \"Skin-on-metal realism could tip into discomfort rather than elegance if lit wrong\",\n      \"Needs a model direction with zero charm or performance, which is a fine line to hold on camera\"\n    ]\n  },\n  {\n    \"id\": \"C4\",\n    \"title\": \"Lock and Weave\",\n    \"one_line_idea\": \"A locked camera holds on a single polished brass lock resting on matte monogram canvas; the only movement in the entire film is the key turning and the lock releasing.\",\n    \"how_it_proves_the_truth\": \"The hard, reflective trunk-lock mechanism and the soft, matte woven canvas are shown fused in one static frame \u2014 proof that heritage hardware and heritage textile are still built as one object.\",\n    \"brand_codes_used\": [\n      \"LV initials motif\",\n      \"Monogram canvas (since 1896)\",\n      \"Trunk-making heritage imagery\"\n    ],\n    \"tension\": \"Hard/reflective brass against soft/matte canvas is held in total stillness for most of the film, broken only by the single mechanical action of the key turning, which is the only event allowed.\",\n    \"provocation\": \"The lock's click is mixed far louder and sharper than expected \u2014 closer to a vault sealing than a handbag closing.\",\n    \"second_read\": \"A maker's year is engraved on the lock face, legible only if you look closely at the still frame \u2014 missed on first viewing, found on the second.\",\n    \"assets_needed\": [\n      \"LV_brass_lock_hardware\",\n      \"LV_monogram_canvas_macro\",\n      \"LV_engraved_date_detail\"\n    ],\n    \"risks\": [\n      \"Near-total stillness risks feeling static rather than tense if the single sound cue isn't perfectly placed\",\n      \"If the lock reads as generic hardware rather than recognisably LV, the substitution test fails\"\n    ]\n  },\n  {\n    \"id\": \"C1\",\n    \"title\": \"One Stamp, Many\",\n    \"one_line_idea\": \"A single blank panel of canvas is struck, over and over in hard cuts, until the empty weave is completely filled with the monogram \u2014 then the film pulls back to one stamp alone, revealing the whole field was built from it.\",\n    \"how_it_proves_the_truth\": \"Shows, without a word, that the world's most recognised pattern is nothing but a trunk-maker's single mark repeated by hand until it becomes a surface.\",\n    \"brand_codes_used\": [\n      \"Monogram canvas (since 1896)\",\n      \"Trunk-making heritage imagery\",\n      \"LV initials motif\"\n    ],\n    \"tension\": \"Opens on raw, empty canvas; each hard cut adds one stamp until the frame is fully packed monogram; the last shot returns to a single isolated stamp, holding empty-against-packed to the final frame.\",\n    \"provocation\": \"The stamping press sound is mechanical and loud \u2014 closer to a workshop than a boutique \u2014 too blunt for how 'luxury' is expected to sound.\",\n    \"second_read\": \"The final isolated stamp is framed identically to the first one: what looked like an ending is the same shape the film began with, now understood as the unit of everything in between.\",\n    \"assets_needed\": [\n      \"LV_monogram_canvas_macro\",\n      \"LV_brass_stamp_die\",\n      \"LV_logo_endcard\"\n    ],\n    \"risks\": [\n      \"The repeated stamping could read as a loop/gimmick if the cuts aren't tightly timed\",\n      \"Accumulation needs exact pacing or it feels like a montage rather than a built reveal\"\n    ]\n  },\n  {\n    \"id\": \"C2\",\n    \"title\": \"The Mallet Count\",\n    \"one_line_idea\": \"Grainy 16mm follows an anonymous hand striking a brass die into leather with an old wooden mallet, held almost too long on the ritual, before one hard cut lands the finished trim on a current, sharply lit handbag.\",\n    \"how_it_proves_the_truth\": \"The same hand tool and the same strike, unchanged for over a century, is what still produces today's recognised good \u2014 proven by cutting straight from the old tool to the new object.\",\n    \"brand_codes_used\": [\n      \"Trunk-making heritage imagery\",\n      \"Natural cowhide leather trim\",\n      \"LV initials motif\"\n    ],\n    \"tension\": \"16mm grain, warm tungsten light and an old wooden workbench root the first two-thirds in the past; the hard cut to the clean, cold, contemporary bag shot snaps the film into the present and holds there to the end.\",\n    \"provocation\": \"The mallet-strike shot is held for several seconds longer than comfortable \u2014 a near-monastic stillness broken only by the repeated impact sound.\",\n    \"second_read\": \"The rhythm of the mallet strikes, on replay, is the same rhythm as the single click of the end card's logo appearing \u2014 the ritual never stopped, it just changed material.\",\n    \"assets_needed\": [\n      \"LV_brass_stamp_die\",\n      \"LV_cowhide_leather_trim\",\n      \"LV_workshop_mallet_reference\",\n      \"LV_logo_endcard\"\n    ],\n    \"risks\": [\n      \"If the 16mm grain is overdone it can read as pastiche nostalgia rather than considered contrast\",\n      \"The era cut must be instant and exact or the tension collapses into a generic 'then and now' montage\"\n    ]\n  },\n  {\n    \"id\": \"C5\",\n    \"title\": \"Behind the Rope\",\n    \"one_line_idea\": \"A single bag sits on a plinth under museum track-lighting behind a velvet rope, treated with total art-world severity, until a visitor's phone flash fires and catches in the hardware.\",\n    \"how_it_proves_the_truth\": \"Presenting ordinary trunk-maker's goods with the gravity of a museum artefact shows, visually, that they have become exactly that \u2014 the most recognised objects in the world.\",\n    \"brand_codes_used\": [\n      \"Damier canvas\",\n      \"Monogram canvas (since 1896)\",\n      \"Trunk-making heritage imagery\"\n    ],\n    \"tension\": \"The museum register is severe and silent, held in long, locked, frontal shots; the one pop intrusion \u2014 a visitor's phone flash \u2014 breaks it for a single frame before the film returns to silence.\",\n    \"provocation\": \"The phone's camera-click and flash land in an otherwise reverent, hushed room \u2014 a deliberately mundane, pop sound inside high-culture framing.\",\n    \"second_read\": \"The velvet-rope stanchions, framed straight-on in the opening shot, are cast in the same corner-hardware shape as a trunk \u2014 missed at first, legible once you know to look.\",\n    \"assets_needed\": [\n      \"LV_damier_canvas_swatch\",\n      \"LV_monogram_bag_hero\",\n      \"LV_trunk_corner_hardware\",\n      \"LV_museum_plinth_reference\"\n    ],\n    \"risks\": [\n      \"If the museum setting tips into pastiche or comedy, it reads as a gimmick rather than an earned register shift\",\n      \"The flash intrusion must be a single, controlled beat \u2014 more than one breaks the 'one provocation' rule\"\n    ]\n  }\n]"
+      },
+      "outputs": {
+        "judgments": [
+          {
+            "id": "C1",
+            "structural": "revisable",
+            "nearest_template": "legible system / construction build-up (stamp accumulation), not a standard orbit or montage formula",
+            "substitution_test": "pass",
+            "professional": "conditional",
+            "resonance": "high",
+            "score": "4T",
+            "decisive_reason": "The accumulating-stamp system literalizes 'the pattern is one mark repeated' with a clean second-read loop, but maintaining exact monogram geometry across many hard cuts is a real logo-fidelity risk for a video model.",
+            "counterweight": "If the stamping/press is read as mechanical and loud, it could undercut the brand's premium-calm register rather than reinforce heritage.",
+            "fix": "Pre-lock the monogram grid/alignment as a fixed asset so every stamp cut composites onto the same canvas geometry, removing drift risk."
+          },
+          {
+            "id": "C4",
+            "structural": "pass",
+            "nearest_template": "the decisive single-device concept (locked frame, one mechanical event) \u2014 not a stock formula",
+            "substitution_test": "pass",
+            "professional": "ship",
+            "resonance": "exceptional",
+            "score": "5",
+            "decisive_reason": "A static frame with one governed action (the key turn) fuses hardware and canvas into a single object-truth, and the engraved-date second read rewards close attention without adding visual risk.",
+            "counterweight": "If the lock silhouette isn't instantly legible as LV hardware, the whole film reduces to generic 'nice lock' footage and the substitution test would flip to fail.",
+            "fix": "None needed structurally; confirm the lock asset is unmistakably an LV trunk-lock profile before production."
+          },
+          {
+            "id": "C3",
+            "structural": "revisable",
+            "nearest_template": "sensory material-contrast macro (not a named stock formula, but close to 'texture as disclosure')",
+            "substitution_test": "pass",
+            "professional": "conditional",
+            "resonance": "high",
+            "score": "4T",
+            "decisive_reason": "Measuring two raw materials through a body's physical reaction is a genuinely specific proof of construction, but goosebumps-on-skin is a subtle physiological detail that AI video models frequently fail to render convincingly without morphing or plastic skin.",
+            "counterweight": "If executed cleanly, the quatrefoil/monogram geometry payoff gives real specificity that resists becoming generic luxury-ASMR.",
+            "fix": "Replace the goosebumps beat with a coarser, more renderable skin reaction (e.g., visible shiver, hand withdrawal) to lower structural risk while keeping the temperature contrast."
+          },
+          {
+            "id": "C2",
+            "structural": "revisable",
+            "nearest_template": "performed authenticity / then-and-now heritage cut",
+            "substitution_test": "fail",
+            "professional": "conditional",
+            "resonance": "medium",
+            "score": "3",
+            "decisive_reason": "16mm grain plus an old-tool-to-new-object hard cut is the category's default heritage device, and the concept itself names the risk of collapsing into generic 'then and now' montage.",
+            "counterweight": "The mallet-rhythm/logo-click second read is a genuinely specific detail that, if felt, elevates the cut above pure nostalgia costume.",
+            "fix": "Drop the grain/tungsten authenticity markers and let the single hard cut and the rhythm-match carry the heritage claim on their own."
+          },
+          {
+            "id": "C5",
+            "structural": "pass",
+            "nearest_template": "luxury by prestige cues alone (museum staging, track lighting, velvet rope)",
+            "substitution_test": "fail",
+            "professional": "conditional",
+            "resonance": "medium",
+            "score": "3",
+            "decisive_reason": "Staging a bag as a museum artefact to assert 'most recognised object' is a prestige-cue metaphor that any luxury monogram brand could use unchanged, so it argues status rather than showing LV-specific construction.",
+            "counterweight": "The rope-stanchion-as-trunk-corner second read is a precise, LV-specific visual rhyme that partially resists the genericness of the museum conceit.",
+            "fix": "Replace the generic museum set with an LV-specific site (e.g., an actual trunk archive or atelier vitrine) so the prestige framing is materially tied to the brand rather than borrowed from art-world convention."
+          }
+        ]
+      },
+      "duration_ms": 51163,
+      "error": null,
+      "at": "2026-11-28T15:47:04Z"
+    },
+    {
+      "id": "step-7",
+      "name": "taste-write",
+      "model": "sonnet",
+      "prompt": null,
+      "inputs": {
+        "prompt": "BRAND PROFILE:\n{\n  \"brand\": \"Louis Vuitton\",\n  \"product_type\": \"FASHION\",\n  \"tones\": [\n    \"PREMIUM\",\n    \"CALM\"\n  ],\n  \"product_truth\": \"Heritage French craftsmanship turns a travel trunk-maker's canvas and leather into the most recognised luxury goods in the world.\",\n  \"audience\": \"Affluent, style-conscious adults roughly 25-55 who follow luxury fashion and craftsmanship, spanning existing LV clients and aspirational global shoppers, with handbag content skewing female.\",\n  \"brand_codes\": [\n    \"Monogram canvas (since 1896)\",\n    \"Damier canvas\",\n    \"LV initials motif\",\n    \"Natural cowhide leather trim\",\n    \"Trunk-making heritage imagery\"\n  ],\n  \"brand_line\": \"\",\n  \"colours\": [\n    \"#000000\"\n  ],\n  \"type_feel\": \"classic, understated serif/wordmark elegance (not visually confirmed)\",\n  \"category_defaults\": [\n    \"Clean studio product shots on white/neutral backgrounds\",\n    \"Heritage/travel storytelling\",\n    \"Muted, rich luxury palettes\",\n    \"Runway and editorial lifestyle imagery\",\n    \"Monogram-centric branding across competitors like Gucci, Chanel, Herm\u00e8s\"\n  ],\n  \"avoid\": [\n    \"Discount, sale, or bargain language\",\n    \"Framing as financial 'investment' or guaranteed resale value\",\n    \"Any counterfeit, 'inspired by', or replica implication\",\n    \"Altering, cropping, or recoloring the Monogram/LV logo\",\n    \"Misstating materials (e.g., calling canvas 'vegan leather')\",\n    \"Direct competitor comparisons\",\n    \"Unconfirmed celebrity/influencer endorsement\",\n    \"Casual or low-quality context inconsistent with luxury positioning\",\n    \"Generic 'luxury brand' visual clich\u00e9s not actually verified from LV photography\"\n  ],\n  \"assets\": [],\n  \"uncertain\": [\n    \"Tones (PREMIUM, CALM) are inferred from brand copy only; no imagery was verified to confirm visual mood\",\n    \"Palette limited to #000000 as the only verifiable value; true brand palette (e.g., LV brown/tan monogram tones, gold hardware) could not be confirmed from research\",\n    \"Type_feel is a guess based on general LV reputation, not confirmed by any typography sample\",\n    \"Product truth and category_defaults are based on general brand facts/summary, not on verified photography\",\n    \"No assets were provided or accessible (louisvuitton.com returned 403 errors), so no product/lifestyle images could be verified\"\n  ]\n}\n\nCHOSEN CONCEPT:\n{\n  \"id\": \"C4\",\n  \"title\": \"Lock and Weave\",\n  \"one_line_idea\": \"A locked camera holds on a single polished brass lock resting on matte monogram canvas; the only movement in the entire film is the key turning and the lock releasing.\",\n  \"how_it_proves_the_truth\": \"The hard, reflective trunk-lock mechanism and the soft, matte woven canvas are shown fused in one static frame \u2014 proof that heritage hardware and heritage textile are still built as one object.\",\n  \"brand_codes_used\": [\n    \"LV initials motif\",\n    \"Monogram canvas (since 1896)\",\n    \"Trunk-making heritage imagery\"\n  ],\n  \"tension\": \"Hard/reflective brass against soft/matte canvas is held in total stillness for most of the film, broken only by the single mechanical action of the key turning, which is the only event allowed.\",\n  \"provocation\": \"The lock's click is mixed far louder and sharper than expected \u2014 closer to a vault sealing than a handbag closing.\",\n  \"second_read\": \"A maker's year is engraved on the lock face, legible only if you look closely at the still frame \u2014 missed on first viewing, found on the second.\",\n  \"assets_needed\": [\n    \"LV_brass_lock_hardware\",\n    \"LV_monogram_canvas_macro\",\n    \"LV_engraved_date_detail\"\n  ],\n  \"risks\": [\n    \"Near-total stillness risks feeling static rather than tense if the single sound cue isn't perfectly placed\",\n    \"If the lock reads as generic hardware rather than recognisably LV, the substitution test fails\"\n  ],\n  \"axes\": {\n    \"concept_type\": \"Product hero\",\n    \"visual_style\": \"Macro tactile\",\n    \"tension_axis\": \"Material: hard against soft, matte against reflective\"\n  },\n  \"hook\": \"A locked camera holds on a single polished brass lock resting on matte monogram canvas; the only movement in the entire film is the key turning and the lock releasing.\",\n  \"story\": \"The hard, reflective trunk-lock mechanism and the soft, matte woven canvas are shown fused in one static frame \u2014 proof that heritage hardware and heritage textile are still built as one object.\",\n  \"ending\": \"The lock's click is mixed far louder and sharper than expected \u2014 closer to a vault sealing than a handbag closing.\"\n}\n\nJUDGE:\n{\n  \"id\": \"C4\",\n  \"structural\": \"pass\",\n  \"nearest_template\": \"the decisive single-device concept (locked frame, one mechanical event) \u2014 not a stock formula\",\n  \"substitution_test\": \"pass\",\n  \"professional\": \"ship\",\n  \"resonance\": \"exceptional\",\n  \"score\": \"5\",\n  \"decisive_reason\": \"A static frame with one governed action (the key turn) fuses hardware and canvas into a single object-truth, and the engraved-date second read rewards close attention without adding visual risk.\",\n  \"counterweight\": \"If the lock silhouette isn't instantly legible as LV hardware, the whole film reduces to generic 'nice lock' footage and the substitution test would flip to fail.\",\n  \"fix\": \"None needed structurally; confirm the lock asset is unmistakably an LV trunk-lock profile before production.\"\n}\n\nUSABLE IMAGES:\nnone: use the text endpoint\n\nLENGTH: 15\n\nASPECT RATIO: 16:9"
+      },
+      "outputs": {
+        "endpoint": "text",
+        "image_ids": [],
+        "duration": 15,
+        "aspect_ratio": "16:9",
+        "prompt": "Macro film in black-and-brass monochrome, one hard studio light from above, a camera locked dead still, matte monogram canvas weave held in shadow against a single polished brass trunk lock. [0 to 3 seconds] Locked camera, frontal macro on the brass LV trunk lock resting on monogram canvas, the lock sits motionless under the hard light while the matte canvas weave holds in shadow beneath it, sound: faint room hum, no music. [3 to 6 seconds] Hard cut to the same frozen framing held longer, nothing moves, the light stays fixed across brass and canvas, sound: the hum continues, one distant footstep outside frame, no music. [6 to 9 seconds] Hard cut to a close anonymous hand entering from the right edge, inserting a brass key into the lock's keyhole on the same canvas surface, sound: metal key sliding against metal, a faint cloth shift, no music. [9 to 12 seconds] Match cut to the same hand turning the key inside the lock, the mechanism rotating against the canvas base, sound: gears engaging, metal tension creaking, no music. [12 to 15 seconds] Hard cut to extreme macro on the lock face as it releases, the hand withdrawing the key, an engraved maker's date sitting sharp and legible on the lock, sound: one sharp loud click like a vault sealing, then silence, no music.",
+        "on_screen_text": [],
+        "self_check": "Rule 9 (one subject/action per range): each range isolates a single action \u2014 stillness, key insert, key turn, release. Rule 10 (named cuts): every transition is labeled 'Hard cut to' or 'Match cut to'. Rule 23 (music): explicitly 'no music' stated in every range, sound design carries the film. Rule 15 (logo from image only): no logo described in words; only the monogram canvas weave and lock hardware are rendered, nothing claims to be the official logo file. Rule 18 (anonymous people): only an anonymous hand appears, no face or identity. Rule 2/5 (endpoint/aspect): text endpoint used since no usable images exist; 16:9 and 15s honored as specified."
+      },
+      "duration_ms": 42596,
+      "error": null,
+      "at": "2026-11-28T15:47:47Z"
+    },
+    {
+      "id": "step-8",
+      "name": "seedance-0",
+      "model": "bytedance/seedance-2.5/reference-to-video",
+      "prompt": "Macro film in black-and-brass monochrome, one hard studio light from above, a camera locked dead still, matte monogram canvas weave held in shadow against a single polished brass trunk lock. [0 to 3 seconds] Locked camera, frontal macro on the brass LV trunk lock resting on monogram canvas, the lock sits motionless under the hard light while the matte canvas weave holds in shadow beneath it, sound: faint room hum, no music. [3 to 6 seconds] Hard cut to the same frozen framing held longer, nothing moves, the light stays fixed across brass and canvas, sound: the hum continues, one distant footstep outside frame, no music. [6 to 9 seconds] Hard cut to a close anonymous hand entering from the right edge, inserting a brass key into the lock's keyhole on the same canvas surface, sound: metal key sliding against metal, a faint cloth shift, no music. [9 to 12 seconds] Match cut to the same hand turning the key inside the lock, the mechanism rotating against the canvas base, sound: gears engaging, metal tension creaking, no music. [12 to 15 seconds] Hard cut to extreme macro on the lock face as it releases, the hand withdrawing the key, an engraved maker's date sitting sharp and legible on the lock, sound: one sharp loud click like a vault sealing, then silence, no music.",
+      "inputs": {
+        "prompt": "Macro film in black-and-brass monochrome, one hard studio light from above, a camera locked dead still, matte monogram canvas weave held in shadow against a single polished brass trunk lock. [0 to 3 seconds] Locked camera, frontal macro on the brass LV trunk lock resting on monogram canvas, the lock sits motionless under the hard light while the matte canvas weave holds in shadow beneath it, sound: faint room hum, no music. [3 to 6 seconds] Hard cut to the same frozen framing held longer, nothing moves, the light stays fixed across brass and canvas, sound: the hum continues, one distant footstep outside frame, no music. [6 to 9 seconds] Hard cut to a close anonymous hand entering from the right edge, inserting a brass key into the lock's keyhole on the same canvas surface, sound: metal key sliding against metal, a faint cloth shift, no music. [9 to 12 seconds] Match cut to the same hand turning the key inside the lock, the mechanism rotating against the canvas base, sound: gears engaging, metal tension creaking, no music. [12 to 15 seconds] Hard cut to extreme macro on the lock face as it releases, the hand withdrawing the key, an engraved maker's date sitting sharp and legible on the lock, sound: one sharp loud click like a vault sealing, then silence, no music.",
+        "duration": "15",
+        "resolution": "480p",
+        "aspect_ratio": "16:9",
+        "generate_audio": true,
+        "image_urls": []
+      },
+      "outputs": null,
+      "duration_ms": 186204,
+      "error": "[{'loc': ['body'], 'msg': 'At least one reference image, video, or audio file is required.', 'type': 'input_value_error', 'url': 'https://docs.fal.ai/errors#input_value_error', 'input': {'codec': 'auto', 'output_format': 'mp4', 'draft': False, 'resolution': '480p', 'enable_safety_checker': True, 'bitrate_mode': 'standard', 'prompt': \"Macro film in black-and-brass monochrome, one hard studio light from above, a camera locked dead still, matte monogram canvas weave held in shadow against a single polished brass trunk lock. [0 to 3 seconds] Locked camera, frontal macro on the brass LV trunk lock resting on monogram canvas, the lock sits motionless under the hard light while the matte canvas weave holds in shadow beneath it, sound: faint room hum, no music. [3 to 6 seconds] Hard cut to the same frozen framing held longer, nothing moves, the light stays fixed across brass and canvas, sound: the hum continues, one distant footstep outside frame, no music. [6 to 9 seconds] Hard cut to a close anonymous hand entering from the right edge, inserting a brass key into the lock's keyhole on the same canvas surface, sound: metal key sliding against metal, a faint cloth shift, no music. [9 to 12 seconds] Match cut to the same hand turning the key inside the lock, the mechanism rotating against the canvas base, sound: gears engaging, metal tension creaking, no music. [12 to 15 seconds] Hard cut to extreme macro on the lock face as it releases, the hand withdrawing the key, an engraved maker's date sitting sharp and legible on the lock, sound: one sharp loud click like a vault sealing, then silence, no music.\", 'task': 'reference', 'image_urls': [], 'video_urls': [], 'audio_urls': [], 'duration': '15', 'generate_audio': True, 'aspect_ratio': '16:9', 'seed': None, 'end_user_id': None, 'return_last_frame': False, 'image_passthrough': False}}]",
+      "at": "2026-11-28T15:50:58Z"
+    },
+    {
+      "id": "step-9",
+      "name": "seedance-0",
+      "model": "bytedance/seedance-2.5/text-to-video",
+      "prompt": "Macro film in black-and-brass monochrome, one hard studio light from above, a camera locked dead still, matte monogram canvas weave held in shadow against a single polished brass trunk lock. [0 to 3 seconds] Locked camera, frontal macro on the brass LV trunk lock resting on monogram canvas, the lock sits motionless under the hard light while the matte canvas weave holds in shadow beneath it, sound: faint room hum, no music. [3 to 6 seconds] Hard cut to the same frozen framing held longer, nothing moves, the light stays fixed across brass and canvas, sound: the hum continues, one distant footstep outside frame, no music. [6 to 9 seconds] Hard cut to a close anonymous hand entering from the right edge, inserting a brass key into the lock's keyhole on the same canvas surface, sound: metal key sliding against metal, a faint cloth shift, no music. [9 to 12 seconds] Match cut to the same hand turning the key inside the lock, the mechanism rotating against the canvas base, sound: gears engaging, metal tension creaking, no music. [12 to 15 seconds] Hard cut to extreme macro on the lock face as it releases, the hand withdrawing the key, an engraved maker's date sitting sharp and legible on the lock, sound: one sharp loud click like a vault sealing, then silence, no music.",
+      "inputs": {
+        "prompt": "Macro film in black-and-brass monochrome, one hard studio light from above, a camera locked dead still, matte monogram canvas weave held in shadow against a single polished brass trunk lock. [0 to 3 seconds] Locked camera, frontal macro on the brass LV trunk lock resting on monogram canvas, the lock sits motionless under the hard light while the matte canvas weave holds in shadow beneath it, sound: faint room hum, no music. [3 to 6 seconds] Hard cut to the same frozen framing held longer, nothing moves, the light stays fixed across brass and canvas, sound: the hum continues, one distant footstep outside frame, no music. [6 to 9 seconds] Hard cut to a close anonymous hand entering from the right edge, inserting a brass key into the lock's keyhole on the same canvas surface, sound: metal key sliding against metal, a faint cloth shift, no music. [9 to 12 seconds] Match cut to the same hand turning the key inside the lock, the mechanism rotating against the canvas base, sound: gears engaging, metal tension creaking, no music. [12 to 15 seconds] Hard cut to extreme macro on the lock face as it releases, the hand withdrawing the key, an engraved maker's date sitting sharp and legible on the lock, sound: one sharp loud click like a vault sealing, then silence, no music.",
+        "duration": "15",
+        "resolution": "480p",
+        "aspect_ratio": "16:9",
+        "generate_audio": true
+      },
+      "outputs": {
+        "video": {
+          "url": "https://v3b.fal.media/files/b/0ab44c3d/OnBE5ndhApUSJ7yAcGOnr_video.mp4",
+          "content_type": "video/mp4",
+          "file_name": "video.mp4",
+          "file_size": 928059
+        },
+        "seed": 394153522,
+        "draft_id": null
+      },
+      "duration_ms": 430434,
+      "error": null,
+      "at": "2026-11-28T15:59:34Z"
+    },
+    {
+      "id": "step-10",
+      "name": "assemble",
+      "model": "ffmpeg",
+      "prompt": null,
+      "inputs": {
+        "clips": [
+          "outputs/01-louis-vuitton-c-20261128-154156/shot_0.mp4"
+        ],
+        "music": null
+      },
+      "outputs": {
+        "video": "outputs/01-louis-vuitton-c-20261128-154156/final.mp4",
+        "seconds": 15.041667
+      },
+      "duration_ms": 101,
+      "error": null,
+      "at": "2026-11-28T15:59:37Z"
+    }
+  ],
+  "approvals": [
+    {
+      "stage": "research",
+      "approved": true,
+      "at": "2026-11-28T15:44:22Z",
+      "file": "research.json",
+      "sha256": "f593496ac0f7ad01"
+    },
+    {
+      "stage": "dna",
+      "approved": true,
+      "at": "2026-11-28T15:44:46Z",
+      "file": "dna.json",
+      "sha256": "1106d36677d206b0"
+    },
+    {
+      "stage": "concepts",
+      "approved": true,
+      "at": "2026-11-28T15:47:04Z",
+      "file": "concepts.json",
+      "sha256": "00de3db3130f0958"
+    },
+    {
+      "stage": "plan",
+      "approved": true,
+      "at": "2026-11-28T15:47:47Z",
+      "file": "plan.json",
+      "sha256": "e5aaf90e1309e0be"
+    },
+    {
+      "stage": "generate",
+      "approved": true,
+      "at": "2026-11-28T15:47:52Z",
+      "file": "requests.json",
+      "sha256": "3beb246dc226940c"
+    },
+    {
+      "stage": "generate",
+      "approved": true,
+      "at": "2026-11-28T15:50:58Z",
+      "file": "requests.json",
+      "sha256": "3beb246dc226940c"
+    },
+    {
+      "stage": "generate",
+      "approved": true,
+      "at": "2026-11-28T15:52:24Z",
+      "file": "requests.json",
+      "sha256": "f0fe56d7df8af062"
+    }
+  ]
+}

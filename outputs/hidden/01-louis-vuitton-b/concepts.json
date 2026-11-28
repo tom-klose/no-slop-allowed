@@ -1,0 +1,383 @@
+{
+  "chosen": "C3",
+  "concepts": [
+    {
+      "id": "C1",
+      "title": "Same Hands, 1854",
+      "one_line_idea": "A mixed-media collage intercuts the 1854 archival workshop photograph with today's macro stitching footage, cutting precisely on the moment the needle pulls through, so the two eras occupy the identical gesture.",
+      "how_it_proves_the_truth": "By matching the exact hand motion across 170 years of footage, the film shows that the hand-craft behind each of the 250 steps has not changed, only the decade has.",
+      "brand_codes_used": [
+        "Hot-stamped 'LOUIS VUITTON PARIS made in France' tag with yellow stitching",
+        "Natural vachetta leather that patinas with age"
+      ],
+      "tension": "Sepia grain, horse-drawn wagon motion and archival stillness sit against crisp 4K macro and modern light; every cut alternates era but repeats the same needle gesture, holding ancient against current to the last frame.",
+      "provocation": "The frozen 1854 photograph is given one small, seamless motion-graphic animation — a needle pulling thread inside a still archival image — an uncanny collage seam that shouldn't exist.",
+      "second_read": "On rewatch, the stitch path formed across the alternating cuts is one continuous line: the 19th-century hand and the present-day hand are, frame by frame, finishing the same seam.",
+      "assets_needed": [
+        "img_04",
+        "img_02"
+      ],
+      "risks": [
+        "The animated archival seam could read as a cheap AI effect if not restrained",
+        "Match-cut timing must be exact or the device collapses into a gimmick"
+      ],
+      "axes": {
+        "concept_type": "Origin / craft",
+        "visual_style": "Collage / mixed media",
+        "tension_axis": "Era: ancient against current"
+      },
+      "hook": "A mixed-media collage intercuts the 1854 archival workshop photograph with today's macro stitching footage, cutting precisely on the moment the needle pulls through, so the two eras occupy the identical gesture.",
+      "story": "By matching the exact hand motion across 170 years of footage, the film shows that the hand-craft behind each of the 250 steps has not changed, only the decade has.",
+      "ending": "The frozen 1854 photograph is given one small, seamless motion-graphic animation — a needle pulling thread inside a still archival image — an uncanny collage seam that shouldn't exist."
+    },
+    {
+      "id": "C2",
+      "title": "Where the Leather Warms",
+      "one_line_idea": "A cold, marble-lit shot of hard brass hardware holds, then cuts to a long, close shot of bare skin resting against vachetta leather, the material visibly warming where it meets the body.",
+      "how_it_proves_the_truth": "The vachetta's famous patina — the proof that it is cut raw and ages through contact, not through factory finishing — is shown happening in real time against skin.",
+      "brand_codes_used": [
+        "Natural vachetta leather that patinas with age",
+        "Gold-tone engraved brass hardware and corner caps",
+        "Monogram canvas (quatrefoil/flower on brown ground)"
+      ],
+      "tension": "Marble, brass and hard studio light carry the cold pole; skin tone and leather warmth carry the bodily pole, cut back and forth at the same framing distance so neither ever fully wins.",
+      "provocation": "The skin-to-leather shot is held several seconds longer than comfortable for a luxury ad — an intimacy with no face, no smile, just contact.",
+      "second_read": "In the final frame, the leather's warmed tone matches the model's skin tone almost exactly — the patina claim proven by colour, not caption.",
+      "assets_needed": [
+        "img_07",
+        "img_03"
+      ],
+      "risks": [
+        "Skin contact could tip into seduction if the model's expression isn't kept neutral per brand grammar",
+        "Colour-matching the patina to skin requires careful grading or the metaphor is lost"
+      ],
+      "axes": {
+        "concept_type": "Origin / craft",
+        "visual_style": "Fashion editorial",
+        "tension_axis": "Temperature: cold against saturated or bodily"
+      },
+      "hook": "A cold, marble-lit shot of hard brass hardware holds, then cuts to a long, close shot of bare skin resting against vachetta leather, the material visibly warming where it meets the body.",
+      "story": "The vachetta's famous patina — the proof that it is cut raw and ages through contact, not through factory finishing — is shown happening in real time against skin.",
+      "ending": "The skin-to-leather shot is held several seconds longer than comfortable for a luxury ad — an intimacy with no face, no smile, just contact."
+    },
+    {
+      "id": "C3",
+      "title": "The Click",
+      "one_line_idea": "A locked-off, symmetrical studio frame holds an engraved brass lock beside a vachetta strap in total stillness until the lock turns and closes with one audible click — the only motion and sound in the film.",
+      "how_it_proves_the_truth": "The tolerance of a hand-fitted lock closing cleanly on the first try is physical evidence of the engineering precision behind the 250 production steps.",
+      "brand_codes_used": [
+        "Gold-tone engraved brass hardware and corner caps",
+        "Natural vachetta leather that patinas with age"
+      ],
+      "tension": "Hard, specular brass light sits beside soft, diffuse light on matte leather in the same static frame, held from first to last shot without the camera ever moving.",
+      "provocation": "A held silence runs a beat longer than expected before the click — stillness pushed to the edge of discomfort so the single mechanical sound lands harder.",
+      "second_read": "The engraved pattern on the brass and the grain of the leather, seen in close-up, share the same rhythmic spacing — two materials speaking the same design language.",
+      "assets_needed": [
+        "img_02",
+        "img_07"
+      ],
+      "risks": [
+        "Without real footage of a lock mechanism in motion, the 'click' may need to be implied through sound design and a subtle match-cut, which is harder to sell",
+        "Too static a frame risks reading as a product shot rather than a film"
+      ],
+      "axes": {
+        "concept_type": "Origin / craft",
+        "visual_style": "Clean studio",
+        "tension_axis": "Material: hard against soft, matte against reflective"
+      },
+      "hook": "A locked-off, symmetrical studio frame holds an engraved brass lock beside a vachetta strap in total stillness until the lock turns and closes with one audible click — the only motion and sound in the film.",
+      "story": "The tolerance of a hand-fitted lock closing cleanly on the first try is physical evidence of the engineering precision behind the 250 production steps.",
+      "ending": "A held silence runs a beat longer than expected before the click — stillness pushed to the edge of discomfort so the single mechanical sound lands harder."
+    },
+    {
+      "id": "C4",
+      "title": "Museum Piece, Live",
+      "one_line_idea": "The hard-sided trunk-bag is framed on a marble plinth like a museum artefact in total silence, until a model in a dynamic backbend carries it past, upside down, the bag never moving while the body contorts around it.",
+      "how_it_proves_the_truth": "The trunk's engineered stillness and structural integrity — the result of its 250 build steps — is proven by staying perfectly rigid and composed even while the body around it moves against gravity.",
+      "brand_codes_used": [
+        "Monogram canvas (quatrefoil/flower on brown ground)",
+        "Gold-tone engraved brass hardware and corner caps"
+      ],
+      "tension": "A severe, hushed museum register (marble, plinth, silence) is cut against pop, playful editorial energy (the backbend); each register is locked to its own shot type and never blended.",
+      "provocation": "The backbend is held upside down a beat longer than any editorial convention allows, the bag dead-still in frame while the body strains.",
+      "second_read": "The marble floor's veining, seen in the opening shot, echoes the Damier checkerboard grid — the museum's architecture quietly speaking the brand's second pattern.",
+      "assets_needed": [
+        "img_07",
+        "img_03"
+      ],
+      "risks": [
+        "If the museum framing isn't severe enough it collapses into generic runway editorial",
+        "The backbend could read as styled 'wow' content rather than proof, undercutting the metaphor"
+      ],
+      "axes": {
+        "concept_type": "Visual metaphor",
+        "visual_style": "Fashion editorial",
+        "tension_axis": "Register: high culture against pop, severe against playful"
+      },
+      "hook": "The hard-sided trunk-bag is framed on a marble plinth like a museum artefact in total silence, until a model in a dynamic backbend carries it past, upside down, the bag never moving while the body contorts around it.",
+      "story": "The trunk's engineered stillness and structural integrity — the result of its 250 build steps — is proven by staying perfectly rigid and composed even while the body around it moves against gravity.",
+      "ending": "The backbend is held upside down a beat longer than any editorial convention allows, the bag dead-still in frame while the body strains."
+    },
+    {
+      "id": "C5",
+      "title": "Before It Was Louis Vuitton",
+      "one_line_idea": "A strict four-shot escalation moves from an unglamorous, raw cut of hide to the finished bag held in full editorial polish, each cut a station further along the same 250 steps.",
+      "how_it_proves_the_truth": "The literal, wordless journey from raw material to polished object is the proof of hand-craft transformation that the brand's number of production steps describes.",
+      "brand_codes_used": [
+        "Natural vachetta leather that patinas with age",
+        "Hot-stamped 'LOUIS VUITTON PARIS made in France' tag with yellow stitching",
+        "Gold-tone engraved brass hardware and corner caps"
+      ],
+      "tension": "Raw, matte, unfinished hide opens the film and polished, reflective, editorial-lit product closes it; the escalation only moves one direction, raw never returning once polish begins.",
+      "provocation": "The opening shot of raw, uncut hide is held uncomfortably long and genuinely unglamorous — an ugly beat allowed to sit inside a luxury film.",
+      "second_read": "The stitch pattern visible faintly in the raw hide shot is the exact pattern found on the finished bag in the final frame — proof the transformation is real, not assembled from different objects.",
+      "assets_needed": [
+        "img_02",
+        "img_07",
+        "img_03"
+      ],
+      "risks": [
+        "The raw material shot must still be composed beautifully or it violates the 'always beautiful' standard",
+        "If the four stages aren't visually distinct enough, the escalation reads as one continuous product shot rather than a structured progression"
+      ],
+      "axes": {
+        "concept_type": "Manifesto",
+        "visual_style": "Fashion editorial",
+        "tension_axis": "Finish: raw against polished"
+      },
+      "hook": "A strict four-shot escalation moves from an unglamorous, raw cut of hide to the finished bag held in full editorial polish, each cut a station further along the same 250 steps.",
+      "story": "The literal, wordless journey from raw material to polished object is the proof of hand-craft transformation that the brand's number of production steps describes.",
+      "ending": "The opening shot of raw, uncut hide is held uncomfortably long and genuinely unglamorous — an ugly beat allowed to sit inside a luxury film."
+    }
+  ],
+  "scores": [
+    {
+      "id": "C3",
+      "score": 10,
+      "taste_score": "5",
+      "reason": "A locked frame held in silence until a single engineered click lands is the clearest possible causal chain from device to proof of the 250-step tolerance claim, with no decorative movement, light, or sound asked to do more than its function."
+    },
+    {
+      "id": "C1",
+      "score": 8,
+      "taste_score": "4T",
+      "reason": "The gesture-matched cut between 1854 and today is a legible system with a resistant particular (the actual archive asset and hot-stamp tag), but animating thread inside a still archival photograph is the exact kind of generative motion that risks a visible seam or artifact, so it needs tight restraint to survive production."
+    },
+    {
+      "id": "C2",
+      "score": 8,
+      "taste_score": "4T",
+      "reason": "A held, faceless skin-to-leather contact shot that proves patina by color-matching rather than caption is a precise, causal use of color-as-syntax that is structurally simple enough for a video model to render reliably."
+    },
+    {
+      "id": "C5",
+      "score": 7,
+      "taste_score": "4P",
+      "reason": "The four-stage escalation is structurally safe and the stitch-pattern second read anchors it to this specific object, but the raw-to-polished arc is close enough to the brand's own stated category default that it reads as competent craft messaging rather than a distinctive idea."
+    },
+    {
+      "id": "C4",
+      "score": 5,
+      "taste_score": "3",
+      "reason": "Asking a video model to hold a trunk-bag perfectly motionless while a body performs an inverted backbend around it is a physically unresolved staging problem that will likely produce broken grip, floating product, or impossible anatomy before it produces the intended metaphor."
+    }
+  ],
+  "taste": {
+    "profile": {
+      "brand": "Louis Vuitton",
+      "product_type": "FASHION",
+      "tones": [
+        "PREMIUM",
+        "BOLD"
+      ],
+      "product_truth": "Since 1854 it has engineered and hand-crafted trunks and leather goods—each bag passing through roughly 250 production steps—so the product carries the proof of French workshop mastery in every stitch and lock.",
+      "audience": "Affluent, globally-minded consumers who prize heritage craftsmanship, exclusivity and design innovation, spanning classic luxury clientele and younger aspirational buyers reached through culture and sport collaborations.",
+      "brand_codes": [
+        "Monogram canvas (quatrefoil/flower on brown ground)",
+        "Damier checkerboard canvas",
+        "Natural vachetta leather that patinas with age",
+        "Gold-tone engraved brass hardware and corner caps",
+        "Hot-stamped 'LOUIS VUITTON PARIS made in France' tag with yellow stitching"
+      ],
+      "brand_line": "",
+      "colours": [
+        "#5A3A22",
+        "#A87C4F",
+        "#C9A227",
+        "#1A1A1A",
+        "#F5F3EE",
+        "#8C8577",
+        "#D9CDBA"
+      ],
+      "type_feel": "Classic, engraved/hot-stamped serif lettering — restrained, editorial, heritage-rooted",
+      "category_defaults": [
+        "Clean product-on-white or studio hero shots",
+        "Runway and campaign editorial with models",
+        "Close-up logo/monogram pattern shots",
+        "Heritage/atelier imagery referencing craftsmanship",
+        "Travel and jet-set lifestyle staging"
+      ],
+      "avoid": [
+        "Any discount, sale, or 'affordable/budget' messaging",
+        "Counterfeit or replica-looking product references",
+        "Garish, neon, or mass-market retail lighting",
+        "Cluttered backgrounds that compete with product",
+        "Visible competitor logos",
+        "Low-res, screenshot, or text-heavy promo graphics",
+        "Casual beach/discount-store styling cues",
+        "Cultural-appropriation-sensitive motifs without context",
+        "Depicting damage to historic/cultural sites",
+        "Body-shaming imagery or anything echoing past labor/mistreatment controversies"
+      ],
+      "assets": [
+        {
+          "id": "img_01",
+          "role": "place",
+          "usable": true,
+          "note": "Golden-hour exterior of the historic Art Nouveau heritage house with garden; establishes 1854 Parisian lineage, no product visible."
+        },
+        {
+          "id": "img_02",
+          "role": "product",
+          "usable": true,
+          "note": "Macro of artisan stitching vachetta leather with hot-stamped 'LOUIS VUITTON PARIS' tag and yellow thread; strong proof of craftsmanship."
+        },
+        {
+          "id": "img_03",
+          "role": "person",
+          "usable": true,
+          "note": "Unidentified model in dynamic backbend holding a Monogram canvas bag; editorial daring tone, bag and hardware legible, no named/recognisable individual."
+        },
+        {
+          "id": "img_04",
+          "role": "other",
+          "usable": true,
+          "note": "19th-century archival photo of workshop staff and horse-drawn trunk delivery wagon; historical proof of origin, individuals not identifiable/famous."
+        },
+        {
+          "id": "img_05",
+          "role": "person",
+          "usable": true,
+          "note": "Campaign on pebble beach under chalk cliffs; avant-garde puffer looks with a small quilted bag; moody, boundary-pushing editorial mood, models unidentified."
+        },
+        {
+          "id": "img_07",
+          "role": "product",
+          "usable": true,
+          "note": "Runway detail of hard-sided Monogram trunk-bag with brass corners and vachetta handles on marble floor; strong heritage-silhouette and material cues."
+        }
+      ],
+      "uncertain": [
+        "Exact FASHION vs PHYSICAL categorisation — treated as FASHION given handbags/apparel focus",
+        "Tone selection narrowed to PREMIUM and BOLD; CALM/TECHNICAL/WARM elements also present in craftsmanship imagery but secondary",
+        "Whether models in img_03/img_05 are public figures was not specified in research; assumed unidentified for usability"
+      ]
+    },
+    "judgments": [
+      {
+        "id": "C1",
+        "structural": "revisable",
+        "nearest_template": "archival/heritage match-cut (craft-through-time montage)",
+        "substitution_test": "pass",
+        "professional": "conditional",
+        "resonance": "high",
+        "score": "4T",
+        "decisive_reason": "The gesture-matched cut between 1854 and today is a legible system with a resistant particular (the actual archive asset and hot-stamp tag), but animating thread inside a still archival photograph is the exact kind of generative motion that risks a visible seam or artifact, so it needs tight restraint to survive production.",
+        "counterweight": "If the needle animation is kept nearly imperceptible, the rewatch-reveal of one continuous stitch across 170 years is a rare case of a system and a particular reinforcing each other rather than just coexisting.",
+        "fix": "Replace the animated needle-in-still-photo with a hard graphic match cut on the needle's exact position, so no pixel of the archival image is asked to move."
+      },
+      {
+        "id": "C4",
+        "structural": "revisable",
+        "nearest_template": "museum-stasis vs. editorial-motion juxtaposition",
+        "substitution_test": "pass",
+        "professional": "conditional",
+        "resonance": "medium",
+        "score": "3",
+        "decisive_reason": "Asking a video model to hold a trunk-bag perfectly motionless while a body performs an inverted backbend around it is a physically unresolved staging problem that will likely produce broken grip, floating product, or impossible anatomy before it produces the intended metaphor.",
+        "counterweight": "The core idea — engineered stillness proven against bodily strain — is genuinely specific to the trunk's structural claim and not just styled spectacle.",
+        "fix": "Replace the backbend-carry with the model setting the trunk-bag down and moving around it (walking, circling, draping fabric near it) so the object's stillness is tested by the environment, not by an implausible hold."
+      },
+      {
+        "id": "C5",
+        "structural": "pass",
+        "nearest_template": "heritage/atelier craft-transformation montage (a brand category default)",
+        "substitution_test": "pass",
+        "professional": "ship",
+        "resonance": "medium",
+        "score": "4P",
+        "decisive_reason": "The four-stage escalation is structurally safe and the stitch-pattern second read anchors it to this specific object, but the raw-to-polished arc is close enough to the brand's own stated category default that it reads as competent craft messaging rather than a distinctive idea.",
+        "counterweight": "The commitment to holding an genuinely unglamorous opening shot inside a luxury film is a real provocation most craft montages avoid.",
+        "fix": "Compress to two shots (raw hide, finished bag) and let the stitch-match carry the entire proof, removing the generic middle stations that dilute the escalation into a familiar montage."
+      },
+      {
+        "id": "C2",
+        "structural": "pass",
+        "nearest_template": "tactile skin-to-material intimacy close-up",
+        "substitution_test": "pass",
+        "professional": "ship",
+        "resonance": "high",
+        "score": "4T",
+        "decisive_reason": "A held, faceless skin-to-leather contact shot that proves patina by color-matching rather than caption is a precise, causal use of color-as-syntax that is structurally simple enough for a video model to render reliably.",
+        "counterweight": "The device sits one tone away from the 'seduction' register the brand needs to avoid, and that boundary depends entirely on grading and body language choices not fully specified in the concept.",
+        "fix": "Specify a neutral, non-erotic framing (hand/forearm only, no implied nudity context) so the intimacy stays material rather than sensual."
+      },
+      {
+        "id": "C3",
+        "structural": "pass",
+        "nearest_template": "static product-precision demonstration",
+        "substitution_test": "pass",
+        "professional": "ship",
+        "resonance": "exceptional",
+        "score": "5",
+        "decisive_reason": "A locked frame held in silence until a single engineered click lands is the clearest possible causal chain from device to proof of the 250-step tolerance claim, with no decorative movement, light, or sound asked to do more than its function.",
+        "counterweight": "Without real mechanical footage of the lock in motion, the click may have to be sold through sound design and a subtle cheat cut, which slightly risks the purity of the 'one true motion' premise.",
+        "fix": "Source or build one real practical lock-closing shot so the single motion in the film is genuinely mechanical, not implied."
+      }
+    ],
+    "assets": [
+      {
+        "id": "img_01",
+        "path": "outputs/01-louis-vuitton-b-20261128-154156/refs/img_01.jpg",
+        "kind": "image",
+        "role": "lifestyle",
+        "description": "Exterior of a historic Art Nouveau house with manicured garden, likely the Vuitton family/Asnières heritage site — golden-hour light, no product visible (quality 5/5)"
+      },
+      {
+        "id": "img_02",
+        "path": "outputs/01-louis-vuitton-b-20261128-154156/refs/img_02.jpg",
+        "kind": "image",
+        "role": "detail",
+        "description": "Macro shot of an artisan's sewing machine stamping/stitching a vachetta leather strip embossed 'LOUIS VUITTON PARIS made in France' with yellow thread (quality 5/5)"
+      },
+      {
+        "id": "img_03",
+        "path": "outputs/01-louis-vuitton-b-20261128-154156/refs/img_03.jpg",
+        "kind": "image",
+        "role": "lifestyle",
+        "description": "Black-and-white editorial fashion image: model in dynamic backbend holding a small structured Monogram canvas bag with silver hardware, patent boots visible (quality 5/5)"
+      },
+      {
+        "id": "img_04",
+        "path": "outputs/01-louis-vuitton-b-20261128-154156/refs/img_04.jpg",
+        "kind": "image",
+        "role": "lifestyle",
+        "description": "Archival 19th-century black-and-white photograph of Louis Vuitton workshop staff and horse-drawn delivery wagon stacked with period trunks, branded 'Louis Vuitton Fabrique... Paris' (quality 4/5)"
+      },
+      {
+        "id": "img_05",
+        "path": "outputs/01-louis-vuitton-b-20261128-154156/refs/img_05.jpg",
+        "kind": "image",
+        "role": "lifestyle",
+        "description": "Campaign photo on a pebble beach beneath chalk cliffs under stormy sky: two models in avant-garde printed puffer pieces, one carrying a small quilted chain bag (quality 5/5)"
+      },
+      {
+        "id": "img_07",
+        "path": "outputs/01-louis-vuitton-b-20261128-154156/refs/img_07.jpg",
+        "kind": "image",
+        "role": "detail",
+        "description": "Runway detail shot on marble flooring: model's legs in gold laced boots holding a hard-sided Monogram canvas trunk-bag with brass corner caps and vachetta handles, Louis Vuitton text-print skirt visible (quality 5/5)"
+      }
+    ]
+  }
+}

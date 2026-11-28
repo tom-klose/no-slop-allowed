@@ -1,0 +1,17 @@
+{
+  "concept": "A locked camera holds on a single polished brass lock resting on matte monogram canvas; the only movement in the entire film is the key turning and the lock releasing.",
+  "tagline": "Lock and Weave",
+  "brand_color": "#000000",
+  "music_prompt": "",
+  "native_audio": true,
+  "aspect_ratio": "16:9",
+  "shots": [
+    {
+      "prompt": "Macro film in black-and-brass monochrome, one hard studio light from above, a camera locked dead still, matte monogram canvas weave held in shadow against a single polished brass trunk lock. [0 to 3 seconds] Locked camera, frontal macro on the brass LV trunk lock resting on monogram canvas, the lock sits motionless under the hard light while the matte canvas weave holds in shadow beneath it, sound: faint room hum, no music. [3 to 6 seconds] Hard cut to the same frozen framing held longer, nothing moves, the light stays fixed across brass and canvas, sound: the hum continues, one distant footstep outside frame, no music. [6 to 9 seconds] Hard cut to a close anonymous hand entering from the right edge, inserting a brass key into the lock's keyhole on the same canvas surface, sound: metal key sliding against metal, a faint cloth shift, no music. [9 to 12 seconds] Match cut to the same hand turning the key inside the lock, the mechanism rotating against the canvas base, sound: gears engaging, metal tension creaking, no music. [12 to 15 seconds] Hard cut to extreme macro on the lock face as it releases, the hand withdrawing the key, an engraved maker's date sitting sharp and legible on the lock, sound: one sharp loud click like a vault sealing, then silence, no music.",
+      "image_ids": [],
+      "duration": 15
+    }
+  ],
+  "on_screen_text": [],
+  "rule_problems": []
+}
