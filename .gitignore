@@ -11,3 +11,7 @@ dist/
 build/
 *.log
 *.tmp
+
+# Run outputs (keep the folder itself)
+outputs/*
+!outputs/.gitkeep
