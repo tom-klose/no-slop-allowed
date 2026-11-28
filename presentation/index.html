@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><title>No Slop Allowed: finalist presentation</title><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400..900&display=swap"><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Newsreader:ital,wght@0,400;1,400&display=swap"><style>html,body{margin:0;background:#2a2a2a}
+body>section{width:1920px;height:1080px;box-sizing:border-box;position:relative;overflow:hidden;margin:0 auto 24px}
+p,h1,h2,h3,ul{margin:0}
+.reel video{width:533px;height:300px;object-fit:cover}
+video{display:block}</style><style>/* Ink #121212 · Paper #F3F2EE · Blue #2433FF (marks the judgment) · Grey #5F5E5A */
+/* Type scale: 220 / 96 / 44 / 32 / 24 */
+
+section {
+  padding: 128px 128px 160px;
+  display: flex;
+  flex-direction: column;
+  font-family: 'Newsreader', Georgia, serif;
+  background: #F3F2EE;
+  color: #121212;
+}
+section.ink { background: #121212; color: #F3F2EE; }
+section.blue { background: #2433FF; color: #F3F2EE; }
+
+h1 { font-family: 'Schibsted Grotesk', Arial, sans-serif; font-weight: 900; font-size: 220px; line-height: 0.88; letter-spacing: -9px; margin: 0; }
+h2 { font-family: 'Schibsted Grotesk', Arial, sans-serif; font-weight: 800; font-size: 96px; line-height: 0.98; letter-spacing: -3px; margin: 0; }
+h3 { font-family: 'Schibsted Grotesk', Arial, sans-serif; font-weight: 700; font-size: 44px; line-height: 1.05; letter-spacing: -1px; margin: 0; }
+p { font-size: 32px; line-height: 1.3; margin: 0; }
+
+.label { font-family: 'Schibsted Grotesk', Arial, sans-serif; font-size: 24px; font-weight: 600; letter-spacing: 1px; text-transform: uppercase; margin-bottom: 24px; }
+.label-blue { color: #2433FF; }
+.lede { margin-top: 24px; width: 1300px; }
+.grey { color: #5F5E5A; }
+.spacer { flex: 1; }
+
+/* Footer band: catalogue plate number */
+.foot { position: absolute; left: 128px; bottom: 64px; width: 1664px; display: flex; flex-direction: row; justify-content: space-between; border-top: 2px solid #121212; padding-top: 14px; }
+.ink .foot { border-top: 2px solid #F3F2EE; }
+.blue .foot { border-top: 2px solid #F3F2EE; }
+.foot-text { font-family: 'Schibsted Grotesk', Arial, sans-serif; font-size: 24px; font-weight: 600; letter-spacing: 1px; text-transform: uppercase; }
+
+/* Cover */
+.cover-sub { margin-top: 40px; width: 1000px; }
+.specimen { position: absolute; left: 1312px; top: 560px; width: 480px; height: 270px; object-fit: cover; }
+.specimen-cap { position: absolute; left: 1312px; top: 846px; width: 480px; font-family: 'Schibsted Grotesk', Arial, sans-serif; font-size: 24px; line-height: 1.35; }
+
+/* Problem: three numbered facts */
+.trio { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 48px; }
+.fact { border-top: 2px solid #121212; padding-top: 20px; display: flex; flex-direction: column; gap: 12px; }
+.num { font-family: 'Schibsted Grotesk', Arial, sans-serif; font-size: 24px; font-weight: 600; letter-spacing: 1px; }
+
+/* Answer: the sequence */
+.seq { display: grid; grid-template-columns: 1fr 1fr 1fr 1fr 1fr; border-top: 2px solid #121212; border-bottom: 2px solid #121212; }
+.stage { padding: 28px 28px 40px; display: flex; flex-direction: column; gap: 14px; }
+.stage.rule { border-left: 2px solid #121212; }
+.stage-text { font-size: 24px; line-height: 1.35; color: #3E3D3A; }
+.stage.kept { background: #2433FF; color: #F3F2EE; }
+.stage.kept .stage-text { color: #F3F2EE; }
+.after { margin-top: 32px; }
+
+/* Parts: three ruled columns */
+.cols { display: grid; grid-template-columns: 1fr 1fr 1fr; border-top: 2px solid #121212; }
+.col { padding: 28px 40px 0 0; display: flex; flex-direction: column; gap: 16px; }
+.col.rule { border-left: 2px solid #121212; padding: 28px 40px 0 40px; }
+.col-list { font-size: 32px; line-height: 1.25; padding-left: 36px; margin: 0; }
+.col-list li { margin-bottom: 14px; }
+
+/* Judging table */
+.judge { width: 100%; font-family: 'Schibsted Grotesk', Arial, sans-serif; font-size: 24px; color: #121212; }
+.cut td { color: #5F5E5A; }
+.chosen { background: #2433FF; }
+.chosen td { color: #F3F2EE; }
+
+/* Variety */
+.dice { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 48px; }
+.die { border-top: 2px solid #F3F2EE; padding-top: 20px; display: flex; flex-direction: column; gap: 14px; }
+.die-list { font-family: 'Schibsted Grotesk', Arial, sans-serif; font-size: 24px; line-height: 1.4; color: #C9C7C0; padding-left: 32px; margin: 0; }
+.die-list li { margin-bottom: 4px; }
+.files { margin-top: 32px; }
+
+/* Output: line-up of stills */
+.lineup { display: grid; grid-template-columns: 1fr 1fr 1fr 1fr; gap: 16px; }
+.plate { display: flex; flex-direction: column; gap: 12px; }
+.plate img { width: 404px; height: 227px; object-fit: cover; }
+.plate-cap { font-family: 'Schibsted Grotesk', Arial, sans-serif; font-size: 24px; letter-spacing: 1px; text-transform: uppercase; color: #C9C7C0; }
+.spec { font-family: 'Schibsted Grotesk', Arial, sans-serif; font-size: 24px; letter-spacing: 1px; text-transform: uppercase; }
+
+/* Film: one clip as the subject */
+.film { display: flex; flex-direction: row; gap: 64px; flex: 1; }
+.film-text { width: 480px; display: flex; flex-direction: column; }
+.film-lede { margin-top: 24px; }
+.film-vid { width: 1120px; height: 630px; object-fit: cover; }
+
+/* Hidden briefs: three clips, equal size */
+.trio-films { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 32px; }
+.reel { display: flex; flex-direction: column; gap: 10px; }
+.reel img { width: 533px; height: 300px; object-fit: cover; }
+.reel-meta { font-family: 'Schibsted Grotesk', Arial, sans-serif; font-size: 24px; line-height: 1.35; color: #C9C7C0; }
+
+/* Close */
+.close-next { margin-top: 48px; width: 1400px; }
+</style></head>
+<body>
+<section id="cover" class="paper" data-transition="fade">
+<p class="label">36 Labs × fal · No Slop Allowed · 28.11.2026</p>
+<div class="spacer"></div>
+<h1>Taste<br>layer</h1>
+<p class="cover-sub">A system that decides what to make before it makes the video.</p>
+<video class="specimen" src="media/ep133.mp4" poster="media/ep133-still.jpg" aria-label="Our EP-133 test film, looping: macro shots of the K.O. II casing, knob and ports, ending on the device standing upright" autoplay loop playsinline muted controls></video>
+<p class="specimen-cap">Kept: 1 of 5 concepts.<br>EP-133 test run, 15 s.</p>
+<div class="foot"><p class="foot-text">[Team name] · Assaf · Tom · Angus</p><p class="foot-text">Plate 01 / 08</p></div>
+
+</section>
+
+<section id="problem" class="paper" data-transition="fade">
+<p class="label">01 · The problem</p>
+<h2><span class="grey">Making a video takes 30 seconds.</span><br>Deciding what to make is the hard part.</h2>
+<div class="spacer"></div>
+<div class="trio">
+<div class="fact"><p class="num">01</p><h3>Runs converge</h3><p>In our tests, the same brief gave the same idea twice.</p></div>
+<div class="fact"><p class="num">02</p><h3>Defaults leak</h3><p>The same grain, the same moody light, the same red accent.</p></div>
+<div class="fact"><p class="num">03</p><h3>Generic is slop</h3><p>An ad that could be for any brand is slop.</p></div>
+</div>
+<div class="foot"><p class="foot-text">No Slop Allowed · 36 Labs × fal</p><p class="foot-text">Plate 02 / 08</p></div>
+
+</section>
+
+<section id="answer" class="paper" data-transition="fade">
+<p class="label">02 · Our answer</p>
+<h2>We put a judgment step between the brief and the model.</h2>
+<div class="spacer"></div>
+<div class="seq">
+<div class="stage"><p class="num">01</p><h3>Brief</h3><p class="stage-text">A brand and a link. No creative direction.</p></div>
+<div class="stage rule"><p class="num">02</p><h3>Research</h3><p class="stage-text">Scrapes the site, searches the web, reads the product photos.</p></div>
+<div class="stage rule kept"><p class="num">03</p><h3>Taste</h3><p class="stage-text">Writes five ideas, judges them, keeps one and writes the prompt.</p></div>
+<div class="stage rule"><p class="num">04</p><h3>Film</h3><p class="stage-text">Seedance 2.5 on fal. Picture and sound from one model.</p></div>
+<div class="stage rule"><p class="num">05</p><h3>Cut</h3><p class="stage-text">Edited with ffmpeg. Every step logged in traces.json.</p></div>
+</div>
+<p class="after">No person in the loop. Brief in, finished film out.</p>
+<div class="foot"><p class="foot-text">No Slop Allowed · 36 Labs × fal</p><p class="foot-text">Plate 03 / 08</p></div>
+
+</section>
+
+<section id="parts" class="paper" data-transition="fade">
+<p class="label">03 · How it works</p>
+<h2>Three parts, three owners</h2>
+<div class="spacer"></div>
+<div class="cols">
+<div class="col">
+<p class="label">Research · Angus + Tom</p>
+<h3>Know the brand</h3>
+<ul class="col-list">
+<li>Scrapes the site and searches the web</li>
+<li>Reads the product photos, writes the brand DNA</li>
+<li>Angus’s notebook adds socials and competitors</li>
+</ul>
+</div>
+<div class="col rule">
+<p class="label label-blue">Taste engine · Assaf</p>
+<h3>Decide what to make</h3>
+<ul class="col-list">
+<li>Five concepts on axes drawn by code</li>
+<li>Each judged against a written taste profile</li>
+<li>The winner becomes one checked prompt</li>
+</ul>
+</div>
+<div class="col rule">
+<p class="label">Pipeline · Tom</p>
+<h3>Make it, log it</h3>
+<ul class="col-list">
+<li>Runs every stage, resumes from any</li>
+<li>Seedance 2.5 on fal, with sound</li>
+<li>ffmpeg edit and a full traces.json</li>
+</ul>
+</div>
+</div>
+<div class="foot"><p class="foot-text">No Slop Allowed · 36 Labs × fal</p><p class="foot-text">Plate 04 / 08</p></div>
+
+</section>
+
+<section id="judging" class="paper" data-transition="fade">
+<p class="label">04 · Judging · EP-133 test run</p>
+<h2>Every idea gets a substitution test</h2>
+<p class="lede">Could this ad sell another product? Scores run 1 to 5. 4T is a taste pass.</p>
+<div class="spacer"></div>
+<table class="judge">
+<tr><th style="width:21%">Concept</th><th style="width:29%">Axes drawn</th><th style="width:8%">Score</th><th style="width:42%">Verdict</th></tr>
+<tr><td>C1 Tale of the Tape</td><td>Product hero · Retro catalogue</td><td>4T</td><td>Taste pass. Not chosen.</td></tr>
+<tr><td>C2 Glove Work</td><td>Demo · Macro tactile</td><td>4T</td><td>Taste pass. Not chosen.</td></tr>
+<tr class="cut"><td>C3 One Count</td><td>Product hero · Flat graphic</td><td>3</td><td>Thin. The payoff needs a freeze-frame.</td></tr>
+<tr class="cut"><td>C4 The Logbook</td><td>Sensory ritual · Retro catalogue</td><td>3</td><td>Generic. Any sampler could claim it.</td></tr>
+<tr class="chosen"><td>C5 Pulse Check</td><td>Manifesto · Macro tactile</td><td>4T</td><td>Kept. Colour tied to the device’s own sound.</td></tr>
+</table>
+<div class="foot"><p class="foot-text">No Slop Allowed · 36 Labs × fal</p><p class="foot-text">Plate 05 / 08</p></div>
+
+</section>
+
+<section id="output" class="ink" data-transition="fade">
+<p class="label">05 · Film · EP-133 test run</p>
+<div class="film">
+<div class="film-text">
+<h2>Pulse Check</h2>
+<p class="film-lede">A cold macro study of the casing, cut on the beat with the orange knob and the pad lights.</p>
+<div class="spacer"></div>
+<p class="spec">15 s · 16:9<br>Seedance 2.5 on fal<br>Picture and sound from one model</p>
+</div>
+</div>
+<div class="foot"><p class="foot-text">No Slop Allowed · 36 Labs × fal</p><p class="foot-text">Plate 06 / 08</p></div>
+
+</section>
+
+<section id="variety" class="ink" data-transition="fade">
+<p class="label">06 · Variety</p>
+<h2>Variety comes from code, not from the prompt</h2>
+<p class="lede">Separate runs drift to the same answer. So code draws the axes for each idea, weighted by the brand.</p>
+<div class="spacer"></div>
+<div class="dice">
+<div class="die"><h3>Concept type · 9</h3>
+<ul class="die-list"><li>Product hero</li><li>Manifesto</li><li>Absurd humour</li><li>Sensory ritual</li><li>Origin and craft</li></ul></div>
+<div class="die"><h3>Visual style · 10</h3>
+<ul class="die-list"><li>16mm film</li><li>Macro tactile</li><li>Claymation</li><li>Retro catalogue</li><li>Surreal CGI</li></ul></div>
+<div class="die"><h3>Tension · 10</h3>
+<ul class="die-list"><li>Silence against impact</li><li>Hard against soft</li><li>Stillness against sudden movement</li><li>Raw against polished</li><li>Cold against saturated</li></ul></div>
+</div>
+<p class="files">The taste is four text files. Change a file and the judgment changes.</p>
+<div class="foot"><p class="foot-text">No Slop Allowed · 36 Labs × fal</p><p class="foot-text">Plate 07 / 08</p></div>
+
+</section>
+
+<section id="hidden" class="ink" data-transition="fade">
+<p class="label">07 · Hidden briefs</p>
+<h2>Three hidden briefs</h2>
+<div class="spacer"></div>
+<div class="trio-films">
+<div class="reel">
+<video src="media/louis-vuitton.mp4" poster="media/louis-vuitton-still.jpg" aria-label="Lock and Weave, the Louis Vuitton film: a locked camera on a brass lock on monogram canvas, a key turns" autoplay loop playsinline muted controls></video>
+<p class="plate-cap">Louis Vuitton</p>
+<h3>Lock and Weave</h3>
+<p class="reel-meta">Product hero · Macro tactile · Score 5</p>
+</div>
+<div class="reel">
+<video src="media/no-slop-allowed.mp4" poster="media/no-slop-allowed-still.jpg" aria-label="One Thud, the No Slop Allowed film: a wall of flat clutter, then one rectangle locks into place, ending on the 36 × fal lockup" autoplay loop playsinline muted controls></video>
+<p class="plate-cap">No Slop Allowed</p>
+<h3>One Thud</h3>
+<p class="reel-meta">Before / after · Flat graphic · Score 5</p>
+</div>
+<div class="reel">
+<video src="media/drake.mp4" poster="media/drake-still.jpg" aria-label="The Floor Plan, the Drake film: chalk-line drawings on black, rooms of a house revealed one by one" autoplay loop playsinline muted controls></video>
+<p class="plate-cap">Drake</p>
+<h3>The Floor Plan</h3>
+<p class="reel-meta">Manifesto · Flat graphic · Score 4T</p>
+</div>
+</div>
+<div class="foot"><p class="foot-text">No Slop Allowed · 36 Labs × fal</p><p class="foot-text">Plate 08 / 08</p></div>
+
+</section>
+
+<script>function fit(){document.body.style.zoom=Math.min(1,(window.innerWidth-32)/1920)}addEventListener('resize',fit);fit()</script>
+</body></html>
