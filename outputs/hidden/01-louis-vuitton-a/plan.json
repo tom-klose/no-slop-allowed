@@ -1,0 +1,22 @@
+{
+  "concept": "A vast desert monogram sculpture cuts, with no transition, straight down to the tiny embossed vachetta tab on a single Speedy, the scale drop repeating once more to prove it is a system, not an accident.",
+  "tagline": "The Smallest Monument",
+  "brand_color": "#4A2E1D",
+  "music_prompt": "",
+  "native_audio": true,
+  "aspect_ratio": "16:9",
+  "shots": [
+    {
+      "prompt": "Hard, even light across desert sand, courtyard stone and a plain studio set; a palette held to cognac vachetta, chocolate monogram canvas and brass hardware; a locked, frontal camera that never drifts, treating every frame as a flat record so the cut itself, not the camera, carries the shock of scale. [0 to 3 seconds] Locked frontal camera on the desert monogram sculpture from [img_09], the structure fills the frame with the camel caravan tiny at its base, standing still in open desert, wind hiss and one distant camel bell, no music. [3 to 5 seconds] Match cut to a locked macro camera on the embossed vachetta tab from [img_03], reading \"LOUIS VUITTON PARIS made in France\", held still against raw canvas, the wind drops to near silence with a single soft leather creak, no music. [5 to 8 seconds] Hard cut to a locked frontal camera on the trunk-tower installation from [img_12], the stacked trunks rise through the classical courtyard, standing still in flat daylight, stone courtyard echo and one faint distant footstep, no music. [8 to 10 seconds] Match cut to a locked macro camera on the rolled handle and brass rivet of the exact Speedy bag from [img_02], unchanged, held still on the studio set, a single brass click answers the courtyard echo, no music. [10 to 13 seconds] Hard cut to a locked camera holding the full Speedy bag from [img_02], unchanged, resting still on its base against plain ground, a soft canvas rustle settles into silence, no music. [13 to 15 seconds] Hard cut back to the locked macro camera on the embossed vachetta tab from [img_03], holding still on the same heat-stamp, silence closes the film, no music.",
+      "image_ids": [
+        "img_09",
+        "img_03",
+        "img_12",
+        "img_02"
+      ],
+      "duration": 15
+    }
+  ],
+  "on_screen_text": [],
+  "rule_problems": []
+}

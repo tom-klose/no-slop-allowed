@@ -1,0 +1,424 @@
+{
+  "chosen": "C1",
+  "concepts": [
+    {
+      "id": "C1",
+      "title": "The Smallest Monument",
+      "one_line_idea": "A vast desert monogram sculpture cuts, with no transition, straight down to the tiny embossed vachetta tab on a single Speedy, the scale drop repeating once more to prove it is a system, not an accident.",
+      "how_it_proves_the_truth": "The hard scale-jump from monument to micro-stamp shows that 170 years of savoir-faire are compressed into one hand-applied mark on the bag.",
+      "brand_codes_used": [
+        "Embossed 'LOUIS VUITTON PARIS made in France' heat-stamp",
+        "Monogram coated canvas (chocolate ground, tonal quatrefoil motif)",
+        "Natural vachetta leather trim"
+      ],
+      "tension": "Scale is held as two extremes only, vast then minuscule, with nothing in between; the pattern repeats once at the end so the audience reads it as a deliberate system rather than a coincidence.",
+      "provocation": "The scale cut is instant and silent, no swelling transition, forcing the eye to recalibrate twice within seconds.",
+      "second_read": "The desert structure's quatrefoil cutouts share the exact negative-space proportions of the lettering spacing on the embossed tab, visible only on a second viewing.",
+      "assets_needed": [
+        "img_09",
+        "img_03"
+      ],
+      "risks": [
+        "The desert monument shot could read as a generic epic establishing shot if not framed starkly",
+        "If the shapes don't visually rhyme precisely, the scale cut feels arbitrary rather than proven"
+      ],
+      "axes": {
+        "concept_type": "Origin / craft",
+        "visual_style": "Fashion editorial",
+        "tension_axis": "Scale: very large against very small"
+      },
+      "hook": "A vast desert monogram sculpture cuts, with no transition, straight down to the tiny embossed vachetta tab on a single Speedy, the scale drop repeating once more to prove it is a system, not an accident.",
+      "story": "The hard scale-jump from monument to micro-stamp shows that 170 years of savoir-faire are compressed into one hand-applied mark on the bag.",
+      "ending": "The scale cut is instant and silent, no swelling transition, forcing the eye to recalibrate twice within seconds."
+    },
+    {
+      "id": "C2",
+      "title": "The One Sound",
+      "one_line_idea": "Four silent macro shots of raw vachetta and canvas being handled are broken only once by the single hard sound of the heat-stamp press striking the maker's mark into the leather.",
+      "how_it_proves_the_truth": "The single percussive impact, arriving once in near-total silence, dramatizes one deliberate hand-operation among the roughly 250 that make the bag, not an assembly line.",
+      "brand_codes_used": [
+        "Natural vachetta leather trim/handles that patina over time",
+        "Embossed 'LOUIS VUITTON PARIS made in France' heat-stamp",
+        "Monogram coated canvas"
+      ],
+      "tension": "Silence dominates nearly the whole runtime; one hard impact sound breaks it exactly once, then silence returns for the final still frame of the stamped tab, holding the axis intact start to end.",
+      "provocation": "The impact sound is dry and unnaturally loud with no reverb or music bed underneath it, almost too abrupt for a luxury film.",
+      "second_read": "On rewatch, the small taps and strokes of hands in the silent shots already echo the rhythm of the final stamp impact before it happens.",
+      "assets_needed": [
+        "img_03",
+        "img_02"
+      ],
+      "risks": [
+        "If the sound mix underwhelms, the impact moment feels weak rather than deliberate",
+        "Macro leather shots can slip into generic product macro if lighting isn't kept hard and graphic"
+      ],
+      "axes": {
+        "concept_type": "Origin / craft",
+        "visual_style": "Macro tactile",
+        "tension_axis": "Sound: silence against impact"
+      },
+      "hook": "Four silent macro shots of raw vachetta and canvas being handled are broken only once by the single hard sound of the heat-stamp press striking the maker's mark into the leather.",
+      "story": "The single percussive impact, arriving once in near-total silence, dramatizes one deliberate hand-operation among the roughly 250 that make the bag, not an assembly line.",
+      "ending": "The impact sound is dry and unnaturally loud with no reverb or music bed underneath it, almost too abrupt for a luxury film."
+    },
+    {
+      "id": "C3",
+      "title": "The Same Fold",
+      "one_line_idea": "16mm grain match-cuts a craftsman's hand folding leather in the 1854 Asnières workshop archive directly into a craftsman's hand folding a Speedy's vachetta trim today, same gesture, two centuries apart.",
+      "how_it_proves_the_truth": "The identical hand gesture repeated across eras is physical proof that the savoir-faire is a living, unbroken technique rather than a marketing claim.",
+      "brand_codes_used": [
+        "Natural vachetta leather trim/handles",
+        "Rounded trapezoid Speedy silhouette with rolled top handles",
+        "Monogram coated canvas"
+      ],
+      "tension": "Era is held by alternating black-and-white archival grain with warm contemporary 16mm color stock, cutting back and forth only at the exact moment of the matching gesture, never blending the two.",
+      "provocation": "The match-cut keeps a visible grain-texture jump and slight exposure mismatch uncorrected on purpose, so the seam between eras is felt rather than smoothed.",
+      "second_read": "The same wooden-handled awl sits on the workbench in both eras, visible only as a background detail on the second viewing.",
+      "assets_needed": [
+        "img_08",
+        "img_02",
+        "img_01"
+      ],
+      "risks": [
+        "Without careful grading the two eras could blur into one indistinct look instead of a crisp contrast",
+        "Archival photo quality may intercut poorly with new 16mm footage if pacing or grain don't align"
+      ],
+      "axes": {
+        "concept_type": "Origin / craft",
+        "visual_style": "16mm film",
+        "tension_axis": "Era: ancient against current"
+      },
+      "hook": "16mm grain match-cuts a craftsman's hand folding leather in the 1854 Asnières workshop archive directly into a craftsman's hand folding a Speedy's vachetta trim today, same gesture, two centuries apart.",
+      "story": "The identical hand gesture repeated across eras is physical proof that the savoir-faire is a living, unbroken technique rather than a marketing claim.",
+      "ending": "The match-cut keeps a visible grain-texture jump and slight exposure mismatch uncorrected on purpose, so the seam between eras is felt rather than smoothed."
+    },
+    {
+      "id": "C4",
+      "title": "Held, Then Opened",
+      "one_line_idea": "The Speedy sits dead still, frontal and centered on plain ground for several uncomfortable seconds, until one sudden motion, the zip tearing open along the top, breaks the stillness in a single frame.",
+      "how_it_proves_the_truth": "The only movement in the film is the bag's own functional zip-opening, proving the rolled-handle, zip-top construction is the bag's real mechanism, not a flap or twist-lock.",
+      "brand_codes_used": [
+        "Rounded trapezoid Speedy silhouette with rolled top handles and zip closure",
+        "Gold-tone brass hardware",
+        "Monogram coated canvas"
+      ],
+      "tension": "Tempo is held between extended stillness and one sudden burst, then resolved back into stillness on the final static frame of the opened zip, so the axis closes rather than escalates.",
+      "provocation": "The opening stillness is held past the point a viewer expects a cut, so the sudden zip motion lands as a genuine shock.",
+      "second_read": "The brass zip-pull catches a single glint of light exactly once, timed to the sound of the zip, planted in frame from the first still second but unnoticed until the motion draws the eye back.",
+      "assets_needed": [
+        "img_02"
+      ],
+      "risks": [
+        "Without exact timing, the long stillness could read as a frozen frame or technical error rather than a decision",
+        "The sudden zip motion needs physically accurate product behavior or it breaks the truthful-product rule"
+      ],
+      "axes": {
+        "concept_type": "Product hero",
+        "visual_style": "Fashion editorial",
+        "tension_axis": "Tempo: stillness against sudden movement"
+      },
+      "hook": "The Speedy sits dead still, frontal and centered on plain ground for several uncomfortable seconds, until one sudden motion, the zip tearing open along the top, breaks the stillness in a single frame.",
+      "story": "The only movement in the film is the bag's own functional zip-opening, proving the rolled-handle, zip-top construction is the bag's real mechanism, not a flap or twist-lock.",
+      "ending": "The opening stillness is held past the point a viewer expects a cut, so the sudden zip motion lands as a genuine shock."
+    },
+    {
+      "id": "C5",
+      "title": "Mass Into Air",
+      "one_line_idea": "A flat collage stacks the Asnières trunk-tower, massive and geometric, directly above a single Speedy held mid-air by its rolled handles, the tower sized only slightly larger than the bag so their weight seems to argue with each other.",
+      "how_it_proves_the_truth": "Compressing the visual mass of 170 years of trunk-making directly above the light, one-handed bag proves that heritage weight has been engineered into something effortlessly portable.",
+      "brand_codes_used": [
+        "Rounded trapezoid Speedy silhouette with rolled top handles",
+        "Monogram coated canvas",
+        "Gold-tone brass hardware"
+      ],
+      "tension": "Weight is held across the frame as a vertical collage, heavy stacked trunks above and a light single bag below, never resolved into one object for the full duration.",
+      "provocation": "The scale relationship is wrong on purpose: the trunk tower, which should dwarf the bag, is sized only slightly larger, forcing the eye to question which object is actually heavier.",
+      "second_read": "On rewatch, the trunk tower's corner brackets and the bag's hardware share the exact same brass tone and rivet pattern, revealing one lineage of material across two eras.",
+      "assets_needed": [
+        "img_12",
+        "img_02"
+      ],
+      "risks": [
+        "The collage treatment could tip into a cluttered or stock cutout look if not held to a strict graphic grid",
+        "A mismatched scale that reads as confusing rather than intriguing if framing lacks clear hierarchy"
+      ],
+      "axes": {
+        "concept_type": "Product hero",
+        "visual_style": "Collage / mixed media",
+        "tension_axis": "Weight: mass against delicacy"
+      },
+      "hook": "A flat collage stacks the Asnières trunk-tower, massive and geometric, directly above a single Speedy held mid-air by its rolled handles, the tower sized only slightly larger than the bag so their weight seems to argue with each other.",
+      "story": "Compressing the visual mass of 170 years of trunk-making directly above the light, one-handed bag proves that heritage weight has been engineered into something effortlessly portable.",
+      "ending": "The scale relationship is wrong on purpose: the trunk tower, which should dwarf the bag, is sized only slightly larger, forcing the eye to question which object is actually heavier."
+    }
+  ],
+  "scores": [
+    {
+      "id": "C1",
+      "score": 8,
+      "taste_score": "4T",
+      "reason": "The instant, silent scale-drop from the desert monogram sculpture to the embossed vachetta tab makes the '170 years compressed into one mark' claim legible as a system rather than a slogan, and both assets are distinctly LV-coded, not generic luxury imagery."
+    },
+    {
+      "id": "C2",
+      "score": 8,
+      "taste_score": "4T",
+      "reason": "Using near-total silence broken once by a dry, unreverbed heat-stamp strike turns one of the 250 hand operations into the film's entire structure, which is sound doing causal work rather than wallpaper music."
+    },
+    {
+      "id": "C3",
+      "score": 5,
+      "taste_score": "3",
+      "reason": "The gesture-matched archival-to-contemporary hand cut is a well-worn heritage-house formula that any century-old maker could run with its own logo, and it leans on hands across two separate plates, which is the single highest-risk element for a video model to keep anatomically and gesturally coherent."
+    },
+    {
+      "id": "C4",
+      "score": 5,
+      "taste_score": "3",
+      "reason": "The concept correctly isolates the zip-top mechanism as the differentiator against competitor flap/twist-lock bags, but animating a zip opening convincingly without the teeth, canvas, or handle geometry warping is a genuine physics risk the concept itself flags as able to 'break the truthful-product rule.'"
+    },
+    {
+      "id": "C5",
+      "score": 5,
+      "taste_score": "3",
+      "reason": "Compositing the Asnières trunk-tower almost directly above a single airborne Speedy is a legible, LV-specific weight argument, but 'sized only slightly larger' is an imprecise instruction that a video model (or a human compositor) can easily render as visually confusing rather than deliberately provocative."
+    }
+  ],
+  "taste": {
+    "profile": {
+      "brand": "Louis Vuitton",
+      "product_type": "FASHION",
+      "tones": [
+        "PREMIUM",
+        "CALM"
+      ],
+      "product_truth": "It turns 170 years of trunk-making savoir-faire into a handbag—roughly 250 hand operations per bag—that carries LV's 1854 heritage in every rolled handle and monogrammed canvas panel.",
+      "audience": "Affluent, fashion-conscious adults 25-55 worldwide, including luxury handbag collectors, first-time luxury buyers, and travelers drawn to heritage craftsmanship and status design.",
+      "brand_codes": [
+        "Monogram coated canvas (chocolate ground, tonal quatrefoil motif)",
+        "Natural vachetta leather trim/handles that patina over time",
+        "Gold-tone brass hardware (rivets, locks, rings)",
+        "Embossed 'LOUIS VUITTON PARIS made in France' heat-stamp",
+        "Rounded trapezoid Speedy silhouette with rolled top handles and zip closure (no flap/twist-lock)"
+      ],
+      "brand_line": "",
+      "colours": [
+        "#4A2E1D",
+        "#8B5A2B",
+        "#C9A66B",
+        "#EDE3D1",
+        "#B08D57",
+        "#1A1A1A",
+        "#D9CBB4"
+      ],
+      "type_feel": "embossed serif heritage mark, no modern sans-serif overlays",
+      "category_defaults": [
+        "Glossy studio product shots with saturated, high-key lighting",
+        "Celebrity-fronted campaigns and runway/portrait imagery",
+        "Chrome or silver hardware and flap/twist-lock closures",
+        "Loud logo placement and hard-sell discount language"
+      ],
+      "avoid": [
+        "Generic industrial/stock photography with no brand cues",
+        "Fashion/runway shots where no bag is visible",
+        "Ambiguous bag silhouettes lacking Monogram canvas, LV initials, or brass hardware",
+        "Flap-and-twist-lock or chain-shoulder hardware mistaken for Speedy's rolled-handle, zip-top, padlock construction",
+        "Oversaturated or novelty pastel patent finishes off the cognac/brass/canvas story",
+        "Cluttered backgrounds competing with the product",
+        "Price/discount, 'affordable', or bargain messaging",
+        "Waterproof, vegan/eco-certified, or resale-value claims not officially stated",
+        "Any counterfeit/replica/'inspired by' references",
+        "Damaged, mistreated, or unflattering product depictions",
+        "Direct comparison to competitor luxury brands"
+      ],
+      "assets": [
+        {
+          "id": "img_01",
+          "role": "place",
+          "usable": true,
+          "note": "Sunlit Art Nouveau maison facade; heritage/place imagery, no product shown so best used as mood-setting backdrop only."
+        },
+        {
+          "id": "img_02",
+          "role": "product",
+          "usable": true,
+          "note": "Monogram-jacquard bags with cognac leather trim and rolled handles in surreal still-life staging; on-brand product identity."
+        },
+        {
+          "id": "img_03",
+          "role": "other",
+          "usable": true,
+          "note": "Macro craftsmanship shot of vachetta tab embossed 'LOUIS VUITTON PARIS made in France'; strong proof of hand-craft and authenticity mark."
+        },
+        {
+          "id": "img_05",
+          "role": "other",
+          "usable": false,
+          "note": "Bag shown has silver twist-lock hardware, not Speedy's rolled-handle/zip-top/brass construction; risks misattributing design language. Model not clearly identifiable but pose/hardware mismatch makes this off-brand for Speedy."
+        },
+        {
+          "id": "img_08",
+          "role": "other",
+          "usable": true,
+          "note": "Archival 19th-century photo of Asnières workshop and trunks on a horse-cart; supports 1854 heritage narrative, lower quality acceptable as archival texture."
+        },
+        {
+          "id": "img_09",
+          "role": "place",
+          "usable": true,
+          "note": "Iconic desert monogram sculpture with camel caravan; signature surreal-scale campaign imagery, no identifiable people."
+        },
+        {
+          "id": "img_12",
+          "role": "place",
+          "usable": true,
+          "note": "Surreal trunk-tower installation in classical courtyard; strong heritage-meets-editorial visual, no product close-up but on-brand staging."
+        },
+        {
+          "id": "img_15",
+          "role": "other",
+          "usable": false,
+          "note": "Cinematic chalk-cliff campaign shows a different small studded/floral chain bag, not the Speedy; models present but not clearly recognisable—still off-product."
+        },
+        {
+          "id": "img_16",
+          "role": "other",
+          "usable": false,
+          "note": "Duplicate framing of img_15; same off-product concern."
+        }
+      ],
+      "uncertain": [
+        "Exact tone classification (PREMIUM/CALM) inferred from 'understated confident luxury' description, not an explicit brand tone label",
+        "Whether models in img_05, img_15, img_16 are recognisable individuals could not be confirmed from research",
+        "Type_feel described from visual_dna notes rather than an explicit typography spec"
+      ]
+    },
+    "judgments": [
+      {
+        "id": "C1",
+        "structural": "pass",
+        "nearest_template": "macro-to-monument scale contrast (grand icon cut hard to micro craft detail)",
+        "substitution_test": "pass",
+        "professional": "ship",
+        "resonance": "high",
+        "score": "4T",
+        "decisive_reason": "The instant, silent scale-drop from the desert monogram sculpture to the embossed vachetta tab makes the '170 years compressed into one mark' claim legible as a system rather than a slogan, and both assets are distinctly LV-coded, not generic luxury imagery.",
+        "counterweight": "The desert monument shot risks reading as a stock epic establishing shot if the framing isn't kept stark, which would weaken the scale-jump's shock value.",
+        "fix": "Lock the monument shot to a single hard, graphic frame (no sweeping camera) so the cut-to-micro feels like a precise edit decision, not a cinematic flourish."
+      },
+      {
+        "id": "C2",
+        "structural": "pass",
+        "nearest_template": "craft-detail macro reveal structured by sound rather than image",
+        "substitution_test": "pass",
+        "professional": "ship",
+        "resonance": "high",
+        "score": "4T",
+        "decisive_reason": "Using near-total silence broken once by a dry, unreverbed heat-stamp strike turns one of the 250 hand operations into the film's entire structure, which is sound doing causal work rather than wallpaper music.",
+        "counterweight": "Macro leather and canvas shots are a category default and will collapse into generic product macro if lighting and framing aren't kept unusually hard and graphic.",
+        "fix": "Give each of the four silent macro shots a distinct, specified hand-action (fold, pull, align, press) so the sequence reads as a counted process, not interchangeable texture footage."
+      },
+      {
+        "id": "C3",
+        "structural": "revisable",
+        "nearest_template": "archival-to-present match-cut on craftsman's hands",
+        "substitution_test": "fail",
+        "professional": "conditional",
+        "resonance": "medium",
+        "score": "3",
+        "decisive_reason": "The gesture-matched archival-to-contemporary hand cut is a well-worn heritage-house formula that any century-old maker could run with its own logo, and it leans on hands across two separate plates, which is the single highest-risk element for a video model to keep anatomically and gesturally coherent.",
+        "counterweight": "The shared wooden-handled awl as a second-read detail and the deliberate uncorrected grain/exposure seam show real specificity and a disciplined refusal to smooth the cut, which is more than most archival-mashup films attempt.",
+        "fix": "Replace the generic 'same gesture' premise with one gesture only Louis Vuitton could own (e.g., the exact rolled-handle fold unique to the Speedy), so the substitution test can pass."
+      },
+      {
+        "id": "C4",
+        "structural": "revisable",
+        "nearest_template": "stillness-broken-by-one-functional-action product demonstration",
+        "substitution_test": "pass",
+        "professional": "conditional",
+        "resonance": "high",
+        "score": "3",
+        "decisive_reason": "The concept correctly isolates the zip-top mechanism as the differentiator against competitor flap/twist-lock bags, but animating a zip opening convincingly without the teeth, canvas, or handle geometry warping is a genuine physics risk the concept itself flags as able to 'break the truthful-product rule.'",
+        "counterweight": "The held-too-long stillness followed by one sudden, planted glint timed to sound is exactly the kind of governed tension and second-read craft the profile rewards, and it uses only one asset with no invented hand or face.",
+        "fix": "Specify the zip motion as a short, mechanically simple arc (pull-tab sliding a few centimeters) rather than full top-opening, reducing the surface area for the model to get the hardware wrong."
+      },
+      {
+        "id": "C5",
+        "structural": "revisable",
+        "nearest_template": "scale-metaphor collage (heavy legacy object stacked against light modern product)",
+        "substitution_test": "pass",
+        "professional": "conditional",
+        "resonance": "medium",
+        "score": "3",
+        "decisive_reason": "Compositing the Asnières trunk-tower almost directly above a single airborne Speedy is a legible, LV-specific weight argument, but 'sized only slightly larger' is an imprecise instruction that a video model (or a human compositor) can easily render as visually confusing rather than deliberately provocative.",
+        "counterweight": "The second-read rhyme between the trunk's corner brackets and the bag's hardware rivet pattern is a genuine material-lineage detail, not decoration, and both assets are strongly on-brand.",
+        "fix": "Replace the vague 'slightly larger' scale note with an exact ratio and a fixed grid so the collage reads as a controlled diagram rather than a loose cutout composition."
+      }
+    ],
+    "assets": [
+      {
+        "id": "img_01",
+        "path": "outputs/01-louis-vuitton-a-20261128-154156/refs/img_01.jpg",
+        "kind": "image",
+        "role": "lifestyle",
+        "description": "Sunlit Art Nouveau-style maison/garden facade (brick, stained glass, manicured lawn) with no product visible (quality 4/5)"
+      },
+      {
+        "id": "img_02",
+        "path": "outputs/01-louis-vuitton-a-20261128-154156/refs/img_02.jpg",
+        "kind": "image",
+        "role": "product",
+        "description": "Surreal studio still-life: woven monogram-jacquard bags (tote, bowling, pouch shapes) with cognac leather trim and rolled handles, balanced on leather bolster forms between glass panes (quality 4/5)"
+      },
+      {
+        "id": "img_03",
+        "path": "outputs/01-louis-vuitton-a-20261128-154156/refs/img_03.jpg",
+        "kind": "image",
+        "role": "detail",
+        "description": "Macro shot of an artisan's tool stitching a vachetta leather tab embossed 'LOUIS VUITTON PARIS made in France' (quality 5/5)"
+      },
+      {
+        "id": "img_05",
+        "path": "outputs/01-louis-vuitton-a-20261128-154156/refs/img_05.jpg",
+        "kind": "image",
+        "role": "product",
+        "description": "High-contrast black-and-white editorial: a model arched backward clutching a structured Monogram-canvas bag with silver twist-lock hardware (quality 5/5)"
+      },
+      {
+        "id": "img_08",
+        "path": "outputs/01-louis-vuitton-a-20261128-154156/refs/img_08.jpg",
+        "kind": "image",
+        "role": "detail",
+        "description": "Archival 19th-century black-and-white photo of LV workers and a horse-drawn cart loaded with monogram-style trunks outside the Asnières workshop (quality 3/5)"
+      },
+      {
+        "id": "img_09",
+        "path": "outputs/01-louis-vuitton-a-20261128-154156/refs/img_09.jpg",
+        "kind": "image",
+        "role": "lifestyle",
+        "description": "Iconic desert image: a stone-built LV monogram and a camel caravan silhouetted on the horizon (quality 5/5)"
+      },
+      {
+        "id": "img_12",
+        "path": "outputs/01-louis-vuitton-a-20261128-154156/refs/img_12.jpg",
+        "kind": "image",
+        "role": "lifestyle",
+        "description": "Surreal sculptural installation of stacked monogram trunks forming a tower with trunk 'legs' and an umbrella finial, set in a classical courtyard (quality 5/5)"
+      },
+      {
+        "id": "img_15",
+        "path": "outputs/01-louis-vuitton-a-20261128-154156/refs/img_15.jpg",
+        "kind": "image",
+        "role": "lifestyle",
+        "description": "Cinematic chalk-cliff beach campaign: one model in a graphic puffer seated on a white sculptural beam, another carrying a small studded/floral shoulder bag on a chain (quality 4/5)"
+      },
+      {
+        "id": "img_16",
+        "path": "outputs/01-louis-vuitton-a-20261128-154156/refs/img_16.jpg",
+        "kind": "image",
+        "role": "lifestyle",
+        "description": "Duplicate framing of the same chalk-cliff campaign scene as img_15 (quality 4/5)"
+      }
+    ]
+  }
+}
