@@ -1,0 +1,181 @@
+{
+  "brief": "briefs/01-ep-133.md",
+  "output_video": "outputs/01-ep-133-131051/final.mp4",
+  "started_at": "2026-11-28T13:10:51Z",
+  "finished_at": null,
+  "config": {
+    "llm": "sonnet",
+    "image": "fal-ai/flux/schnell",
+    "video": "fal-ai/ltxv-13b-098-distilled/image-to-video",
+    "music": "cassetteai/music-generator",
+    "num_shots": 3
+  },
+  "steps": [
+    {
+      "id": "step-1",
+      "name": "plan",
+      "model": "claude-cli",
+      "prompt": "# Teenage Engineering EP-133 K.O. II\n\nURL: https://teenage.engineering/products/ep-133\n\nA portable hardware sampler, sequencer and composer built by Teenage Engineering. It pairs a built-in microphone and speaker with pressure-sensitive pads, punch-in effects and a segmented display in a calculator-sized chassis.\n",
+      "inputs": {
+        "model": "sonnet",
+        "system_prompt": "You are a creative director making a short promo video.\nReturn ONLY a JSON object, no prose, no code fences, with this shape:\n{\n  \"concept\": \"one sentence describing the idea of the video\",\n  \"style\": \"visual style keywords appended to every image prompt (lighting, palette, lens, mood)\",\n  \"brand_color\": \"#RRGGBB for the end card background\",\n  \"tagline\": \"short line for the end card, max 6 words\",\n  \"music_prompt\": \"genre, tempo, mood, instruments for the soundtrack\",\n  \"shots\": [\n    {\"image_prompt\": \"what the first frame shows; no text or logos in the image\",\n      \"motion_prompt\": \"how the camera and subject move over ~3 seconds\"}\n  ]\n}\nExactly 3 shots. Make the shots form a sequence, not three random images."
+      },
+      "outputs": {
+        "duration_api_ms": 6451,
+        "stop_reason": "end_turn",
+        "session_id": "939c5062-f973-47f2-8b54-4592d42d0d68",
+        "total_cost_usd": 0.0079881,
+        "usage": {
+          "input_tokens": 2,
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 941,
+          "output_tokens": 789,
+          "output_tokens_details": {
+            "thinking_tokens": 0
+          },
+          "server_tool_use": {
+            "web_search_requests": 0,
+            "web_fetch_requests": 0
+          },
+          "service_tier": "standard",
+          "cache_creation": {
+            "ephemeral_1h_input_tokens": 0,
+            "ephemeral_5m_input_tokens": 0
+          },
+          "inference_geo": "global",
+          "iterations": [
+            {
+              "input_tokens": 2,
+              "output_tokens": 789,
+              "cache_read_input_tokens": 941,
+              "cache_creation_input_tokens": 0,
+              "cache_creation": {
+                "ephemeral_5m_input_tokens": 0,
+                "ephemeral_1h_input_tokens": 0
+              },
+              "type": "message"
+            }
+          ],
+          "speed": "standard",
+          "fallback_credit": null
+        },
+        "modelUsage": {
+          "claude-sonnet-5-5": {
+            "inputTokens": 2,
+            "outputTokens": 789,
+            "cacheReadInputTokens": 941,
+            "cacheCreationInputTokens": 0,
+            "webSearchRequests": 0,
+            "costUSD": 0.0079881,
+            "contextWindow": 1000000,
+            "maxOutputTokens": 128000,
+            "thinkingTokens": 0,
+            "cacheCreationEphemeral5mInputTokens": 0,
+            "cacheCreationEphemeral1hInputTokens": 0,
+            "canonicalModel": "claude-sonnet-5-5",
+            "provider": "firstParty",
+            "costBasis": "list"
+          }
+        },
+        "permission_denials": [],
+        "terminal_reason": "completed",
+        "fast_mode_state": "off",
+        "fast_mode_disabled_reason": "sdk_opt_in_required",
+        "subagent_stats": {
+          "spawned": 0,
+          "requested": {
+            "background": 0,
+            "foreground": 0,
+            "unset": 0
+          },
+          "started_in_background": 0,
+          "max_depth": 0,
+          "spawned_by_subagents": 0,
+          "completed": 0,
+          "failed": 0,
+          "killed": {
+            "parent": 0,
+            "user": 0,
+            "system": 0
+          },
+          "refused": {
+            "depth_limit": 0,
+            "concurrency_limit": 0,
+            "budget": 0
+          },
+          "by_type": {}
+        },
+        "safety_stops": 0,
+        "is_error": false,
+        "num_turns": 1,
+        "subtype": "success",
+        "api_error_status": null,
+        "result": "{\"concept\":\"A pocket-sized sampler wakes on a desk, a fingertip captures and plays a sound, and the beat takes over the room as the device becomes a whole studio in your hand.\",\"style\":\"cinematic macro product photography, 85mm lens, shallow depth of field, soft directional studio light with warm orange accents, matte light grey and charcoal palette, crisp tactile textures, playful retro-tech mood, high detail, photorealistic\",\"brand_color\":\"#F05A24\",\"tagline\":\"Sample anything. Play it now.\",\"music_prompt\":\"lo-fi boom bap with playful electronic glitches, 92 BPM, punchy dusty drums, chopped vocal samples, warm sub bass, clicky found-sound percussion, stutter and tape-stop effects, energetic and tactile, builds over the track and ends on a clean hit\",\"shots\":[{\"image_prompt\":\"A compact calculator-sized hardware sampler with a segmented display, a grid of square pads, small knobs and a built-in speaker, lying flat on a light grey worktable. A ceramic mug and a metal spoon sit beside it, and the spoon is poised just above the mug's rim in a person's hand. Low three-quarter angle, soft morning side light, no text or logos\",\"motion_prompt\":\"Slow push-in toward the sampler as the spoon taps the mug once. The focus shifts from the mug to the sampler's built-in microphone area and the display lights up.\"},{\"image_prompt\":\"Extreme close-up of a fingertip pressing one square rubbery pad on a compact hardware sampler, neighbouring pads in sharp detail, a glowing segmented display softly blurred behind, warm orange light grazing the surface, no text or logos\",\"motion_prompt\":\"The finger taps the pad twice in rhythm, then presses harder and holds. The camera makes a quick small punch-in on each hit while the display segments flicker.\"},{\"image_prompt\":\"Two hands holding a calculator-sized hardware sampler with a segmented display, square pads and a built-in speaker, thumbs over the pads, in a dim cosy room with a warm orange glow and soft bokeh lights behind, no text or logos\",\"motion_prompt\":\"The thumbs play a quick beat while the camera orbits slightly and pulls back. The background lights pulse gently in time, and the motion settles on a steady centred frame.\"}]}",
+        "ttft_ms": 6507,
+        "type": "result",
+        "duration_ms": 6553,
+        "uuid": "01a0ad38-3819-461a-9e78-bd70a03c6aa1",
+        "ttft_stream_ms": 532,
+        "time_to_request_ms": 82,
+        "first_content_frame_ms": 532,
+        "queued_turn_count": 0,
+        "result_index": 0,
+        "credential_expires_at": "2026-12-06T19:46:17.914Z"
+      },
+      "duration_ms": 7361,
+      "error": null
+    },
+    {
+      "id": "step-2",
+      "name": "music",
+      "model": "cassetteai/music-generator",
+      "prompt": "lo-fi boom bap with playful electronic glitches, 92 BPM, punchy dusty drums, chopped vocal samples, warm sub bass, clicky found-sound percussion, stutter and tape-stop effects, energetic and tactile, builds over the track and ends on a clean hit",
+      "inputs": {
+        "prompt": "lo-fi boom bap with playful electronic glitches, 92 BPM, punchy dusty drums, chopped vocal samples, warm sub bass, clicky found-sound percussion, stutter and tape-stop effects, energetic and tactile, builds over the track and ends on a clean hit",
+        "duration": 13
+      },
+      "outputs": null,
+      "duration_ms": 440,
+      "error": "Cannot access application \"CassetteAI/music-generator\". Authentication is required to access this application."
+    },
+    {
+      "id": "step-3",
+      "name": "keyframe-2",
+      "model": "fal-ai/flux/schnell",
+      "prompt": "Two hands holding a calculator-sized hardware sampler with a segmented display, square pads and a built-in speaker, thumbs over the pads, in a dim cosy room with a warm orange glow and soft bokeh lights behind, no text or logos. cinematic macro product photography, 85mm lens, shallow depth of field, soft directional studio light with warm orange accents, matte light grey and charcoal palette, crisp tactile textures, playful retro-tech mood, high detail, photorealistic",
+      "inputs": {
+        "prompt": "Two hands holding a calculator-sized hardware sampler with a segmented display, square pads and a built-in speaker, thumbs over the pads, in a dim cosy room with a warm orange glow and soft bokeh lights behind, no text or logos. cinematic macro product photography, 85mm lens, shallow depth of field, soft directional studio light with warm orange accents, matte light grey and charcoal palette, crisp tactile textures, playful retro-tech mood, high detail, photorealistic",
+        "image_size": "landscape_16_9"
+      },
+      "outputs": null,
+      "duration_ms": 375,
+      "error": "Cannot access application \"fal-ai/flux\". Authentication is required to access this application."
+    },
+    {
+      "id": "step-4",
+      "name": "keyframe-1",
+      "model": "fal-ai/flux/schnell",
+      "prompt": "Extreme close-up of a fingertip pressing one square rubbery pad on a compact hardware sampler, neighbouring pads in sharp detail, a glowing segmented display softly blurred behind, warm orange light grazing the surface, no text or logos. cinematic macro product photography, 85mm lens, shallow depth of field, soft directional studio light with warm orange accents, matte light grey and charcoal palette, crisp tactile textures, playful retro-tech mood, high detail, photorealistic",
+      "inputs": {
+        "prompt": "Extreme close-up of a fingertip pressing one square rubbery pad on a compact hardware sampler, neighbouring pads in sharp detail, a glowing segmented display softly blurred behind, warm orange light grazing the surface, no text or logos. cinematic macro product photography, 85mm lens, shallow depth of field, soft directional studio light with warm orange accents, matte light grey and charcoal palette, crisp tactile textures, playful retro-tech mood, high detail, photorealistic",
+        "image_size": "landscape_16_9"
+      },
+      "outputs": null,
+      "duration_ms": 377,
+      "error": "Cannot access application \"fal-ai/flux\". Authentication is required to access this application."
+    },
+    {
+      "id": "step-5",
+      "name": "keyframe-0",
+      "model": "fal-ai/flux/schnell",
+      "prompt": "A compact calculator-sized hardware sampler with a segmented display, a grid of square pads, small knobs and a built-in speaker, lying flat on a light grey worktable. A ceramic mug and a metal spoon sit beside it, and the spoon is poised just above the mug's rim in a person's hand. Low three-quarter angle, soft morning side light, no text or logos. cinematic macro product photography, 85mm lens, shallow depth of field, soft directional studio light with warm orange accents, matte light grey and charcoal palette, crisp tactile textures, playful retro-tech mood, high detail, photorealistic",
+      "inputs": {
+        "prompt": "A compact calculator-sized hardware sampler with a segmented display, a grid of square pads, small knobs and a built-in speaker, lying flat on a light grey worktable. A ceramic mug and a metal spoon sit beside it, and the spoon is poised just above the mug's rim in a person's hand. Low three-quarter angle, soft morning side light, no text or logos. cinematic macro product photography, 85mm lens, shallow depth of field, soft directional studio light with warm orange accents, matte light grey and charcoal palette, crisp tactile textures, playful retro-tech mood, high detail, photorealistic",
+        "image_size": "landscape_16_9"
+      },
+      "outputs": null,
+      "duration_ms": 378,
+      "error": "Cannot access application \"fal-ai/flux\". Authentication is required to access this application."
+    }
+  ]
+}

@@ -1,0 +1,4 @@
+file 'shot_0_norm.mp4'
+file 'shot_1_norm.mp4'
+file 'shot_2_norm.mp4'
+file 'end_card_norm.mp4'
